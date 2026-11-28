@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "generated_at": "2026-11-28T14:22:26Z",
+ "generated_at": "2026-11-28T22:49:46Z",
  "today": "2026-11-28",
  "baseline": "2026-11-19",
  "sources": {
@@ -7570,6 +7570,32 @@
    "run": "2026-11-24"
   },
   {
+   "id": "web:deepmind-alphagenome-2",
+   "date": "2026-11-11",
+   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+   "source_kind": "company",
+   "title_en": "Google DeepMind releases AlphaGenome 2; says it finds 30% of causal gene-expression variants in immune cells against 16% for the earlier model",
+   "title_zh": "Google DeepMind 发布 AlphaGenome 2；称其在免疫细胞中找出 30% 的致病性基因表达变异，上一代模型为 16%",
+   "type": "tool",
+   "direction": "positive",
+   "evidence": 1,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "GOOGL",
+     "order": "second",
+     "direction": "positive"
+    }
+   ],
+   "so_what_en": "This is a research tool for finding drug targets from genetic data, backed by the company's own preprint; it is not validated for clinical use and no drug programme has come from it yet.",
+   "so_what_zh": "这是一款利用遗传数据寻找药物靶点的研究工具，依据是公司自己的预印本；尚未经临床验证，也还没有药物项目由此产生。",
+   "changes_view_en": "An outside group reproduces the benchmark figures, or a drug company names a target it chose with the model.",
+   "changes_view_zh": "有外部团队复现这些基准数字，或有药企公开一个借助该模型选定的靶点。",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-11-29"
+  },
+  {
    "id": "web:chai-roche-collaboration-2026-11",
    "date": "2026-11-06",
    "url": "https://biospace.com/press-releases/chai-discovery-announces-collaboration-with-roche-in-ai-driven-drug-discovery",
@@ -7741,8 +7767,8 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-11-27T22:51:12Z",
-  "last_date": "2026-11-28",
+  "last_finish": "2026-11-28T22:49:37Z",
+  "last_date": "2026-11-29",
   "sources": {
    "registry": "ok, 0 new",
    "sec_search": "ok, 0 new",
@@ -7752,23 +7778,23 @@
    "regulators": "ok, 0 new",
    "newsrooms": "ok, 0 new; unreachable: deepmind",
    "model_hubs": "ok, 0 new",
-   "news_search": "ok, 45 new (20 over the cap, not listed)"
+   "news_search": "ok, 31 new (6 over the cap, not listed)"
   },
   "searched": [
-   "Iambic IAM-C1 CDK2/CDK4 preclinical data; opened a republished version of the 18 Nov company release (globenewswire.com returned 403, iambic.ai post URL 404)",
-   "Anthropic / OpenAI protein design news: the only primary page found was Anthropic's August 2026 protein-binder post, already covered; the 26 Nov Korean-language item added no new event",
-   "Tencent ORIDTP Nature paper: nature.com required a login (303 to idp.nature.com), pandaily 404, pubmed blocked on cookies; used an opened news report of the paper",
-   "Recursion November selloff, Lilly AI releases, Tempus-Personalis close, Citeline follow-on item, Isomorphic CNBC interview: no new dated event beyond what is already scored",
-   "Novo Nordisk, Thermo Fisher, Schrodinger, Chai newsrooms (no feed): nothing new since the last run",
-   "work-list source 'newsrooms' reported deepmind unreachable; deepmind.google/blog was readable in this run and its newest science posts are not about drugs"
+   "Work list: 25 news-search results, none a new on-topic event; skipped as stock-quote pages, opinion, market reports or off-topic (AI lab revenue forecasts, ARK trades, insider sale, AstraZeneca India launch, Vertex review extension).",
+   "FDA digital health technologies RFI: the Legal 500 article is dated 13 April 2026 and describes the 31 March 2026 RFI (comments closed 1 June 2026); not a new event, not scored. jdsupra.com copy unreachable (empty page).",
+   "XtalPi 'opens research access to industrial challenges': the young-scientists programme was already seen; no new release found on en.xtalpi.com.",
+   "Tempus AI Personalis acquisition completed: no closing announcement found; open item stays open.",
+   "Absci ABS-201 interim data hair loss: no efficacy readout published yet; open item stays open (due December).",
+   "AI drug discovery collaboration upfront payment, this week: nothing new found.",
+   "Iambic AbbVie collaboration upfront payment: deal dated 21 September 2026, upfront amount not disclosed; not new.",
+   "Lilly / Novo Nordisk / Schrödinger / Chai Discovery newsrooms: no new announcement found by search.",
+   "'AI-designed' OR 'AI-discovered' Phase 2 results November 2026: nothing new found.",
+   "NMPA 人工智能 药物研发 指导原则: no new document found.",
+   "DeepMind newsroom feed was unreachable for the collector; the blog index opened by hand. AlphaGenome 2 (11 November) was not on file and is scored today; its figures come from the company post only.",
+   "No text addressed to the scanner was found in the pages read."
   ],
-  "followups": [
-   {
-    "text_en": "Read the ORIDTP paper itself (Nature, DOI 10.1038/s41586-026-11338-1) when a readable copy is available; the nature.com page was behind a login in this run.",
-    "text_zh": "待可读版本出现后阅读 ORIDTP 原文（《自然》，DOI 10.1038/s41586-026-11338-1）；本次运行中 nature.com 页面需要登录。",
-    "url": "https://www.nature.com/articles/s41586-026-11338-1"
-   }
-  ],
+  "followups": [],
   "weekly": "2026-11-23"
  },
  "open": [
@@ -14192,7 +14218,7 @@
  },
  "today_block": {
   "signal_ids": [],
-  "signals_run": "2026-11-28",
+  "signals_run": "2026-11-29",
   "event_ids": [
    "NCT05267626:status:ACTIVE_NOT_RECRUITING",
    "NCT05985655:status:ACTIVE_NOT_RECRUITING",
