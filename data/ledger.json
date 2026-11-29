@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-11-28T22:49:46Z",
- "today": "2026-11-28",
+ "generated_at": "2026-11-29T14:25:02Z",
+ "today": "2026-11-29",
  "baseline": "2026-11-19",
  "sources": {
   "registry": "ok",
@@ -20302,10 +20302,10 @@
   }
  ],
  "month": {
-  "from": "2026-10-29",
-  "to": "2026-11-28",
-  "new_trials": 5,
-  "new_trials_counted": 3,
+  "from": "2026-10-30",
+  "to": "2026-11-29",
+  "new_trials": 4,
+  "new_trials_counted": 2,
   "results": [
    "NCT06323356"
   ],
@@ -20458,7 +20458,7 @@
    }
   }
  ],
- "quotes_as_of": "2026-11-28",
+ "quotes_as_of": "2026-11-29",
  "prices_shown": true,
  "watchlist": [
   {
@@ -21099,6 +21099,11 @@
   ],
   "fightaging": [
    {
+    "title": "Fight Aging! Newsletter, November 30th 2026",
+    "url": "https://www.fightaging.org/archives/2026/11/fight-aging-newsletter-november-30th-2026/",
+    "date": "2026-11-29"
+   },
+   {
     "title": "Galectin-3 in Alzheimer's Disease, Linking Microglia Inflammation to Pathology",
     "url": "https://www.fightaging.org/archives/2026/11/galectin-3-in-alzheimers-disease-linking-microglia-inflammation-to-pathology/",
     "date": "2026-11-27"
@@ -21116,11 +21121,6 @@
    {
     "title": "Better Glymphatic System Function Correlates with Lower Mortality Risk",
     "url": "https://www.fightaging.org/archives/2026/11/better-glymphatic-system-function-correlates-with-lower-mortality-risk/",
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Icariin Enhances Mitophagy in the Aging Brain, Reducing Inflammation",
-    "url": "https://www.fightaging.org/archives/2026/11/icariin-enhances-mitophagy-in-the-aging-brain-reducing-inflammation/",
     "date": "2026-11-26"
    }
   ],
