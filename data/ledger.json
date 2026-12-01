@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-01T03:53:33Z",
+ "generated_at": "2026-12-01T04:34:26Z",
  "today": "2026-12-01",
  "baseline": "2026-11-19",
  "sources": {
@@ -7990,6 +7990,97 @@
   ],
   "weekly": "2026-11-30"
  },
+ "guide": {
+  "next_dates": [
+   {
+    "date": "2026-12-01",
+    "nct": "NCT07298395",
+    "drug": "ENV-294",
+    "drug_id": "enveda:ENV-294",
+    "phase": "Phase 2",
+    "co": "enveda",
+    "enrollment": 105
+   },
+   {
+    "date": "2027-06-01",
+    "nct": "NCT07274137",
+    "drug": "MDR-001",
+    "drug_id": "mindrank:MDR-001",
+    "phase": "Phase 3",
+    "co": "mindrank",
+    "enrollment": 738
+   },
+   {
+    "date": "2027-08-15",
+    "nct": "NCT07265570",
+    "drug": "garutadustat (ISM5411)",
+    "drug_id": "insilico:garutadustat (ISM5411)",
+    "phase": "Phase 2",
+    "co": "3696.HK",
+    "enrollment": 80
+   }
+  ],
+  "next_dates_n": 6,
+  "big_picture": {
+   "date": "2026-11-30",
+   "en": "A week of money and tools, with little new human evidence: Tempus AI lined up debt for the Personalis purchase, Schrödinger bought an antibody-software company, and OpenAI, DeepMind and Tencent each published lab or animal results with no patients involved. The one piece of human data logged, Insilico's ISM6331 in mesothelioma, is from an uncontrolled Phase 1 trial. A preprint found open language models no better than a simple count at forecasting which drug targets advance, and Novartis's chief executive put AI's gain at about four years off development time, not a cure for cancer.",
+   "zh": "这一周是资金与工具的一周，新的人体证据很少：Tempus AI 为收购 Personalis 安排了债务融资，薛定谔收购了一家抗体软件公司，OpenAI、DeepMind 和腾讯各自发表了实验室或动物结果，均不涉及患者。唯一记录的人体数据是英矽智能 ISM6331 治疗间皮瘤的结果，来自无对照的一期试验。一篇预印本发现开源语言模型预测哪些靶点能推进的能力并不优于简单计数；诺华首席执行官认为 AI 的收益是把研发时间缩短约四年，而不是治愈癌症。"
+  },
+  "companies": {
+   "n": 38,
+   "with_stopped": 10,
+   "top_stopped": [
+    {
+     "key": "accutar",
+     "stopped": 4,
+     "trials": 6
+    },
+    {
+     "key": "BIOA",
+     "stopped": 4,
+     "trials": 7
+    },
+    {
+     "key": "RXRX",
+     "stopped": 4,
+     "trials": 12
+    }
+   ],
+   "phase3": 7
+  },
+  "stopped": {
+   "n": 21,
+   "trials": 166,
+   "counted": 7,
+   "with_reason": 20,
+   "companies": 10
+  },
+  "deals": {
+   "n": 8,
+   "with_share": 7,
+   "share_min": 0.0085,
+   "share_max": 0.066
+  },
+  "calendar": {
+   "trials_12m": 14,
+   "regulator_12m": 1,
+   "next": {
+    "date": "2026-12-01",
+    "kind": "trial",
+    "nct": "NCT05456256"
+   },
+   "overdue": 4
+  },
+  "counts": {
+   "met": 1,
+   "met_all": 7,
+   "readouts": 1,
+   "readouts_need": 20,
+   "p2_done": 1,
+   "threshold": 100,
+   "base_rate": 0.29
+  }
+ },
  "open": [
   {
    "id": "recursion-rec4881-phase3-start",
@@ -9211,7 +9302,7 @@
     "as_of": "2026-11-30",
     "price": 34.22,
     "currency": "HKD",
-    "mcap_usd": 2516832421.536226,
+    "mcap_usd": 2525815636.968802,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 80.9,
@@ -10674,8 +10765,8 @@
     "as_of": "2026-11-30",
     "price": 4.91,
     "currency": "HKD",
-    "mcap_usd": 2844274198.9545975,
-    "pe": 162.6,
+    "mcap_usd": 2852502854.9328456,
+    "pe": 163.07,
     "pe_fiscal_year": false,
     "hi52": 14.28,
     "lo52": 4.37,

@@ -798,3 +798,13 @@ a.chip { text-decoration: none; }
 .dtech { max-width: 76ch; }
 .dtech summary { cursor: pointer; color: var(--accent); font-size: var(--fs-small); min-height: 32px; }
 .dtech .note { color: var(--ink-2); font-size: var(--fs-small); margin-top: var(--s2); }
+
+/* the reader's guide on Start: four uses, the reading-as choice, next dates beside the week's paragraph */
+.use-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.use-as { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); margin: var(--s4) 0 0; }
+.use-as > span:first-child { font-weight: 650; }
+.start-now { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.start-counts { max-width: 90ch; margin: calc(-1 * var(--s3)) 0 var(--s4); }
+.note.takeaway { color: var(--ink); font-weight: 550; border-left: 3px solid var(--accent); padding-left: var(--s3); }
+@media (max-width: 860px) { .use-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .start-now { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .use-grid { grid-template-columns: 1fr; } }
