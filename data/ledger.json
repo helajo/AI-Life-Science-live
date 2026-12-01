@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-01T03:35:54Z",
+ "generated_at": "2026-12-01T03:53:33Z",
  "today": "2026-12-01",
  "baseline": "2026-11-19",
  "sources": {
@@ -9211,7 +9211,7 @@
     "as_of": "2026-11-30",
     "price": 34.22,
     "currency": "HKD",
-    "mcap_usd": 2519826401.096969,
+    "mcap_usd": 2516832421.536226,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 80.9,
@@ -10674,8 +10674,8 @@
     "as_of": "2026-11-30",
     "price": 4.91,
     "currency": "HKD",
-    "mcap_usd": 2857987774.4181137,
-    "pe": 163.39,
+    "mcap_usd": 2844274198.9545975,
+    "pe": 162.6,
     "pe_fiscal_year": false,
     "hi52": 14.28,
     "lo52": 4.37,
