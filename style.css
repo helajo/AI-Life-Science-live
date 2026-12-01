@@ -794,3 +794,7 @@ a.chip { text-decoration: none; }
 .filters .chips { flex-wrap: wrap; max-width: 100%; }
 .chip[aria-current="true"] { background: var(--accent); color: var(--accent-on); border-color: var(--accent); font-weight: 600; }
 .chip[aria-current="true"]::before { content: "✓"; margin-right: 6px; font-size: .85em; }
+.dkind { max-width: 62ch; margin: 0 0 var(--s4); padding: var(--s3) var(--s4); background: var(--well); border-radius: var(--r); line-height: 1.55; }
+.dtech { max-width: 76ch; }
+.dtech summary { cursor: pointer; color: var(--accent); font-size: var(--fs-small); min-height: 32px; }
+.dtech .note { color: var(--ink-2); font-size: var(--fs-small); margin-top: var(--s2); }
