@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-01T22:51:30Z",
- "today": "2026-12-01",
+ "generated_at": "2026-12-02T00:02:56Z",
+ "today": "2026-12-02",
  "baseline": "2026-11-19",
  "sources": {
   "registry": "ok",
@@ -8144,15 +8144,6 @@
  "guide": {
   "next_dates": [
    {
-    "date": "2026-12-01",
-    "nct": "NCT07298395",
-    "drug": "ENV-294",
-    "drug_id": "enveda:ENV-294",
-    "phase": "Phase 2",
-    "co": "enveda",
-    "enrollment": 105
-   },
-   {
     "date": "2027-06-01",
     "nct": "NCT07274137",
     "drug": "MDR-001",
@@ -8169,6 +8160,15 @@
     "phase": "Phase 2",
     "co": "3696.HK",
     "enrollment": 80
+   },
+   {
+    "date": "2027-11-01",
+    "nct": "NCT07812090",
+    "drug": "BGE-102",
+    "drug_id": "bioage:BGE-102",
+    "phase": "Phase 2",
+    "co": "BIOA",
+    "enrollment": 180
    }
   ],
   "next_dates_n": 6,
@@ -8213,14 +8213,14 @@
    "share_max": 0.066
   },
   "calendar": {
-   "trials_12m": 14,
+   "trials_12m": 11,
    "regulator_12m": 1,
    "next": {
-    "date": "2026-12-01",
+    "date": "2027-02-05",
     "kind": "trial",
-    "nct": "NCT05456256"
+    "nct": "NCT07244263"
    },
-   "overdue": 4
+   "overdue": 7
   },
   "counts": {
    "met": 1,
@@ -14675,17 +14675,16 @@
    "NCT05985655:status:ACTIVE_NOT_RECRUITING",
    "NCT07932041:phase:Early Phase 1"
   ],
-  "due_30d": [
-   "NCT05456256",
-   "NCT07298395",
-   "NCT07301255"
-  ],
-  "due_30d_n": 3,
+  "due_30d": [],
+  "due_30d_n": 0,
   "overdue": [
    "NCT05975983",
    "NCT06254950",
    "NCT04752813",
-   "NCT07656727"
+   "NCT07656727",
+   "NCT05456256",
+   "NCT07298395",
+   "NCT07301255"
   ]
  },
  "drugs": [
@@ -16809,8 +16808,8 @@
    "patients": true,
    "results": [],
    "next": {
-    "nct": "NCT07298395",
-    "date": "2026-12-01",
+    "nct": "NCT07643766",
+    "date": "2027-12-01",
     "phase": "Phase 2"
    },
    "ai_role_en": "Enveda calls ENV-294 'the first drug candidate to advance to clinical trials based off of a molecule discovered in nature using AI': its platform (mass spectrometry plus machine learning) found the natural molecule, which chemists then adapted.",
@@ -18616,11 +18615,7 @@
    "n_unknown": 0,
    "patients": true,
    "results": [],
-   "next": {
-    "nct": "NCT05456256",
-    "date": "2026-12-01",
-    "phase": "Phase 2"
-   },
+   "next": null,
    "ai_role_en": "LP-300 (formerly Tavocept) was in-licensed from BioNumerik in May 2016 and its rights acquired in January 2018, after BioNumerik's own trials missed their endpoints; Lantern says RADR analysed the old data to reposition it for never-smokers with lung adenocarcinoma.",
    "ai_role_zh": "LP-300（原名 Tavocept）于 2016 年 5 月自 BioNumerik 获得授权，2018 年 1 月买下权利，此前 BioNumerik 的临床试验未达终点；Lantern 称 RADR 平台分析了旧数据，将其重新定位用于从不吸烟的肺腺癌患者。",
    "run_by": null,
@@ -21105,8 +21100,8 @@
   }
  ],
  "month": {
-  "from": "2026-11-01",
-  "to": "2026-12-01",
+  "from": "2026-11-02",
+  "to": "2026-12-02",
   "new_trials": 4,
   "new_trials_counted": 2,
   "results": [
@@ -21117,7 +21112,7 @@
   "stopped": 0
  },
  "unmapped_conditions": [],
- "results_watch": 5,
+ "results_watch": 8,
  "glossary": [
   {
    "key": "phase",
@@ -21261,7 +21256,7 @@
    }
   }
  ],
- "quotes_as_of": "2026-12-01",
+ "quotes_as_of": "2026-12-02",
  "prices_shown": true,
  "watchlist": [
   {
@@ -21862,6 +21857,11 @@
   ],
   "biopharmadive": [],
   "gen": [
+   {
+    "title": "AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors",
+    "url": "https://www.genengnews.com/topics/cancer/ai-uses-whole-genome-sequencing-to-predict-dna-repair-defects-in-tumors/",
+    "date": "2026-12-01"
+   },
    {
     "title": "Reduced Axonal Translation May Reveal Ways to Counter Aging Effects in Mice",
     "url": "https://www.genengnews.com/topics/translational-medicine/reduced-axonal-translation-may-reveal-ways-to-counter-aging-effects-in-mice/",
