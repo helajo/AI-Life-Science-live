@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-05T22:50:06Z",
- "today": "2026-12-05",
+ "generated_at": "2026-12-06T14:33:23Z",
+ "today": "2026-12-06",
  "baseline": "2026-11-19",
  "sources": {
   "registry": "ok",
@@ -21744,8 +21744,8 @@
   }
  ],
  "month": {
-  "from": "2026-11-05",
-  "to": "2026-12-05",
+  "from": "2026-11-06",
+  "to": "2026-12-06",
   "new_trials": 4,
   "new_trials_counted": 2,
   "results": [],
@@ -21898,7 +21898,7 @@
    }
   }
  ],
- "quotes_as_of": "2026-12-05",
+ "quotes_as_of": "2026-12-06",
  "prices_shown": true,
  "watchlist": [
   {
@@ -22557,6 +22557,11 @@
   ],
   "fightaging": [
    {
+    "title": "Fight Aging! Newsletter, December 7th 2026",
+    "url": "https://www.fightaging.org/archives/2026/12/fight-aging-newsletter-december-7th-2026/",
+    "date": "2026-12-06"
+   },
+   {
     "title": "Mammalian Heart Muscle is Poorly Regenerative Because it is Constantly Active",
     "url": "https://www.fightaging.org/archives/2026/12/mammalian-heart-muscle-is-poorly-regenerative-because-it-is-constantly-active/",
     "date": "2026-12-04"
@@ -22574,11 +22579,6 @@
    {
     "title": "Topical mTORC1 Inhibitor RLX-201 Improves Skin Function in a Small Clinical Trial",
     "url": "https://www.fightaging.org/archives/2026/12/topical-mtorc1-inhibitor-rlx-201-improves-skin-function-in-a-small-clinical-trial/",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "A Little More on the Recent Partial Reprogramming Gene Therapy Trial Targeting the Brain",
-    "url": "https://www.fightaging.org/archives/2026/12/a-little-more-on-the-recent-partial-reprogramming-gene-therapy-trial-targeting-the-brain/",
     "date": "2026-12-03"
    }
   ],
