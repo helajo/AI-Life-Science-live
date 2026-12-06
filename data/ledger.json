@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-06T14:33:23Z",
+ "generated_at": "2026-12-06T22:49:42Z",
  "today": "2026-12-06",
  "baseline": "2026-11-19",
  "sources": {
@@ -9,8 +9,8 @@
   "feed:stat": "ok",
   "feed:biopharmadive": "ok",
   "feed:gen": "ok",
-  "feed:decodingbio": "error: RuntimeError",
-  "feed:topol": "error: RuntimeError",
+  "feed:decodingbio": "ok",
+  "feed:topol": "ok",
   "feed:lifespan": "ok",
   "feed:fightaging": "ok"
  },
@@ -8509,10 +8509,10 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-12-05T22:49:55Z",
-  "last_date": "2026-12-06",
+  "last_finish": "2026-12-06T22:49:23Z",
+  "last_date": "2026-12-07",
   "sources": {
-   "registry": "ok, 1 new",
+   "registry": "ok, 0 new",
    "sec_search": "ok, 0 new",
    "sec_company": "ok, 0 new",
    "preprints": "ok, 0 new",
@@ -8520,24 +8520,25 @@
    "regulators": "ok, 0 new",
    "newsrooms": "ok, 0 new",
    "model_hubs": "ok, 0 new",
-   "news_search": "ok, 65 new (40 over the cap, not listed)"
+   "news_search": "ok, 47 new (22 over the cap, not listed)"
   },
   "searched": [
-   "Lilly AI drug discovery deal, December 2026 (two searches): only the 1 December Biolojic Design deal, already scored; the Kalkine article itself was not found",
-   "Nvidia and Google biological models / wet-lab bottleneck (two searches): round-up of Nvidia CodonFM and Google CellGemma, both scored on 1 December; nothing new",
-   "Pfizer AI and late-stage trial success (two searches): no dated December statement found; the Brief IA item was not scored",
+   "Work list: 25 news-search results, none a new event about the topics. Already scored, not repeated: Novo Nordisk Waltham site (2 December), Insilico and Hansa Biopharma (4 December), Pioneering Medicines PM-4907 first in human (3 December)",
    "Absci ABS-201 interim data: no release with hair-growth results found; the open item stays (due 31 December)",
-   "Crunchbase AI-biotech funding US$15 billion: figure not found in any Crunchbase page; not scored",
-   "Insilico PRMT5 inhibitors (BioWorld): only items from 2024 and April 2026 found; the December item was not opened and not scored",
-   "Oncopeptides and Mavatar: opened the company's release of 3 December",
-   "No-feed newsrooms, one search each: Schrödinger (nothing in December; ASH presentation added to open items), Chai Discovery (nothing new), NMPA 人工智能 药物研发 指导原则 (nothing in December), Thermo Fisher (nothing new), Novo Nordisk (only the Waltham site, scored 2 December)",
-   "Opened: ClinicalTrials.gov record NCT07946068; Schrödinger's third-quarter release (copy on Finviz)",
-   "Unreachable: Google News redirect links (Kalkine on Lilly; so the Brief IA, BioWorld, Superpower Daily and BigGo originals were not read)",
-   "Already scored, not repeated: OpenAI and Orchestra Bio (20 October), Insilico and Hansa Biopharma (4 December), Insilico ISM3167 (3 December)",
-   "Skipped as not events about the topics: stock-quote and valuation pages, dividend and market-wrap articles, TiE Boston event, OSF cancer care, Deciphera approval, Clarivate sale, AstraZeneca weight-loss pill commentary, Gilead lenacapavir commentary, Evaxion, Taysha, Natera, model pricing article"
+   "Anthropic biology announcement, December 2026: nothing dated December; the BioTecNika item is a careers article promoting a training course, not scored",
+   "AI drug discovery collaboration with upfront payment, December 2026: only Gilead and Genesis (scored 2 December)",
+   "Schrödinger, Chai Discovery, Lilly newsrooms (one search): nothing in December",
+   "AI-designed drug Phase 2 results, December 2026: no new readout found",
+   "The Times, 'Overhyped or the cure for cancer?': the article itself was not found; a feature, not scored",
+   "Recursion, Insilico, Relay, AbCellera, XtalPi, 4 to 6 December: no announcement found; Relay's ASH presentation date added to open items",
+   "FDA guidance on AI in drug development, December 2026: nothing dated December",
+   "Opened: Relay Therapeutics third-quarter release on SEC EDGAR (4 November 2026)",
+   "Unreachable: investors.absci.com news releases (HTTP 403); Google News redirect links, so the originals of The Times, Live Trading News and Google Research (NeurIPS) items were not read",
+   "Not searched this run: Novo Nordisk, Thermo Fisher and NMPA newsrooms",
+   "Skipped as not events about the topics: stock-quote, valuation and competitor pages (Tempus, Lilly, Generate), market-wrap and dividend articles, Thai FDA chest X-ray software, Anthropic careers listing, CatalYm funding, EyePoint investor notice, MediPharm Labs, Bayer tariffs, Nvidia and encryption reports from Reuters, FDA ultra-processed foods page, King Charles speech"
   ],
   "followups": [],
-  "weekly": "2026-11-30"
+  "weekly": "2026-12-07"
  },
  "guide": {
   "next_dates": [
@@ -8571,9 +8572,9 @@
   ],
   "next_dates_n": 6,
   "big_picture": {
-   "date": "2026-11-30",
-   "en": "A week of money and tools, with little new human evidence: Tempus AI lined up debt for the Personalis purchase, Schrödinger bought an antibody-software company, and OpenAI, DeepMind and Tencent each published lab or animal results with no patients involved. The one piece of human data logged, Insilico's ISM6331 in mesothelioma, is from an uncontrolled Phase 1 trial. A preprint found open language models no better than a simple count at forecasting which drug targets advance, and Novartis's chief executive put AI's gain at about four years off development time, not a cure for cancer.",
-   "zh": "这一周是资金与工具的一周，新的人体证据很少：Tempus AI 为收购 Personalis 安排了债务融资，薛定谔收购了一家抗体软件公司，OpenAI、DeepMind 和腾讯各自发表了实验室或动物结果，均不涉及患者。唯一记录的人体数据是英矽智能 ISM6331 治疗间皮瘤的结果，来自无对照的一期试验。一篇预印本发现开源语言模型预测哪些靶点能推进的能力并不优于简单计数；诺华首席执行官认为 AI 的收益是把研发时间缩短约四年，而不是治愈癌症。"
+   "date": "2026-12-07",
+   "en": "Another week of deals and early steps, with no new randomised human result: Gilead paid Genesis Molecular AI US$25M upfront for two more targets, Lilly signed Biolojic Design without disclosing the upfront, and Tempus AI borrowed US$500M to close the Personalis purchase. In the clinic, Iambic registered a Phase 1/2 trial of its second drug and Flagship's Pioneering Medicines dosed a first patient with an obesity drug; both are trial starts, not results. On the down side, Qubit Pharmaceuticals is being liquidated, and a preprint found that simply retrieving known protein sequences beat generative models on one public benchmark.",
+   "zh": "又是交易与早期进展的一周，没有新的随机对照人体结果：吉利德向 Genesis Molecular AI 支付 2500 万美元首付款，新增两个靶点；礼来与 Biolojic Design 签约，未披露首付款；Tempus AI 借款 5 亿美元完成对 Personalis 的收购。临床方面，Iambic 为其第二个药物登记了一/二期试验，Flagship 旗下 Pioneering Medicines 的一款减重药完成首例患者给药；两者都是试验启动，不是结果。负面方面，Qubit Pharmaceuticals 进入清算；一篇预印本发现，在一项公开基准上，直接检索已知蛋白序列的得分高于生成式模型。"
   },
   "companies": {
    "n": 38,
@@ -8693,6 +8694,13 @@
    "text_en": "Schrödinger: updated Phase 1 data for SGR-1505, due in an oral session at the ASH meeting, 12-15 December 2026.",
    "text_zh": "Schrödinger：SGR-1505 的一期更新数据，将在 2026 年 12 月 12 日至 15 日的 ASH 年会口头报告环节公布。",
    "url": "https://finviz.com/news/415915/schrodinger-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "id": "relay-zovegalisib-ash",
+   "due": "2026-12-15",
+   "text_en": "Relay Therapeutics: updated ReInspire data for zovegalisib in vascular anomalies, due in an oral presentation at the ASH meeting on 14 December 2026.",
+   "text_zh": "Relay Therapeutics：zovegalisib 治疗血管异常的 ReInspire 试验更新数据，将于 2026 年 12 月 14 日在 ASH 年会口头报告中公布。",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526447250/rlay-ex99_1.htm"
   }
  ],
  "disclaimer": {
@@ -22528,6 +22536,60 @@
     "date": "2026-12-03"
    }
   ],
+  "decodingbio": [
+   {
+    "title": "BioByte 182: Under Pressure!",
+    "url": "https://decodingbio.substack.com/p/biobyte-182-under-pressure",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "BioByte 181: Lost in Translation",
+    "url": "https://decodingbio.substack.com/p/biobyte-181-lost-in-translation",
+    "date": "2026-11-26"
+   },
+   {
+    "title": "BioByte 180: Maps Against Cancer",
+    "url": "https://decodingbio.substack.com/p/biobyte-180-maps-against-cancer",
+    "date": "2026-11-19"
+   },
+   {
+    "title": "BioByte 179: Epilepsy Epilogue",
+    "url": "https://decodingbio.substack.com/p/biobyte-179-epilepsy-epilogue",
+    "date": "2026-11-12"
+   },
+   {
+    "title": "A Conversation with Michael Ehlers: Funding the Future of Drug Discovery and Development at Formation Bio",
+    "url": "https://decodingbio.substack.com/p/a-conversation-with-mike-ehlers-funding",
+    "date": "2026-11-10"
+   }
+  ],
+  "topol": [
+   {
+    "title": "Math and Computer Science Have Been Upended. Is Medicine Vulnerable?",
+    "url": "https://erictopol.substack.com/p/math-and-computer-science-have-been",
+    "date": "2026-12-05"
+   },
+   {
+    "title": "Steve Strogatz and What is Happening in Math?",
+    "url": "https://erictopol.substack.com/p/steve-strogatz-and-what-is-happening",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "Missed Opportunities in Cardiovascular Medicine",
+    "url": "https://erictopol.substack.com/p/missed-opportunities-in-cardiovascular",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Jo Chikwe: A Renowned Cardiac Surgeon, on Leadership, Diversity, And Much More",
+    "url": "https://erictopol.substack.com/p/jo-chikwe-a-renowned-cardiac-surgeon",
+    "date": "2026-11-15"
+   },
+   {
+    "title": "Ethan Mollick on AI: Where Are We Now and Where Are We Headed",
+    "url": "https://erictopol.substack.com/p/ethan-mollick-on-ai-where-are-we",
+    "date": "2026-11-10"
+   }
+  ],
   "lifespan": [
    {
     "title": "Exercise Stimulates Vagus Nerve Activity in Mice",
@@ -22580,60 +22642,6 @@
     "title": "Topical mTORC1 Inhibitor RLX-201 Improves Skin Function in a Small Clinical Trial",
     "url": "https://www.fightaging.org/archives/2026/12/topical-mtorc1-inhibitor-rlx-201-improves-skin-function-in-a-small-clinical-trial/",
     "date": "2026-12-03"
-   }
-  ],
-  "decodingbio": [
-   {
-    "title": "BioByte 180: Maps Against Cancer",
-    "url": "https://decodingbio.substack.com/p/biobyte-180-maps-against-cancer",
-    "date": "2026-11-19"
-   },
-   {
-    "title": "BioByte 179: Epilepsy Epilogue",
-    "url": "https://decodingbio.substack.com/p/biobyte-179-epilepsy-epilogue",
-    "date": "2026-11-12"
-   },
-   {
-    "title": "A Conversation with Michael Ehlers: Funding the Future of Drug Discovery and Development at Formation Bio",
-    "url": "https://decodingbio.substack.com/p/a-conversation-with-mike-ehlers-funding",
-    "date": "2026-11-10"
-   },
-   {
-    "title": "BioByte 178: The Expression Code",
-    "url": "https://decodingbio.substack.com/p/biobyte-178-the-expression-code",
-    "date": "2026-11-05"
-   },
-   {
-    "title": "BioByte 177: Evolution-Encoded Knowledge",
-    "url": "https://decodingbio.substack.com/p/biobyte-177-evolution-encoded-knowledge",
-    "date": "2026-10-29"
-   }
-  ],
-  "topol": [
-   {
-    "title": "Jo Chikwe: A Renowned Cardiac Surgeon, on Leadership, Diversity, And Much More",
-    "url": "https://erictopol.substack.com/p/jo-chikwe-a-renowned-cardiac-surgeon",
-    "date": "2026-11-15"
-   },
-   {
-    "title": "Ethan Mollick on AI: Where Are We Now and Where Are We Headed",
-    "url": "https://erictopol.substack.com/p/ethan-mollick-on-ai-where-are-we",
-    "date": "2026-11-10"
-   },
-   {
-    "title": "Vadim Gladyshev and the Science of Aging",
-    "url": "https://erictopol.substack.com/p/vadim-gladyshev-and-the-science-of",
-    "date": "2026-10-27"
-   },
-   {
-    "title": "Connecting Our Immune System and Healthspan",
-    "url": "https://erictopol.substack.com/p/a-tale-of-two-t-cells",
-    "date": "2026-10-11"
-   },
-   {
-    "title": "Michael Lewis: The NIH “Murder Mystery,” DOGE, and Our Government Immune System",
-    "url": "https://erictopol.substack.com/p/michael-lewis-the-nih-murder-mystery",
-    "date": "2026-10-06"
    }
   ]
  }
