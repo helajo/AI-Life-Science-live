@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-07T17:19:25Z",
+ "generated_at": "2026-12-07T22:50:15Z",
  "today": "2026-12-07",
  "baseline": "2026-11-19",
  "sources": {
@@ -7177,6 +7177,110 @@
  ],
  "signals": [
   {
+   "id": "sec:0001193125-26-488894",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm",
+   "source_kind": "company",
+   "title_en": "Relay Therapeutics says it has met the FDA on a 1,000-patient Phase 3 trial of zovegalisib as a first treatment for breast cancer, to start in early 2027; no new data",
+   "title_zh": "Relay Therapeutics 称已就 zovegalisib 一线治疗乳腺癌的 1000 人三期试验与 FDA 开会沟通，预计 2027 年初启动；未公布新数据",
+   "type": "regulatory",
+   "direction": "positive",
+   "evidence": 1,
+   "market": 2,
+   "names": [
+    {
+     "ticker": "RLAY",
+     "order": "first",
+     "direction": "positive"
+    }
+   ],
+   "so_what_en": "Relay plans a second, larger Phase 3 for its platform-discovered drug: zovegalisib plus Pfizer's atirmociclib and hormone therapy against standard care, 640 and 360 patients in two parts, measured by time without the cancer worsening; the release does not say what the FDA answered, and Pfizer supplies drug with no payment disclosed.",
+   "so_what_zh": "Relay 计划为其平台发现的药物开展第二项、规模更大的三期试验：zovegalisib 联合辉瑞的 atirmociclib 和内分泌治疗，对比标准治疗，两部分分别入组 640 人和 360 人，以无进展生存期衡量；新闻稿未说明 FDA 的答复，辉瑞供药，未披露付款。",
+   "changes_view_en": "The trial appears on the registry and starts enrolling in early 2027, or the 2027 update of the three-drug Phase 1/2 data shows weaker results or side effects that force a redesign",
+   "changes_view_zh": "该试验出现在注册库并于 2027 年初开始入组，或 2027 年三药联合一/二期数据更新显示疗效转弱或副作用迫使方案修改",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-08"
+  },
+  {
+   "id": "registry:NCT06920693:status:COMPLETED",
+   "date": "2026-12-07",
+   "url": "https://clinicaltrials.gov/study/NCT06920693",
+   "source_kind": "independent",
+   "title_en": "Generate Biomedicines' first study of GB-7624 in healthy volunteers is now listed as completed: Phase 1, 40 participants, finished 24 August 2026; no results posted",
+   "title_zh": "Generate Biomedicines 的 GB-7624 首项健康志愿者研究在注册库中显示已完成：一期，40 人，2026 年 8 月 24 日结束；尚未公布结果",
+   "type": "trial",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "GENB",
+     "order": "first",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "The safety and dosing study of Generate's platform-made antibody is finished, but the registry carries no results and the company has not reported any, so it says nothing yet about whether the drug is tolerated or works.",
+   "so_what_zh": "Generate 这款由平台生成的抗体已完成安全性和剂量研究，但注册库没有结果，公司也未公布，因此目前还不能说明该药是否耐受或有效。",
+   "changes_view_en": "Generate reports the safety and blood-level data, or registers a trial of GB-7624 in patients",
+   "changes_view_zh": "Generate 公布安全性和血药浓度数据，或登记 GB-7624 的患者试验",
+   "confidence": "high",
+   "single_source": false,
+   "run": "2026-12-08"
+  },
+  {
+   "id": "registry:NCT06980116:status:ACTIVE_NOT_RECRUITING",
+   "date": "2026-12-07",
+   "url": "https://clinicaltrials.gov/study/NCT06980116",
+   "source_kind": "independent",
+   "title_en": "Recursion's Phase 1 trial of REC-3565 in B-cell cancers has stopped recruiting; the record still estimates 85 participants and a main result in June 2028",
+   "title_zh": "Recursion 的 REC-3565 治疗 B 细胞恶性肿瘤一期试验已停止招募；注册记录仍估计入组 85 人、主要结果在 2028 年 6 月",
+   "type": "trial",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "RXRX",
+     "order": "first",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "The registry gives no reason for closing enrolment and the planned size and dates are unchanged, so the record alone does not say whether the dose-finding trial filled or was cut short.",
+   "so_what_zh": "注册库未说明停止招募的原因，计划人数和日期也未变，仅凭这条记录无法判断这项剂量探索试验是已招满还是提前收缩。",
+   "changes_view_en": "Recursion says how many patients were enrolled and whether the combination part of the trial will go ahead",
+   "changes_view_zh": "Recursion 说明实际入组人数，以及试验的联合用药部分是否继续",
+   "confidence": "medium",
+   "single_source": false,
+   "run": "2026-12-08"
+  },
+  {
+   "id": "registry:NCT07932041:status:COMPLETED",
+   "date": "2026-12-07",
+   "url": "https://clinicaltrials.gov/study/NCT07932041",
+   "source_kind": "independent",
+   "title_en": "Insilico's ISM9528 single-dose study is listed as completed after five weeks with one participant; no results posted",
+   "title_zh": "英矽智能 ISM9528 单次给药研究在注册库中显示已完成：历时五周，仅一名受试者；尚未公布结果",
+   "type": "trial",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 0,
+   "names": [
+    {
+     "ticker": "3696.HK",
+     "order": "first",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "The Early Phase 1 study of this pain drug candidate ran from 29 October to 3 December 2026 in a single person, so it can show at most that one dose was taken; it is not a safety or efficacy result.",
+   "so_what_zh": "这款镇痛候选药物的早期一期研究于 2026 年 10 月 29 日至 12 月 3 日在一名受试者中进行，至多只能说明完成了一次给药，不构成安全性或疗效结果。",
+   "changes_view_en": "Insilico registers a standard Phase 1 trial of ISM9528 with a placebo group and more than a handful of participants",
+   "changes_view_zh": "英矽智能登记一项设有安慰剂组、受试者人数更多的 ISM9528 常规一期试验",
+   "confidence": "high",
+   "single_source": false,
+   "run": "2026-12-08"
+  },
+  {
    "id": "web:insilico-hansa-enzyme-collaboration",
    "date": "2026-12-04",
    "url": "https://www.prnewswire.com/news-releases/insilico-medicine-and-hansa-biopharma-announce-ai-driven-enzyme-discovery-collaboration-302957914.html",
@@ -8548,35 +8652,42 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-12-06T22:49:23Z",
-  "last_date": "2026-12-07",
+  "last_finish": "2026-12-07T22:50:04Z",
+  "last_date": "2026-12-08",
   "sources": {
-   "registry": "ok, 0 new",
+   "registry": "ok, 3 new",
    "sec_search": "ok, 0 new",
-   "sec_company": "ok, 0 new",
+   "sec_company": "ok, 2 new",
    "preprints": "ok, 0 new",
    "arxiv": "ok, 0 new",
    "regulators": "ok, 0 new",
-   "newsrooms": "ok, 0 new",
+   "newsrooms": "ok, 1 new",
    "model_hubs": "ok, 0 new",
-   "news_search": "ok, 47 new (22 over the cap, not listed)"
+   "news_search": "unreachable: RuntimeError"
   },
   "searched": [
-   "Work list: 25 news-search results, none a new event about the topics. Already scored, not repeated: Novo Nordisk Waltham site (2 December), Insilico and Hansa Biopharma (4 December), Pioneering Medicines PM-4907 first in human (3 December)",
-   "Absci ABS-201 interim data: no release with hair-growth results found; the open item stays (due 31 December)",
-   "Anthropic biology announcement, December 2026: nothing dated December; the BioTecNika item is a careers article promoting a training course, not scored",
-   "AI drug discovery collaboration with upfront payment, December 2026: only Gilead and Genesis (scored 2 December)",
-   "Schrödinger, Chai Discovery, Lilly newsrooms (one search): nothing in December",
-   "AI-designed drug Phase 2 results, December 2026: no new readout found",
-   "The Times, 'Overhyped or the cure for cancer?': the article itself was not found; a feature, not scored",
-   "Recursion, Insilico, Relay, AbCellera, XtalPi, 4 to 6 December: no announcement found; Relay's ASH presentation date added to open items",
-   "FDA guidance on AI in drug development, December 2026: nothing dated December",
-   "Opened: Relay Therapeutics third-quarter release on SEC EDGAR (4 November 2026)",
-   "Unreachable: investors.absci.com news releases (HTTP 403); Google News redirect links, so the originals of The Times, Live Trading News and Google Research (NeurIPS) items were not read",
-   "Not searched this run: Novo Nordisk, Thermo Fisher and NMPA newsrooms",
-   "Skipped as not events about the topics: stock-quote, valuation and competitor pages (Tempus, Lilly, Generate), market-wrap and dividend articles, Thai FDA chest X-ray software, Anthropic careers listing, CatalYm funding, EyePoint investor notice, MediPharm Labs, Bayer tariffs, Nvidia and encryption reports from Reuters, FDA ultra-processed foods page, King Charles speech"
+   "news_search in the work list was unreachable (RuntimeError); replaced by web searches below, which mostly returned older pages, so news since 5 December may be missing",
+   "Opened Lilly 8-K of 7 Dec 2026 (sec:0000059478-26-000127): dividend raised to US$1.99 and a US$30B buyback; not about AI or R&D, not scored",
+   "Opened Anthropic 'Can coding agents accelerate social science?' (7 Dec 2026): a randomised study of social scientists, not life sciences; not scored",
+   "Opened Relay 8-K and its exhibit 99.1",
+   "clinicaltrials.gov study pages returned only the page shell; the three registry records were read through the registry's API instead",
+   "search: AI drug discovery collaboration upfront payment December 2026 - nothing new",
+   "search: \"AI-designed\" OR \"AI-discovered\" drug Phase 2 results December 2026 - nothing new",
+   "search: Absci ABS-201 interim data hair loss December 2026 - 13-week interim data not found yet; open item stays",
+   "search: Lilly / Novo Nordisk / Schrödinger / Chai Discovery AI announcements 7 December 2026 - nothing new",
+   "search: FDA guidance artificial intelligence drug development December 2026 - nothing new",
+   "search: Generate Biomedicines GB-7624 Phase 1 results - no results reported",
+   "search (extended): AI drug discovery news week of 7 December 2026 - only items already on file (Genesis-Gilead, Insilico-Hansa); Noah AI-HiFiBiO agreement seen in results, original not opened, not scored",
+   "search: NMPA 人工智能 药物研发 指导原则 2026年12月 - nothing new",
+   "search: Recursion EXS73565 / REC-3565 enrolment update - no company statement found"
   ],
-  "followups": [],
+  "followups": [
+   {
+    "text_en": "Relay's release names two dated read-outs: zovegalisib in vascular anomalies at the ASH meeting on 14 December 2026 (already on the open list), and an update of the three-drug breast cancer data in 2027.",
+    "text_zh": "Relay 的新闻稿提到两个有日期的数据节点：2026 年 12 月 14 日在 ASH 年会公布 zovegalisib 治疗血管异常的数据（已在待跟踪清单中），以及 2027 年更新三药联合治疗乳腺癌的数据。",
+    "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
+   }
+  ],
   "weekly": "2026-12-07"
  },
  "guide": {
@@ -8740,6 +8851,13 @@
    "text_en": "Relay Therapeutics: updated ReInspire data for zovegalisib in vascular anomalies, due in an oral presentation at the ASH meeting on 14 December 2026.",
    "text_zh": "Relay Therapeutics：zovegalisib 治疗血管异常的 ReInspire 试验更新数据，将于 2026 年 12 月 14 日在 ASH 年会口头报告中公布。",
    "url": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526447250/rlay-ex99_1.htm"
+  },
+  {
+   "id": "relay-zovegalisib-1l-phase3-start",
+   "due": "2027-04-30",
+   "text_en": "Relay Therapeutics: does the front-line Phase 3 trial of zovegalisib with atirmociclib appear on the registry and start in early 2027 as stated?",
+   "text_zh": "Relay Therapeutics：zovegalisib 联合 atirmociclib 的一线三期试验是否如其所述出现在注册库并于 2027 年初启动？",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
   }
  ],
  "disclaimer": {
@@ -8973,7 +9091,7 @@
     "as_of": "2026-12-04",
     "price": 126.0,
     "currency": "USD",
-    "mcap_usd": 1533742896862.0,
+    "mcap_usd": 1531231164829.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 128.27,
@@ -9085,7 +9203,7 @@
     "as_of": "2026-12-04",
     "price": 138.81,
     "currency": "USD",
-    "mcap_usd": 3154690000000.0,
+    "mcap_usd": 3152762000000.0,
     "pe": 17.5,
     "pe_fiscal_year": false,
     "hi52": 243.37,
@@ -9270,7 +9388,7 @@
     "as_of": "2026-12-04",
     "price": 1424.07,
     "currency": "USD",
-    "mcap_usd": 1337974526265.0,
+    "mcap_usd": 1343642609152.0,
     "pe": 46.2,
     "pe_fiscal_year": false,
     "hi52": 1475.25,
@@ -9459,7 +9577,7 @@
     "as_of": "2026-12-04",
     "price": 41.23,
     "currency": "USD",
-    "mcap_usd": 181987944372.0,
+    "mcap_usd": 181213056531.0,
     "pe": 12.3,
     "pe_fiscal_year": true,
     "hi52": 64.16,
@@ -9679,7 +9797,7 @@
     "as_of": "2026-12-04",
     "price": 3.21,
     "currency": "USD",
-    "mcap_usd": 1911870925.0,
+    "mcap_usd": 1943008888.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 5.24,
@@ -10104,7 +10222,7 @@
     "as_of": "2026-12-04",
     "price": 13.25,
     "currency": "USD",
-    "mcap_usd": 1621454125.0,
+    "mcap_usd": 1636945725.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 22.67,
@@ -10275,7 +10393,7 @@
     "as_of": "2026-12-04",
     "price": 25.47,
     "currency": "USD",
-    "mcap_usd": 1833775118.0,
+    "mcap_usd": 1842409065.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 34.0,
@@ -10473,7 +10591,7 @@
     "as_of": "2026-12-04",
     "price": 11.16,
     "currency": "USD",
-    "mcap_usd": 1803466256.0,
+    "mcap_usd": 1877746955.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 12.54,
@@ -10678,7 +10796,7 @@
     "as_of": "2026-12-04",
     "price": 12.47,
     "currency": "USD",
-    "mcap_usd": 3752839625.0,
+    "mcap_usd": 3726742855.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 15.02,
@@ -10897,7 +11015,7 @@
     "as_of": "2026-12-04",
     "price": 19.87,
     "currency": "USD",
-    "mcap_usd": 4233583445.0,
+    "mcap_usd": 4251260203.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 21.27,
@@ -11098,7 +11216,7 @@
     "as_of": "2026-12-04",
     "price": 18.68,
     "currency": "USD",
-    "mcap_usd": 894266620.0,
+    "mcap_usd": 936594425.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 25.0,
@@ -11192,7 +11310,7 @@
     "as_of": "2026-12-04",
     "price": 63.09,
     "currency": "USD",
-    "mcap_usd": 12018893435.0,
+    "mcap_usd": 12085796247.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 89.09,
@@ -11589,7 +11707,7 @@
     "as_of": "2026-12-04",
     "price": 705.92,
     "currency": "USD",
-    "mcap_usd": 262825430966.0,
+    "mcap_usd": 262895828981.0,
     "pe": 37.2,
     "pe_fiscal_year": false,
     "hi52": 727.56,
@@ -11925,7 +12043,7 @@
     "as_of": "2026-12-04",
     "price": 174.92,
     "currency": "USD",
-    "mcap_usd": 214057762038.0,
+    "mcap_usd": 214963085192.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 179.68,
@@ -12278,7 +12396,7 @@
     "as_of": "2026-12-04",
     "price": 0.24,
     "currency": "USD",
-    "mcap_usd": 3504579.0,
+    "mcap_usd": 3908098.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": null,
@@ -12440,7 +12558,7 @@
     "as_of": "2026-12-04",
     "price": 2.56,
     "currency": "USD",
-    "mcap_usd": 23772383.0,
+    "mcap_usd": 22411115.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 6.92,
@@ -12981,7 +13099,7 @@
     "as_of": "2026-12-04",
     "price": 5.48,
     "currency": "USD",
-    "mcap_usd": 237605492.0,
+    "mcap_usd": 237145906.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": null,
@@ -13101,7 +13219,7 @@
     "as_of": "2026-12-04",
     "price": 20.02,
     "currency": "USD",
-    "mcap_usd": 1332654458.0,
+    "mcap_usd": 1343743804.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": null,
@@ -13259,7 +13377,7 @@
     "as_of": "2026-12-04",
     "price": 2.4,
     "currency": "USD",
-    "mcap_usd": 221800971.0,
+    "mcap_usd": 217544663.0,
     "pe": 6.3,
     "pe_fiscal_year": false,
     "hi52": 3.23,
@@ -13447,7 +13565,7 @@
     "as_of": "2026-12-04",
     "price": 285.39,
     "currency": "USD",
-    "mcap_usd": 3553150410000.0,
+    "mcap_usd": 3537844380000.0,
     "pe": 14.9,
     "pe_fiscal_year": false,
     "hi52": 408.61,
@@ -13635,7 +13753,7 @@
     "as_of": "2026-12-04",
     "price": 450.0,
     "currency": "USD",
-    "mcap_usd": 3354338559812.0,
+    "mcap_usd": 3406543964893.0,
     "pe": 23.5,
     "pe_fiscal_year": false,
     "hi52": 559.15,
@@ -13823,7 +13941,7 @@
     "as_of": "2026-12-04",
     "price": 254.52,
     "currency": "USD",
-    "mcap_usd": 2766919895431.0,
+    "mcap_usd": 2760702340905.0,
     "pe": 20.6,
     "pe_fiscal_year": false,
     "hi52": 287.2,
@@ -14012,7 +14130,7 @@
     "as_of": "2026-12-04",
     "price": 232.6,
     "currency": "USD",
-    "mcap_usd": 164682493175.0,
+    "mcap_usd": 164102080253.0,
     "pe": 38.1,
     "pe_fiscal_year": false,
     "hi52": 242.8,
@@ -14200,7 +14318,7 @@
     "as_of": "2026-12-04",
     "price": 265.18,
     "currency": "USD",
-    "mcap_usd": 43284720000.0,
+    "mcap_usd": 43464352000.0,
     "pe": 32.3,
     "pe_fiscal_year": false,
     "hi52": 284.5,
@@ -14384,7 +14502,7 @@
     "as_of": "2026-12-04",
     "price": 11.15,
     "currency": "USD",
-    "mcap_usd": 1719164141.0,
+    "mcap_usd": 1724503160.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 12.61,
@@ -14568,7 +14686,7 @@
     "as_of": "2026-12-04",
     "price": 274.73,
     "currency": "USD",
-    "mcap_usd": 45937206464.0,
+    "mcap_usd": 46020728657.0,
     "pe": 42.4,
     "pe_fiscal_year": false,
     "hi52": 325.99,
@@ -14778,7 +14896,7 @@
     "as_of": "2026-12-04",
     "price": 23.12,
     "currency": "USD",
-    "mcap_usd": 72651147227.0,
+    "mcap_usd": 72565831423.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 23.21,
@@ -14967,7 +15085,7 @@
     "as_of": "2026-12-04",
     "price": 156.41,
     "currency": "USD",
-    "mcap_usd": 299398539193.0,
+    "mcap_usd": 299665680429.0,
     "pe": 21.9,
     "pe_fiscal_year": true,
     "hi52": 170.46,
@@ -15152,7 +15270,7 @@
     "as_of": "2026-12-04",
     "price": 144.56,
     "currency": "USD",
-    "mcap_usd": 352098715389.0,
+    "mcap_usd": 352604090755.0,
     "pe": 146.0,
     "pe_fiscal_year": false,
     "hi52": 156.92,
@@ -15297,8 +15415,10 @@
   }
  },
  "today_block": {
-  "signal_ids": [],
-  "signals_run": "2026-12-06",
+  "signal_ids": [
+   "sec:0001193125-26-488894"
+  ],
+  "signals_run": "2026-12-08",
   "event_ids": [
    "NCT06920693:status:COMPLETED",
    "NCT06980116:status:ACTIVE_NOT_RECRUITING",
@@ -22572,6 +22692,11 @@
   ],
   "lifespan": [
    {
+    "title": "A Telomere-Focused Approach to Arthritis",
+    "url": "https://lifespan.io/a-telomere-focused-approach-to-arthritis/",
+    "date": "2026-12-07"
+   },
+   {
     "title": "Exercise Stimulates Vagus Nerve Activity in Mice",
     "url": "https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/",
     "date": "2026-12-04"
@@ -22590,14 +22715,14 @@
     "title": "Rejuvenation Roundup November 2026",
     "url": "https://lifespan.io/rejuvenation-roundup-november-2026/",
     "date": "2026-12-01"
-   },
-   {
-    "title": "The Future of Longevity Is Ours to Shape",
-    "url": "https://lifespan.io/the-future-of-longevity-is-ours-to-shape/",
-    "date": "2026-12-01"
    }
   ],
   "fightaging": [
+   {
+    "title": "Self-Amplifying Neurodegeneration, a Triangular Relationship Between Pathologies",
+    "url": "https://www.fightaging.org/archives/2026/12/self-amplifying-neurodegeneration-a-triangular-relationship-between-pathologies/",
+    "date": "2026-12-07"
+   },
    {
     "title": "A Review of What is Known and Unknown in the Relationship Between Physical Activity and Aging",
     "url": "https://www.fightaging.org/archives/2026/12/a-review-of-what-is-known-and-unknown-in-the-relationship-between-physical-activity-and-aging/",
@@ -22616,11 +22741,6 @@
    {
     "title": "Mammalian Heart Muscle is Poorly Regenerative Because it is Constantly Active",
     "url": "https://www.fightaging.org/archives/2026/12/mammalian-heart-muscle-is-poorly-regenerative-because-it-is-constantly-active/",
-    "date": "2026-12-04"
-   },
-   {
-    "title": "An Engineered Protein Reduces a Point of Structural Failure in Aged Oocytes",
-    "url": "https://www.fightaging.org/archives/2026/12/an-engineered-protein-reduces-a-point-of-structural-failure-in-aged-oocytes/",
     "date": "2026-12-04"
    }
   ],
