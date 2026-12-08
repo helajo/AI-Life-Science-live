@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-08T16:55:58Z",
+ "generated_at": "2026-12-08T22:51:25Z",
  "today": "2026-12-08",
  "baseline": "2026-11-19",
  "sources": {
@@ -7190,6 +7190,143 @@
  ],
  "signals": [
   {
+   "id": "news:gv20-therapeutics-reports-2026-progress-in-advancing-first-end-to-end-",
+   "date": "2026-12-08",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-gv20-therapeutics-reports-2026-progress-in-advancing-first-end-to-end-ai-discovered-cancer-therapy",
+   "source_kind": "company",
+   "title_en": "GV20 Therapeutics says its antibody GV20-0251 has moved into tumour-specific groups in a China combination trial and plans a randomised Phase 2 in 2027; no response rates given",
+   "title_zh": "GV20 Therapeutics 称其抗体 GV20-0251 在中国联合用药试验中已进入按肿瘤类型分组的扩展阶段，并计划 2027 年启动随机二期；未给出缓解率",
+   "type": "trial",
+   "direction": "neutral",
+   "evidence": 1,
+   "market": 0,
+   "names": [],
+   "so_what_en": "The update from privately held GV20 gives one patient's story (no evidence of disease after two years on the drug with Keytruda) and no group-level numbers, so its claim to be the first cancer drug found end to end by AI rests on trial progress, not on a controlled result.",
+   "so_what_zh": "未上市的 GV20 在这份更新中只讲了一名患者的情况（与 Keytruda 联用两年后未见疾病证据），没有群体数据；其“首个端到端由 AI 发现的抗癌药”的说法依据的是试验进度，而非对照试验结果。",
+   "changes_view_en": "GV20 reports response rates for the lung, liver or breast cancer groups, or the randomised Phase 2 trial appears on the registry",
+   "changes_view_zh": "GV20 公布肺癌、肝癌或乳腺癌组的缓解率，或随机二期试验出现在注册库中",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-09"
+  },
+  {
+   "id": "registry:NCT07905560:status:RECRUITING",
+   "date": "2026-12-08",
+   "url": "https://clinicaltrials.gov/study/NCT07905560",
+   "source_kind": "independent",
+   "title_en": "Superluminal's first human study of SUN-0864, its oral obesity drug, is now recruiting: Phase 1, 138 healthy and overweight adults, placebo-controlled",
+   "title_zh": "Superluminal 口服肥胖药 SUN-0864 的首项人体研究已开始招募：一期，138 名健康及超重成人，安慰剂对照",
+   "type": "trial",
+   "direction": "positive",
+   "evidence": 1,
+   "market": 0,
+   "names": [],
+   "so_what_en": "A drug the company attributes to its own AI platform has reached people; the study measures side effects, not weight loss, and the registry puts its main result in January 2028.",
+   "so_what_zh": "一款公司称出自其自有 AI 平台的药物已进入人体试验；该研究考察的是不良反应而非减重效果，注册库显示主要结果预计在 2028 年 1 月。",
+   "changes_view_en": "Superluminal reports safety or weight data from the multiple-dose part, or the trial is paused or stopped",
+   "changes_view_zh": "Superluminal 公布多次给药部分的安全性或体重数据，或该试验被暂停或终止",
+   "confidence": "high",
+   "single_source": false,
+   "run": "2026-12-09"
+  },
+  {
+   "id": "newsroom:https://www.chaidiscovery.com/news/gilead-partnership",
+   "date": "2026-12-08",
+   "url": "https://www.chaidiscovery.com/news/gilead-partnership",
+   "source_kind": "company",
+   "title_en": "Gilead will use Chai Discovery's antibody design models across its early research after testing them in its own labs; no financial terms disclosed",
+   "title_zh": "吉利德在自有实验室测试后，将在早期研究中全面使用 Chai Discovery 的抗体设计模型；未披露财务条款",
+   "type": "deal",
+   "direction": "positive",
+   "evidence": 0,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "GILD",
+     "order": "first",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "Chai says Gilead's own lab tests on a wide set of targets gave strong binders, some at picomolar strength, but the release gives no counts, no payment and no named programme; it is Chai's third large-pharma agreement on file here after Lilly-era deals with Bristol Myers Squibb and Roche.",
+   "so_what_zh": "Chai 称吉利德在多个靶点上的自有实验得到了强结合分子，部分达到皮摩尔级，但新闻稿没有给出数量、付款或具体项目；这是本站记录的 Chai 继百时美施贵宝和罗氏之后又一项大药企协议。",
+   "changes_view_en": "Gilead or Chai discloses a payment, the number of targets, or a Chai-designed antibody that enters a registered trial",
+   "changes_view_zh": "吉利德或 Chai 披露付款金额、靶点数量，或有 Chai 设计的抗体进入已注册的临床试验",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-09"
+  },
+  {
+   "id": "news:anthropic-pact-makes-lab-firm-tecan-a-top-stock-on-ai-drug-bets",
+   "date": "2026-12-08",
+   "url": "https://longbridge.com/en/news/308051549",
+   "source_kind": "independent",
+   "title_en": "Report: shares of Swiss lab-automation maker Tecan have nearly doubled in 2026, helped by its link to Anthropic's lab-equipment initiative; the tie brings no revenue by itself",
+   "title_zh": "报道：瑞士实验室自动化公司 Tecan 股价 2026 年接近翻倍，部分得益于其加入 Anthropic 的实验室设备计划；该合作本身不带来收入",
+   "type": "other",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "ANT",
+     "order": "first",
+     "direction": "neutral"
+    },
+    {
+     "ticker": "NVDA",
+     "order": "second",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "This is money moving on an expectation: the report (a reprint of a Bloomberg story) says Tecan trades at 32 times forward earnings against a five-year average of 27, while its chief executive says the effect of AI on sales cannot yet be quantified.",
+   "so_what_zh": "这是资金基于预期的流动：报道（转述彭博社文章）称 Tecan 的预期市盈率为 32 倍，高于五年均值 27 倍，而其首席执行官表示 AI 对销售的影响尚无法量化。",
+   "changes_view_en": "Tecan or another lab-instrument maker reports orders or revenue it attributes to AI-run experiments",
+   "changes_view_zh": "Tecan 或其他实验室仪器公司报告可归因于 AI 驱动实验的订单或收入",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-09"
+  },
+  {
+   "id": "news:medra-announces-collaboration-with-bristol-myers-squibb-to-advance-clo",
+   "date": "2026-12-08",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-medra-announces-collaboration-with-bristol-myers-squibb-to-advance-closed-loop-therapeutic-discovery",
+   "source_kind": "company",
+   "title_en": "Bristol Myers Squibb will use Medra's robot lab and AI software to make and purify proteins for its discovery teams; no financial terms disclosed",
+   "title_zh": "百时美施贵宝将使用 Medra 的机器人实验室和 AI 软件为其药物发现团队表达和纯化蛋白；未披露财务条款",
+   "type": "deal",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 0,
+   "names": [],
+   "so_what_en": "The work is lab throughput (protein expression, purification and analytics), not drug design, and the release from privately held Medra gives no payment, duration or performance figure.",
+   "so_what_zh": "合作内容是实验室通量（蛋白表达、纯化和分析），不是药物设计；未上市的 Medra 在新闻稿中没有给出付款、期限或性能数字。",
+   "changes_view_en": "Bristol Myers Squibb reports how much faster or cheaper its protein supply became, or the terms are disclosed",
+   "changes_view_zh": "百时美施贵宝报告其蛋白供应加快或降本的幅度，或披露合作条款",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-09"
+  },
+  {
+   "id": "news:immune-ai-startup-epana-emerges-from-stealth-with-118-million-to-pursu",
+   "date": "2026-12-08",
+   "url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
+   "source_kind": "independent",
+   "title_en": "Epana, a San Francisco company using an AI model of the immune system, launches with a US$118M Series A; no drug or target named",
+   "title_zh": "旧金山公司 Epana 以免疫系统 AI 模型为基础，携 1.18 亿美元 A 轮融资亮相；未公布任何药物或靶点",
+   "type": "funding",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 0,
+   "names": [],
+   "so_what_en": "Funding only: the round was led by Dimension Capital, Perceptive Advisors and Hummingbird, and the company has not said which drugs or targets come first; other reports name Eli Lilly as an investor, which the page opened does not confirm.",
+   "so_what_zh": "仅为融资：本轮由 Dimension Capital、Perceptive Advisors 和 Hummingbird 领投，公司尚未说明首批药物或靶点；另有报道称礼来参投，但本次打开的页面未予证实。",
+   "changes_view_en": "Epana names a drug candidate and a trial appears on the registry",
+   "changes_view_zh": "Epana 公布候选药物，并且注册库中出现其临床试验",
+   "confidence": "medium",
+   "single_source": false,
+   "run": "2026-12-09"
+  },
+  {
    "id": "sec:0001193125-26-488894",
    "date": "2026-12-07",
    "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm",
@@ -7214,6 +7351,26 @@
    "confidence": "medium",
    "single_source": true,
    "run": "2026-12-08"
+  },
+  {
+   "id": "arxiv:2612.10898v1",
+   "date": "2026-12-07",
+   "url": "https://arxiv.org/abs/2612.10898v1",
+   "source_kind": "company",
+   "title_en": "Preprint: DiscoMol learns the training rule for molecule-property predictors and claims competitive public-benchmark scores without large pre-trained models",
+   "title_zh": "预印本：DiscoMol 让模型自行学习分子性质预测器的训练规则，称无需大型预训练模型即可在公开基准上取得有竞争力的成绩",
+   "type": "benchmark",
+   "direction": "neutral",
+   "evidence": 1,
+   "market": 0,
+   "names": [],
+   "so_what_en": "An academic method paper (accepted at AAAI 2027) scored by its own authors on MoleculeNet; the abstract gives no numbers and says results depend on the model and the mix of tasks.",
+   "so_what_zh": "这是一篇学术方法论文（已被 AAAI 2027 接收），由作者自行在 MoleculeNet 上评测；摘要没有给出数字，并称结果取决于模型结构和任务组合。",
+   "changes_view_en": "An independent group reproduces the scores, or a drug company reports using the method on its own data",
+   "changes_view_zh": "有独立团队复现这些成绩，或有药企报告在自有数据上使用该方法",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-09"
   },
   {
    "id": "registry:NCT06920693:status:COMPLETED",
@@ -8665,40 +8822,38 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-12-07T22:50:04Z",
-  "last_date": "2026-12-08",
+  "last_finish": "2026-12-08T22:51:15Z",
+  "last_date": "2026-12-09",
   "sources": {
-   "registry": "ok, 3 new",
+   "registry": "ok, 1 new",
    "sec_search": "ok, 0 new",
-   "sec_company": "ok, 2 new",
+   "sec_company": "ok, 0 new",
    "preprints": "ok, 0 new",
-   "arxiv": "ok, 0 new",
+   "arxiv": "ok, 2 new",
    "regulators": "ok, 0 new",
-   "newsrooms": "ok, 1 new",
+   "newsrooms": "ok, 2 new",
    "model_hubs": "ok, 0 new",
-   "news_search": "unreachable: RuntimeError"
+   "news_search": "ok, 85 new (60 over the cap, not listed)"
   },
   "searched": [
-   "news_search in the work list was unreachable (RuntimeError); replaced by web searches below, which mostly returned older pages, so news since 5 December may be missing",
-   "Opened Lilly 8-K of 7 Dec 2026 (sec:0000059478-26-000127): dividend raised to US$1.99 and a US$30B buyback; not about AI or R&D, not scored",
-   "Opened Anthropic 'Can coding agents accelerate social science?' (7 Dec 2026): a randomised study of social scientists, not life sciences; not scored",
-   "Opened Relay 8-K and its exhibit 99.1",
-   "clinicaltrials.gov study pages returned only the page shell; the three registry records were read through the registry's API instead",
-   "search: AI drug discovery collaboration upfront payment December 2026 - nothing new",
-   "search: \"AI-designed\" OR \"AI-discovered\" drug Phase 2 results December 2026 - nothing new",
-   "search: Absci ABS-201 interim data hair loss December 2026 - 13-week interim data not found yet; open item stays",
-   "search: Lilly / Novo Nordisk / Schrödinger / Chai Discovery AI announcements 7 December 2026 - nothing new",
-   "search: FDA guidance artificial intelligence drug development December 2026 - nothing new",
-   "search: Generate Biomedicines GB-7624 Phase 1 results - no results reported",
-   "search (extended): AI drug discovery news week of 7 December 2026 - only items already on file (Genesis-Gilead, Insilico-Hansa); Noah AI-HiFiBiO agreement seen in results, original not opened, not scored",
-   "search: NMPA 人工智能 药物研发 指导原则 2026年12月 - nothing new",
-   "search: Recursion EXS73565 / REC-3565 enrolment update - no company statement found"
+   "13 web searches: Medra + Bristol Myers Squibb (2), Tecan + Anthropic (2), Structure Therapeutics aleniglipron Phase 2 results (2), GV20 Therapeutics 2026 progress (2), Epana US$118M launch (2), Takeda TAK-279 ulcerative colitis Phase 2 results, Absci ABS-201 interim data, Angxin Biotech + Hansoh.",
+   "Registry records for NCT07905560, NCT07400588, NCT07169942, NCT06254950 and NCT05975983 read through the ClinicalTrials.gov API (the web page showed a browser check): none has results posted.",
+   "Results due: no result found for NCT07400588, NCT07169942 (Structure), NCT06254950 (Takeda TAK-279, ulcerative colitis) or NCT05975983 (Insilico INS018_055, still recruiting).",
+   "Unreachable: Google News redirect links (no article text); theedgesingapore.com, fourweekmba.com (403) and moomoo/futunn (empty page) for the Bloomberg story on Tecan, read instead as the Longbridge reprint; structuretx.gcs-web.com news page (403); en.wowtale.net on Epana (403); fiercebiotech.com article on Chai's pharma deals (403).",
+   "Not scored because the original could not be opened: Angxin Biotech and Hansoh (36Kr, RMB 317M cooperation), DeepCyte and QT Sense (Drug Target Review).",
+   "Skipped as off-topic or not a new event: Novo Nordisk's post-hoc Wegovy menopause analyses (no AI), arXiv 2612.05134v2 (revision of a preprint scored on 3 December), Thermo Fisher Exent clearance, FDA rare-disease framework articles, OpenAI Foundation maternal-health grant, AI labs funding behavioural science, conference and opinion pieces.",
+   "No text addressing the scanner was found in the pages read."
   ],
   "followups": [
    {
-    "text_en": "Relay's release names two dated read-outs: zovegalisib in vascular anomalies at the ASH meeting on 14 December 2026 (already on the open list), and an update of the three-drug breast cancer data in 2027.",
-    "text_zh": "Relay 的新闻稿提到两个有日期的数据节点：2026 年 12 月 14 日在 ASH 年会公布 zovegalisib 治疗血管异常的数据（已在待跟踪清单中），以及 2027 年更新三药联合治疗乳腺癌的数据。",
-    "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
+    "text_en": "Absci: the 13-week interim data for ABS-201 in pattern hair loss, expected in December, were not out as of this run.",
+    "text_zh": "Absci：ABS-201 治疗雄激素性脱发的 13 周中期数据预计 12 月公布，截至本次扫描尚未发布。",
+    "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm"
+   },
+   {
+    "text_en": "Structure Therapeutics: the two completed Phase 2 studies of aleniglipron (type 2 diabetes, body composition) have no result on the registry; the company's filings place both in the fourth quarter of 2026.",
+    "text_zh": "Structure Therapeutics：aleniglipron 两项已完成的二期研究（2 型糖尿病、身体成分）在注册库中尚无结果；公司文件称两者均在 2026 年第四季度公布。",
+    "url": "https://clinicaltrials.gov/study/NCT07400588"
    }
   ],
   "weekly": "2026-12-07"
@@ -9104,7 +9259,7 @@
     "as_of": "2026-12-07",
     "price": 115.68,
     "currency": "USD",
-    "mcap_usd": 1517350540439.0,
+    "mcap_usd": 1542335664341.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 128.27,
@@ -9217,7 +9372,7 @@
     "as_of": "2026-12-07",
     "price": 130.87,
     "currency": "USD",
-    "mcap_usd": 3126006180000.0,
+    "mcap_usd": 3126252000000.0,
     "pe": 16.5,
     "pe_fiscal_year": false,
     "hi52": 243.37,
@@ -9402,7 +9557,7 @@
     "as_of": "2026-12-07",
     "price": 1428.54,
     "currency": "USD",
-    "mcap_usd": 1349522265595.0,
+    "mcap_usd": 1338943587722.0,
     "pe": 46.4,
     "pe_fiscal_year": false,
     "hi52": 1475.25,
@@ -9591,7 +9746,7 @@
     "as_of": "2026-12-07",
     "price": 40.91,
     "currency": "USD",
-    "mcap_usd": 181345894447.0,
+    "mcap_usd": 180327470427.0,
     "pe": 12.2,
     "pe_fiscal_year": true,
     "hi52": 64.16,
@@ -9811,7 +9966,7 @@
     "as_of": "2026-12-07",
     "price": 3.11,
     "currency": "USD",
-    "mcap_usd": 1918098518.0,
+    "mcap_usd": 1936781295.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 5.24,
@@ -10237,7 +10392,7 @@
     "as_of": "2026-12-07",
     "price": 12.68,
     "currency": "USD",
-    "mcap_usd": 1602089625.0,
+    "mcap_usd": 1576915775.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 22.67,
@@ -10408,7 +10563,7 @@
     "as_of": "2026-12-07",
     "price": 24.51,
     "currency": "USD",
-    "mcap_usd": 1835659571.0,
+    "mcap_usd": 1828895062.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 34.0,
@@ -10606,7 +10761,7 @@
     "as_of": "2026-12-07",
     "price": 10.85,
     "currency": "USD",
-    "mcap_usd": 1774099469.0,
+    "mcap_usd": 1753369972.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 12.54,
@@ -10811,7 +10966,7 @@
     "as_of": "2026-12-07",
     "price": 11.41,
     "currency": "USD",
-    "mcap_usd": 3746307267.0,
+    "mcap_usd": 3684903103.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 15.02,
@@ -11030,7 +11185,7 @@
     "as_of": "2026-12-07",
     "price": 19.24,
     "currency": "USD",
-    "mcap_usd": 4078911816.0,
+    "mcap_usd": 3939707350.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 21.27,
@@ -11231,7 +11386,7 @@
     "as_of": "2026-12-07",
     "price": 19.16,
     "currency": "USD",
-    "mcap_usd": 842641379.0,
+    "mcap_usd": 844598734.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 25.0,
@@ -11326,7 +11481,7 @@
     "as_of": "2026-12-07",
     "price": 61.42,
     "currency": "USD",
-    "mcap_usd": 11965764731.0,
+    "mcap_usd": 12233375980.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 89.09,
@@ -11723,7 +11878,7 @@
     "as_of": "2026-12-07",
     "price": 709.34,
     "currency": "USD",
-    "mcap_usd": 264581676180.0,
+    "mcap_usd": 264552034911.0,
     "pe": 37.4,
     "pe_fiscal_year": false,
     "hi52": 727.56,
@@ -11891,7 +12046,7 @@
     "as_of": "2026-12-07",
     "price": 189.3,
     "currency": "USD",
-    "mcap_usd": 293259904360.0,
+    "mcap_usd": 291693328470.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 212.71,
@@ -12059,7 +12214,7 @@
     "as_of": "2026-12-07",
     "price": 173.35,
     "currency": "USD",
-    "mcap_usd": 213946007529.0,
+    "mcap_usd": 212978543410.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 179.68,
@@ -12412,7 +12567,7 @@
     "as_of": "2026-12-07",
     "price": 0.25,
     "currency": "USD",
-    "mcap_usd": 3790537.0,
+    "mcap_usd": 3787360.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": null,
@@ -12574,7 +12729,7 @@
     "as_of": "2026-12-07",
     "price": 2.39,
     "currency": "USD",
-    "mcap_usd": 21396620.0,
+    "mcap_usd": 21488847.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 6.92,
@@ -13115,7 +13270,7 @@
     "as_of": "2026-12-07",
     "price": 5.17,
     "currency": "USD",
-    "mcap_usd": 225656279.0,
+    "mcap_usd": 231171300.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": null,
@@ -13235,7 +13390,7 @@
     "as_of": "2026-12-07",
     "price": 18.76,
     "currency": "USD",
-    "mcap_usd": 1357353131.0,
+    "mcap_usd": 1325853375.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 94.9,
@@ -13520,7 +13675,7 @@
     "as_of": "2026-12-07",
     "price": 2.29,
     "currency": "USD",
-    "mcap_usd": 218963432.0,
+    "mcap_usd": 220382202.0,
     "pe": 6.0,
     "pe_fiscal_year": false,
     "hi52": 3.23,
@@ -13708,7 +13863,7 @@
     "as_of": "2026-12-07",
     "price": 287.75,
     "currency": "USD",
-    "mcap_usd": 3509322300000.0,
+    "mcap_usd": 3497827410000.0,
     "pe": 15.0,
     "pe_fiscal_year": false,
     "hi52": 408.61,
@@ -13896,7 +14051,7 @@
     "as_of": "2026-12-07",
     "price": 458.57,
     "currency": "USD",
-    "mcap_usd": 3491128320841.0,
+    "mcap_usd": 3540958086285.0,
     "pe": 23.9,
     "pe_fiscal_year": false,
     "hi52": 559.15,
@@ -14084,7 +14239,7 @@
     "as_of": "2026-12-07",
     "price": 255.26,
     "currency": "USD",
-    "mcap_usd": 2806863628333.0,
+    "mcap_usd": 2802873580298.0,
     "pe": 20.6,
     "pe_fiscal_year": false,
     "hi52": 287.2,
@@ -14273,7 +14428,7 @@
     "as_of": "2026-12-07",
     "price": 233.3,
     "currency": "USD",
-    "mcap_usd": 164951593712.0,
+    "mcap_usd": 165716683473.0,
     "pe": 38.2,
     "pe_fiscal_year": false,
     "hi52": 242.8,
@@ -14461,7 +14616,7 @@
     "as_of": "2026-12-07",
     "price": 263.74,
     "currency": "USD",
-    "mcap_usd": 44060928000.0,
+    "mcap_usd": 43863168000.0,
     "pe": 32.1,
     "pe_fiscal_year": false,
     "hi52": 284.5,
@@ -14645,7 +14800,7 @@
     "as_of": "2026-12-07",
     "price": 11.31,
     "currency": "USD",
-    "mcap_usd": 1681028290.0,
+    "mcap_usd": 1693231762.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 12.61,
@@ -14829,7 +14984,7 @@
     "as_of": "2026-12-07",
     "price": 280.92,
     "currency": "USD",
-    "mcap_usd": 45232999733.0,
+    "mcap_usd": 45776712837.0,
     "pe": 43.4,
     "pe_fiscal_year": false,
     "hi52": 325.99,
@@ -15039,7 +15194,7 @@
     "as_of": "2026-12-07",
     "price": 22.97,
     "currency": "USD",
-    "mcap_usd": 71775870271.0,
+    "mcap_usd": 71301893580.0,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 23.22,
@@ -15228,7 +15383,7 @@
     "as_of": "2026-12-07",
     "price": 157.03,
     "currency": "USD",
-    "mcap_usd": 298349055770.0,
+    "mcap_usd": 298091455293.0,
     "pe": 22.0,
     "pe_fiscal_year": true,
     "hi52": 170.46,
@@ -15413,7 +15568,7 @@
     "as_of": "2026-12-07",
     "price": 143.05,
     "currency": "USD",
-    "mcap_usd": 355759605235.0,
+    "mcap_usd": 354477677478.0,
     "pe": 144.5,
     "pe_fiscal_year": false,
     "hi52": 156.92,
@@ -15558,10 +15713,8 @@
   }
  },
  "today_block": {
-  "signal_ids": [
-   "sec:0001193125-26-488894"
-  ],
-  "signals_run": "2026-12-08",
+  "signal_ids": [],
+  "signals_run": "2026-12-09",
   "event_ids": [
    "NCT07905560:status:RECRUITING",
    "NCT06920693:status:COMPLETED",
@@ -22782,6 +22935,11 @@
  "headlines": {
   "pipeline": [
    {
+    "title": "Into the Brain We Go",
+    "url": "https://www.science.org/content/blog-post/brain-we-go",
+    "date": "2026-12-08"
+   },
+   {
     "title": "After the Lead Detonation in Iowa",
     "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
     "date": "2026-12-07"
@@ -22800,11 +22958,6 @@
     "title": "Slipping Through Nuclear Pores",
     "url": "https://www.science.org/content/blog-post/slipping-through-nuclear-pores",
     "date": "2026-11-30"
-   },
-   {
-    "title": "George Whitesides, 1939-2026",
-    "url": "https://www.science.org/content/blog-post/george-whitesides-1939-2026",
-    "date": "2026-11-24"
    }
   ],
   "stat": [
@@ -22812,33 +22965,22 @@
     "title": "STAT+: Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research",
     "url": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss",
     "date": "2026-12-08"
-   },
-   {
-    "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
-    "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
-    "date": "2026-12-07"
    }
   ],
-  "biopharmadive": [
-   {
-    "title": "Google deepens clinical AI push with new open model for developers",
-    "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
-    "date": "2026-12-04"
-   }
-  ],
+  "biopharmadive": [],
   "gen": [
    {
-    "title": "AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features",
-    "url": "https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features/",
-    "date": "2026-12-04"
-   },
-   {
-    "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery",
-    "url": "https://www.genengnews.com/topics/artificial-intelligence/talus-bio-raises-14m-to-scale-structure-free-ai-drug-discovery/",
-    "date": "2026-12-03"
+    "title": "Delivering Wet-Lab Data to Validate AI-Designed Antibodies at Scale with RushDATA",
+    "url": "https://www.genengnews.com/multimedia/webinars/delivering-wet-lab-data-to-validate-ai-designed-antibodies-at-scale-with-rushdata/",
+    "date": "2026-12-08"
    }
   ],
   "lifespan": [
+   {
+    "title": "Matt Kaeberlein on Dog Health, Right to Try, and Strategies",
+    "url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/",
+    "date": "2026-12-08"
+   },
    {
     "title": "A Telomere-Focused Approach to Arthritis",
     "url": "https://lifespan.io/a-telomere-focused-approach-to-arthritis/",
@@ -22858,14 +23000,14 @@
     "title": "Dylan Livingston on Lobbying for Longevity",
     "url": "https://lifespan.io/dylan-livingston-on-lobbying-for-longevity/",
     "date": "2026-12-02"
-   },
-   {
-    "title": "Rejuvenation Roundup November 2026",
-    "url": "https://lifespan.io/rejuvenation-roundup-november-2026/",
-    "date": "2026-12-01"
    }
   ],
   "fightaging": [
+   {
+    "title": "An Example of Intensive Lipid Lowering Therapy Producing Atherosclerotic Plaque Regression",
+    "url": "https://www.fightaging.org/archives/2026/12/an-example-of-intensive-lipid-lowering-therapy-producing-atherosclerotic-plaque-regression/",
+    "date": "2026-12-08"
+   },
    {
     "title": "Evidence for Long Term Hyperbaric Oxygen Therapy to Modestly Improve Physical Fitness",
     "url": "https://www.fightaging.org/archives/2026/12/evidence-for-long-term-hyperbaric-oxygen-therapy-to-modestly-improve-physical-fitness/",
@@ -22884,11 +23026,6 @@
    {
     "title": "A Review of What is Known and Unknown in the Relationship Between Physical Activity and Aging",
     "url": "https://www.fightaging.org/archives/2026/12/a-review-of-what-is-known-and-unknown-in-the-relationship-between-physical-activity-and-aging/",
-    "date": "2026-12-07"
-   },
-   {
-    "title": "Mechanosensing by Bone Tissue Acts to Slow Aging in Mice",
-    "url": "https://www.fightaging.org/archives/2026/12/mechanosensing-by-bone-tissue-acts-to-slow-aging-in-mice/",
     "date": "2026-12-07"
    }
   ],
