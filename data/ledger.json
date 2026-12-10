@@ -7229,6 +7229,210 @@
  ],
  "signals": [
   {
+   "id": "newsroom:https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "date": "2026-12-10",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source_kind": "company",
+   "title_en": "OpenAI says its GPT-6.2 Astra model rebuilds protein structures from raw cryo-electron microscope data about as well as experts on easier cases, on a benchmark it built with Ligo Biosciences",
+   "title_zh": "OpenAI 称其 GPT-6.2 Astra 模型在较简单的样本上，能以接近专家的水平从冷冻电镜原始数据重建蛋白质结构；所用基准由其与 Ligo Biosciences 共同搭建",
+   "type": "benchmark",
+   "direction": "positive",
+   "evidence": 1,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "TMO",
+     "order": "second",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "On 100 tasks the model came within 0.1 Å of the published resolution on three standard samples and matched the backbone in over 80% of complexes, but OpenAI wrote the benchmark itself, does not say the grading was blind, and says the expert-level results are mainly on easier complexes.",
+   "so_what_zh": "在 100 项任务中，模型在三种标准样本上与已发表分辨率相差不超过 0.1 Å，并在超过 80% 的复合物中还原了主链；但基准由 OpenAI 自行编写，未说明评分是否盲评，且其自称专家水平主要出现在较简单的复合物上。",
+   "changes_view_en": "An outside structural-biology group repeats the tasks on structures the model could not have seen and reports the same accuracy.",
+   "changes_view_zh": "有外部结构生物学团队在模型不可能见过的结构上重复这些任务，并报告同样的准确度。",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-11"
+  },
+  {
+   "id": "news:google-deepmind-unveils-alphafold-kinome-to-map-cell-signaling-across-",
+   "date": "2026-12-10",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source_kind": "company",
+   "title_en": "Google DeepMind releases AlphaFold Kinome: over 150 million predictions of which signalling enzyme modifies which protein site, in humans and five model organisms; preprint only",
+   "title_zh": "谷歌 DeepMind 发布 AlphaFold Kinome：针对人类和五种模式生物，给出超过 1.5 亿条“哪种信号酶修饰哪个蛋白位点”的预测；目前仅有预印本",
+   "type": "tool",
+   "direction": "positive",
+   "evidence": 1,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "GOOGL",
+     "order": "second",
+     "direction": "positive"
+    }
+   ],
+   "so_what_en": "DeepMind says the true enzyme typically ranks in the model's top 12 of 372 against the top 33 for laboratory peptide screens, and a Francis Crick Institute lab confirmed predictions for one yeast enzyme; the data are free for non-commercial research only and no drug programme is named.",
+   "so_what_zh": "DeepMind 称，真实的酶通常排在模型给出的 372 种候选的前 12 位，而实验室多肽筛选为前 33 位；弗朗西斯·克里克研究所的一个实验室在酵母中验证了一种酶的预测结果。数据仅供非商业研究免费使用，未提及任何药物项目。",
+   "changes_view_en": "The preprint passes peer review, or a drug company reports a target it chose from these predictions.",
+   "changes_view_zh": "该预印本通过同行评审，或有药企报告依据这些预测选定了靶点。",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-11"
+  },
+  {
+   "id": "registry:NCT06233461:status:ACTIVE_NOT_RECRUITING",
+   "date": "2026-12-10",
+   "url": "https://clinicaltrials.gov/study/NCT06233461",
+   "source_kind": "independent",
+   "title_en": "Takeda's randomised Phase 2 trial of TAK-279 (zasocitinib, found by Nimbus) in Crohn's disease has stopped recruiting; main result date on the record is 17 February 2027",
+   "title_zh": "武田的 TAK-279（zasocitinib，由 Nimbus 发现）治疗克罗恩病的随机二期试验已停止招募；登记的主要结果日期为 2027 年 2 月 17 日",
+   "type": "trial",
+   "direction": "neutral",
+   "evidence": 1,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "TAK",
+     "order": "first",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "Enrolment of the planned 268 patients is closed, so a double-blind result on bowel healing at week 12 for a drug that came from a computational discovery company should follow in 2027.",
+   "so_what_zh": "计划的 268 名患者已停止入组，因此这款出自计算药物发现公司的药物，其第 12 周肠道愈合情况的双盲结果应会在 2027 年出现。",
+   "changes_view_en": "Takeda reports whether the trial met its week-12 endoscopic response goal, or moves the result date.",
+   "changes_view_zh": "武田公布试验是否达到第 12 周内镜应答目标，或更改结果日期。",
+   "confidence": "high",
+   "single_source": false,
+   "run": "2026-12-11"
+  },
+  {
+   "id": "registry:NCT06463340:date_moved:2026-10-14",
+   "date": "2026-12-10",
+   "url": "https://clinicaltrials.gov/study/NCT06463340",
+   "source_kind": "independent",
+   "title_en": "Schrödinger's Phase 1 trial of SGR-3515 in advanced solid tumours now lists its main data collection as finished on 14 October 2026; no result is out",
+   "title_zh": "Schrödinger 的 SGR-3515 晚期实体瘤一期试验现登记主要数据收集已于 2026 年 10 月 14 日完成；尚无结果公布",
+   "type": "trial",
+   "direction": "neutral",
+   "evidence": 1,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "SDGR",
+     "order": "first",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "The trial's main goal is safety and finding a dose in a planned 52 patients, so the next thing to expect is a first safety and dose report, not proof that the drug works.",
+   "so_what_zh": "该试验的主要目标是安全性和确定剂量，计划入组 52 人，因此接下来可期待的是首份安全性和剂量报告，而不是药物有效的证明。",
+   "changes_view_en": "Schrödinger reports the Phase 1 data with a recommended dose, or says it will not take SGR-3515 further.",
+   "changes_view_zh": "Schrödinger 公布一期数据及推荐剂量，或表示不再推进 SGR-3515。",
+   "confidence": "high",
+   "single_source": false,
+   "run": "2026-12-11"
+  },
+  {
+   "id": "registry:NCT07944092:status:RECRUITING",
+   "date": "2026-12-10",
+   "url": "https://clinicaltrials.gov/study/NCT07944092",
+   "source_kind": "independent",
+   "title_en": "Frontier Medicines' first human trial of FMC-242 in advanced solid tumours is now recruiting: Phase 1/2, 282 patients planned, alone and in combinations",
+   "title_zh": "Frontier Medicines 的 FMC-242 晚期实体瘤首次人体试验已开始招募：一/二期，计划入组 282 人，单药及联合用药",
+   "type": "trial",
+   "direction": "neutral",
+   "evidence": 1,
+   "market": 0,
+   "names": [],
+   "so_what_en": "It is a trial start by a private company, with a safety goal first and the main data collection not due until January 2029.",
+   "so_what_zh": "这是一家未上市公司的试验启动，首要目标是安全性，主要数据收集要到 2029 年 1 月才结束。",
+   "changes_view_en": "Frontier reports first safety or tumour-response data from the dose-finding part.",
+   "changes_view_zh": "Frontier 公布剂量探索部分的首批安全性或肿瘤应答数据。",
+   "confidence": "high",
+   "single_source": false,
+   "run": "2026-12-11"
+  },
+  {
+   "id": "news:abbvie-and-latent-labs-announce-ai-partnership-to-advance-design-of-no",
+   "date": "2026-12-10",
+   "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+   "source_kind": "company",
+   "title_en": "AbbVie signs with Latent Labs to design new biologic drugs with AI models built for AbbVie's exclusive use; no payment terms disclosed",
+   "title_zh": "艾伯维与 Latent Labs 签约，用专供艾伯维使用的 AI 模型设计新的生物药；未披露付款条款",
+   "type": "deal",
+   "direction": "positive",
+   "evidence": 0,
+   "market": 1,
+   "names": [],
+   "so_what_en": "It is AbbVie's third AI agreement since September (after Iambic and Valkai) and covers immunology, neuroscience and oncology, but the release gives no upfront payment, no number of targets and no results.",
+   "so_what_zh": "这是艾伯维自 9 月以来的第三项 AI 协议（此前为 Iambic 和 Valkai），覆盖免疫、神经科学和肿瘤领域，但公告没有给出首付款、靶点数量或任何结果。",
+   "changes_view_en": "AbbVie or Latent Labs discloses the upfront payment, or a molecule designed under the agreement is named as a development candidate.",
+   "changes_view_zh": "艾伯维或 Latent Labs 披露首付款，或有依据该协议设计的分子被列为开发候选药物。",
+   "confidence": "high",
+   "single_source": false,
+   "run": "2026-12-11"
+  },
+  {
+   "id": "news:investing-in-tacit-labs",
+   "date": "2026-12-10",
+   "url": "https://a16z.com/announcement/investing-in-tacit-labs/",
+   "source_kind": "company",
+   "title_en": "Andreessen Horowitz co-leads a Series A in Tacit Labs, which turns working scientists' research decisions into training and test tasks for AI models; a16z gives no amount",
+   "title_zh": "Andreessen Horowitz 共同领投 Tacit Labs 的 A 轮；该公司把一线科学家的研究决策整理成训练和测试 AI 模型的任务。a16z 未披露金额",
+   "type": "funding",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 0,
+   "names": [],
+   "so_what_en": "Money is going into data and tests for life-science AI, not into a drug; a news report puts the round at US$48 million, a figure the investor's own post does not state.",
+   "so_what_zh": "资金流向的是生命科学 AI 的数据和测评，而不是某款药物；有媒体报道称该轮融资为 4800 万美元，但投资方自己的文章没有给出这个数字。",
+   "changes_view_en": "A drug company reports that models trained on Tacit's tasks made better research decisions than its own scientists in a blind comparison.",
+   "changes_view_zh": "有药企报告，在盲法比较中，用 Tacit 的任务训练出的模型做出的研究决策优于本公司科学家。",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-11"
+  },
+  {
+   "id": "arxiv:2612.11813v2",
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.11813v2",
+   "source_kind": "company",
+   "title_en": "Preprint: π-Fold retrains structure-prediction models with physics-based rewards and reports the best overall structure-quality score (MolProbity 1.34) on FoldBench",
+   "title_zh": "预印本：π-Fold 用基于物理的奖励对结构预测模型再训练，称在 FoldBench 上取得最佳整体结构质量分数（MolProbity 1.34）",
+   "type": "benchmark",
+   "direction": "neutral",
+   "evidence": 1,
+   "market": 0,
+   "names": [],
+   "so_what_en": "The authors say it halves atoms that overlap impossibly in predicted structures, a known weakness of these models, but this is their own test on a public benchmark and it has not been reviewed.",
+   "so_what_zh": "作者称它把预测结构中不合理的原子重叠减少一半，这是此类模型的已知弱点；但这是作者在公开基准上的自测，尚未经过评审。",
+   "changes_view_en": "An outside group shows the physically cleaner structures also predict drug binding better.",
+   "changes_view_zh": "有外部团队证明，物理上更合理的结构也能更好地预测药物结合。",
+   "confidence": "low",
+   "single_source": true,
+   "run": "2026-12-11"
+  },
+  {
+   "id": "arxiv:2612.14272v1",
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.14272v1",
+   "source_kind": "company",
+   "title_en": "Preprint: DrugLens argues no single scoring rule can rank drug candidates well for every protein target and adapts to a new target from five measured compounds; the abstract gives no result figures",
+   "title_zh": "预印本：DrugLens 认为没有任何单一评分规则能对所有蛋白靶点的候选药物都排序良好，并可凭五个已测化合物适配新靶点；摘要未给出结果数字",
+   "type": "tool",
+   "direction": "neutral",
+   "evidence": 1,
+   "market": 0,
+   "names": [],
+   "so_what_en": "It claims the best scores on binding-strength ranking benchmarks without stating them in the abstract, and nothing was tested in a laboratory.",
+   "so_what_zh": "它声称在结合强度排序基准上取得最佳成绩，但摘要没有列出数字，也没有任何实验室检验。",
+   "changes_view_en": "A drug company or outside group reports that the method picked stronger compounds in a prospective test.",
+   "changes_view_zh": "有药企或外部团队报告，该方法在前瞻性检验中选出了更强的化合物。",
+   "confidence": "low",
+   "single_source": true,
+   "run": "2026-12-11"
+  },
+  {
    "id": "news:insilico-medicine-s-self-tested-ai-drug-raises-concerns-among-experts",
    "date": "2026-12-09",
    "url": "https://www.the-scientist.com/insilico-medicine-s-self-tested-ai-drug-raises-concerns-among-experts-75379",
@@ -7361,6 +7565,26 @@
    "run": "2026-12-10"
   },
   {
+   "id": "arxiv:2612.14017v1",
+   "date": "2026-12-08",
+   "url": "https://arxiv.org/abs/2612.14017v1",
+   "source_kind": "company",
+   "title_en": "Preprint: Conditional Walk-Jump Sampling, an antibody sequence generator trained on 86 million sequences, produces more designs close to known binders; computer tests only",
+   "title_zh": "预印本：Conditional Walk-Jump Sampling 是一种用 8600 万条序列训练的抗体序列生成方法，生成的设计更多地接近已知结合抗体；仅有计算测试",
+   "type": "tool",
+   "direction": "neutral",
+   "evidence": 1,
+   "market": 0,
+   "names": [],
+   "so_what_en": "The abstract reports no numbers and no laboratory test of the generated antibodies, so it shows a method, not a working antibody.",
+   "so_what_zh": "摘要没有给出数字，也没有对生成的抗体做实验室检验，因此它展示的是一种方法，而不是可用的抗体。",
+   "changes_view_en": "The authors report measured binding for antibodies the method generated.",
+   "changes_view_zh": "作者公布该方法所生成抗体的实测结合数据。",
+   "confidence": "low",
+   "single_source": true,
+   "run": "2026-12-11"
+  },
+  {
    "id": "newsroom:https://www.chaidiscovery.com/news/gilead-partnership",
    "date": "2026-12-08",
    "url": "https://www.chaidiscovery.com/news/gilead-partnership",
@@ -7416,6 +7640,26 @@
    "confidence": "medium",
    "single_source": true,
    "run": "2026-12-09"
+  },
+  {
+   "id": "sec:0001193125-26-493365",
+   "date": "2026-12-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/d174587dex994.htm",
+   "source_kind": "independent",
+   "title_en": "Treeline Biosciences becomes a listed company by merging into Standard BioTools on 8 December; four cancer drugs in Phase 1, and AI is described as one tool beside laboratory work",
+   "title_zh": "Treeline Biosciences 于 12 月 8 日并入 Standard BioTools 成为上市公司；四款抗癌药处于一期，AI 被描述为与实验室工作并用的工具之一",
+   "type": "other",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 1,
+   "names": [],
+   "so_what_en": "The filing says the company raised US$1.2 billion privately, has cash into 2029 and uses physics-based modelling and machine learning to sharpen experiments, not to replace them, so it does not present itself as an AI drug company.",
+   "so_what_zh": "文件称该公司私募融资 12 亿美元，现金可支撑到 2029 年，并用基于物理的建模和机器学习来提高实验效率而非取代实验，因此它并未把自己定位为 AI 制药公司。",
+   "changes_view_en": "Treeline states that one of its clinical drugs was found or designed by its computational platform.",
+   "changes_view_zh": "Treeline 明确表示其某款临床阶段药物由其计算平台发现或设计。",
+   "confidence": "medium",
+   "single_source": false,
+   "run": "2026-12-11"
   },
   {
    "id": "news:medra-announces-collaboration-with-bristol-myers-squibb-to-advance-clo",
@@ -7600,6 +7844,32 @@
    "confidence": "high",
    "single_source": false,
    "run": "2026-12-08"
+  },
+  {
+   "id": "news:insilico-s-new-pill-pairs-with-obesity-drugs-in-mice",
+   "date": "2026-12-04",
+   "url": "https://www.thailand-business-news.com/pr-news/ai-against-aging-target-insilico-medicine-nominates-oral-biased-apj-agonist-ism3167-as-preclinical-candidate",
+   "source_kind": "company",
+   "title_en": "Insilico names ISM3167, an oral drug meant to be taken alongside obesity drugs, as a preclinical candidate; in mice it reports 28% weight loss with tirzepatide against 10.8% for tirzepatide alone",
+   "title_zh": "英矽智能将拟与减重药联用的口服药 ISM3167 列为临床前候选药物；称小鼠联用替尔泊肽减重 28%，单用替尔泊肽为 10.8%",
+   "type": "other",
+   "direction": "positive",
+   "evidence": 1,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "3696.HK",
+     "order": "first",
+     "direction": "positive"
+    }
+   ],
+   "so_what_en": "The figures are the company's own mouse results with no paper or preprint, the claim of preserved muscle comes without absolute numbers, and the release gives no date for a human trial.",
+   "so_what_zh": "这些数字是公司自行报告的小鼠结果，没有论文或预印本；“保留肌肉”的说法未附绝对数值，公告也没有给出人体试验的时间。",
+   "changes_view_en": "The mouse data are published in a journal, or a first-in-human trial of ISM3167 appears on the registry.",
+   "changes_view_zh": "小鼠数据在期刊发表，或注册库中出现 ISM3167 的首次人体试验。",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-11"
   },
   {
    "id": "web:insilico-hansa-enzyme-collaboration",
@@ -8019,6 +8289,26 @@
    "confidence": "medium",
    "single_source": true,
    "run": "2026-12-02"
+  },
+  {
+   "id": "news:evogene-and-university-of-toronto-advance-ai-driven-drug-discovery-for",
+   "date": "2026-12-01",
+   "url": "https://www.prnewswire.com/il/news-releases/evogene-and-the-university-of-toronto-announce-collaboration-agreement-to-advance-first-in-class-small-molecule-therapies-for-genomically-unstable-cancers-302953845.html",
+   "source_kind": "company",
+   "title_en": "Evogene and the University of Toronto start a second research project to design small-molecule drugs for hard-to-treat breast cancers; no terms and no result figures",
+   "title_zh": "Evogene 与多伦多大学启动第二个研究项目，设计治疗难治性乳腺癌的小分子药物；未披露条款，也没有结果数字",
+   "type": "deal",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 0,
+   "names": [],
+   "so_what_en": "It is early laboratory work with a university, with no money disclosed and no compound yet in animal testing.",
+   "so_what_zh": "这是与高校合作的早期实验室工作，未披露金额，也还没有化合物进入动物试验。",
+   "changes_view_en": "The partners publish data on a lead compound or name a candidate for preclinical development.",
+   "changes_view_zh": "合作双方发表先导化合物数据，或指定临床前开发候选药物。",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-11"
   },
   {
    "id": "news:gemini-proposes-robots-verify-molecule-one-finds-a-new-chemical-reacti",
@@ -8724,6 +9014,26 @@
    "run": "2026-11-24"
   },
   {
+   "id": "news:fda-begins-using-super-intelligence-terminology-under-executive-order-",
+   "date": "2026-11-16",
+   "url": "https://www.raps.org/resource/fda-to-refer-to-ai-as-super-intelligence-going-forward.html",
+   "source_kind": "independent",
+   "title_en": "The FDA now writes \"super intelligence\" in place of \"artificial intelligence\" in new documents, following a September executive order; existing guidance is unchanged",
+   "title_zh": "FDA 依据 9 月的行政令，在新文件中以“super intelligence”取代“artificial intelligence”；现有指南不变",
+   "type": "regulatory",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 0,
+   "names": [],
+   "so_what_en": "It changes a word, not a rule: companies need not change their filings, but new FDA guidance on AI in drug development will now carry the new term, so a search for \"artificial intelligence\" can miss it.",
+   "so_what_zh": "改的是用词，不是规则：企业无需修改申报材料，但 FDA 今后关于药物研发中使用 AI 的新指南将使用新术语，按“artificial intelligence”检索可能会漏掉。",
+   "changes_view_en": "Congress writes the new term into law with a different definition, or the FDA attaches new requirements to it.",
+   "changes_view_zh": "国会以不同的定义将新术语写入法律，或 FDA 为其附加新的要求。",
+   "confidence": "medium",
+   "single_source": false,
+   "run": "2026-12-11"
+  },
+  {
    "id": "web:absci-abs201-interim-due-2026-12",
    "date": "2026-11-12",
    "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm",
@@ -8993,40 +9303,43 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-12-09T22:50:29Z",
-  "last_date": "2026-12-10",
+  "last_finish": "2026-12-10T22:56:11Z",
+  "last_date": "2026-12-11",
   "sources": {
-   "registry": "ok, 0 new",
-   "sec_search": "ok, 0 new",
+   "registry": "ok, 3 new",
+   "sec_search": "ok, 2 new",
    "sec_company": "ok, 0 new",
-   "preprints": "ok, 1 new",
-   "arxiv": "ok, 1 new",
+   "preprints": "ok, 0 new",
+   "arxiv": "ok, 3 new",
    "regulators": "ok, 0 new",
-   "newsrooms": "ok, 0 new",
+   "newsrooms": "ok, 1 new",
    "model_hubs": "ok, 0 new",
-   "news_search": "ok, 80 new (55 over the cap, not listed)"
+   "news_search": "ok, 70 new (45 over the cap, not listed)"
   },
   "searched": [
-   "Nvidia with Lilly, Bristol Myers Squibb and Thermo Fisher (two searches): the 9 December articles (TokenPost, Motley Fool) recap January and July announcements; no new event, not scored. techrepublic.com unreachable (403).",
-   "Valkai funding (three searches): opened the Business Wire release and Sequoia's post. The US$1.5B valuation appears only in search summaries, not in a page I opened, so it is left out.",
-   "ABL Bio and Lilly TuneLab (two searches): opened the Seoul Economic Daily article; ABL Bio's own release not found.",
-   "Nurix and Sanofi STAT6: opened the 8-K of 2 December.",
-   "Insilico self-test (two searches): opened The Scientist article.",
-   "Insilico Pharma.ai year-end update preview: the EurekAlert release was not found (only the September preview came up); not scored.",
-   "Bonito Biosciences and DaltonTx expanded collaboration: the original release was not found (only the May 2026 announcement came up); not scored.",
-   "\"AI-designed drugs reach clinical trials for immune and inflammatory diseases\" (Bioengineer.org): original not found; not scored.",
-   "Absci ABS-201 interim data: investors.absci.com unreachable (403), absci.com/news returned 404; EDGAR list opened, no new 8-K.",
-   "Lilly, Novo Nordisk, Schrödinger, Chai newsrooms (one search): nothing new since the Chai and Gilead item of 8 December. Thermo Fisher and NMPA were not searched separately: the limit of 15 searches was reached.",
-   "Google News redirect links in the work list could not be opened directly; originals were found by search.",
-   "Skipped as not about AI in drug R&D or not an event: Sobi and Ribo siRNA deal, Evogene and University of Toronto, FDA inspection playbook, CustoMED, OICTM, Boehringer survodutide, Yang-Mills, Recursion chief executive's US$54,684 share sale, Lilly and Novo opinion piece, NDTV explainer.",
-   "ASH open items (Schrödinger SGR-1505, Relay zovegalisib) are due 12 to 15 December; not yet checked.",
-   "No text addressed to the scanner was found in the pages read."
+   "Search: AbbVie Latent Labs partnership (original found on news.abbvie.com and opened)",
+   "Search: Google DeepMind AlphaFold Kinome (original found on deepmind.google and opened)",
+   "Search: Tacit Labs US$48 million round (a16z post opened; it gives no amount, the US$48 million figure was not confirmed in any page opened)",
+   "Search: Insilico obesity pill in mice; Insilico ISM3167 (company release of 4 December opened on a wire-copy site; the Longevity.Technology article is behind a sign-up wall beyond its first lines)",
+   "Search: Absci ABS-201 interim data December 2026 (nothing newer than August found)",
+   "Search: Iambic IAM-217 preclinical data (same data as the November symposium release; not scored again)",
+   "Search: Evogene University of Toronto (PR Newswire release of 1 December opened)",
+   "Search: FDA super intelligence terminology Executive Order 14434 (RAPS article of 17 November opened)",
+   "Unreachable: investors.absci.com/news-releases (HTTP 403) and absci.com/news (HTTP 404)",
+   "Not read in full: the Treeline 8-K exhibit is about 270,000 characters; only the first 100,000 were read",
+   "Skipped as not about the topics or not events: Novo Nordisk and NIH semaglutide long-COVID study, Viking buyout rumour, share-price articles on Recursion and Iambic, Zealand share capital, stock lists, Time Person of the Year, toddler snack recall, UK venture funding round-up, regulatory talent opinion piece",
+   "No page read in this run contained text addressed to the scanner"
   ],
   "followups": [
    {
-    "text_en": "Absci's 13-week interim data for ABS-201 are still not out: the SEC's list shows no 8-K from Absci since 12 November. Still due by the end of December.",
-    "text_zh": "Absci 的 ABS-201 13 周中期数据仍未公布：SEC 列表显示 Absci 自 11 月 12 日以来没有新的 8-K。仍应在 12 月底前公布。",
-    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1672688&type=8-K&dateb=&owner=include&count=10"
+    "text_en": "Absci: no 13-week interim data for ABS-201 in hair loss was found; the company's investor news page could not be read in this run, so this stays open (expected in December 2026).",
+    "text_zh": "Absci：未找到 ABS-201 治疗脱发的 13 周中期数据；本次运行无法读取该公司的投资者新闻页面，因此此项保持未结（预计 2026 年 12 月公布）。",
+    "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm"
+   },
+   {
+    "text_en": "ASH meeting, 12-15 December: Schrödinger's SGR-1505 Phase 1 update and Relay's zovegalisib ReInspire update (14 December) are both still ahead.",
+    "text_zh": "ASH 年会（12 月 12 日至 15 日）：Schrödinger 的 SGR-1505 一期更新和 Relay 的 zovegalisib ReInspire 更新（12 月 14 日）均尚未公布。",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526447250/rlay-ex99_1.htm"
    }
   ],
   "weekly": "2026-12-07"
@@ -9199,6 +9512,13 @@
    "text_en": "Relay Therapeutics: does the front-line Phase 3 trial of zovegalisib with atirmociclib appear on the registry and start in early 2027 as stated?",
    "text_zh": "Relay Therapeutics：zovegalisib 联合 atirmociclib 的一线三期试验是否如其所述出现在注册库并于 2027 年初启动？",
    "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm"
+  },
+  {
+   "id": "takeda-tak279-crohns-phase2",
+   "due": "2027-06-30",
+   "text_en": "Takeda: result of the randomised Phase 2 trial of TAK-279 (zasocitinib) in Crohn's disease; the registry lists main data collection ending 17 February 2027.",
+   "text_zh": "武田：TAK-279（zasocitinib）治疗克罗恩病的随机二期试验结果；注册库登记主要数据收集于 2027 年 2 月 17 日结束。",
+   "url": "https://clinicaltrials.gov/study/NCT06233461"
   }
  ],
  "disclaimer": {
@@ -15893,7 +16213,7 @@
  },
  "today_block": {
   "signal_ids": [],
-  "signals_run": "2026-12-10",
+  "signals_run": "2026-12-11",
   "event_ids": [
    "NCT06233461:status:ACTIVE_NOT_RECRUITING",
    "NCT06463340:date_moved:2026-10-14",
