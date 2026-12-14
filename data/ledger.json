@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
  "generated_at": "2026-12-13T20:06:15Z",
- "today": "2026-12-13",
+ "today": "2026-12-14",
  "baseline": "2026-11-19",
  "sources": {
   "registry": "ok",
@@ -52,7 +52,7 @@
   "outcomes_all": 28,
   "core_stopped": 7,
   "core_with_results": 3,
-  "core_new_90d": 5,
+  "core_new_90d": 4,
   "core_phase3_live": 4,
   "sponsors": 38,
   "by_phase_core": {
@@ -178,7 +178,7 @@
   "phase2_completed_randomised": 1,
   "phase2_threshold": 100,
   "verdict": "unproven",
-  "new_90d": 10
+  "new_90d": 9
  },
  "sponsors": [
   {
@@ -7229,6 +7229,32 @@
  ],
  "signals": [
   {
+   "id": "sec:0001193125-26-495912",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm",
+   "source_kind": "company",
+   "title_en": "Relay Therapeutics: lesions shrank by 20% or more in 24 of 32 patients on zovegalisib in its Phase 2 vascular-anomalies trial; the company says the FDA confirmed a possible accelerated-approval route on single-arm data",
+   "title_zh": "Relay Therapeutics：zovegalisib 治疗血管异常的二期试验中，32 名患者有 24 人病灶体积缩小 20% 或以上；公司称 FDA 确认可凭单臂数据走加速批准路径的可能性",
+   "type": "human_data",
+   "direction": "positive",
+   "evidence": 2,
+   "market": 2,
+   "names": [
+    {
+     "ticker": "RLAY",
+     "order": "first",
+     "direction": "positive"
+    }
+   ],
+   "so_what_en": "The response rate in the dose-comparison group rose from 56% at 12 weeks to 75% at a median 44 weeks, and 14 of 23 responded at the chosen 400mg once-daily dose; there is no placebo or comparison arm, and Relay plans to file on about 60 patients with topline data by the end of 2027.",
+   "so_what_zh": "剂量比较组的缓解率从第 12 周的 56% 升至中位随访 44 周时的 75%，选定的 400mg 每日一次剂量下 23 人中有 14 人缓解；试验没有安慰剂或对照组，Relay 计划以约 60 名患者的数据申报，预计 2027 年底前公布主要结果。",
+   "changes_view_en": "The roughly 60-patient registrational group shows a clearly lower confirmed response rate or new safety problems at 400mg once daily, or the FDA asks for a controlled trial",
+   "changes_view_zh": "约 60 人的注册队列确认缓解率明显偏低，或 400mg 每日一次剂量出现新的安全性问题，或 FDA 要求开展对照试验",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-15"
+  },
+  {
    "id": "web:openai-gpt63-astra-system-card-bio",
    "date": "2026-12-11",
    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
@@ -9409,30 +9435,35 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-12-13T22:53:53Z",
-  "last_date": "2026-12-14",
+  "last_finish": "2026-12-14T22:54:12Z",
+  "last_date": "2026-12-15",
   "sources": {
    "registry": "ok, 0 new",
    "sec_search": "ok, 0 new",
-   "sec_company": "ok, 0 new",
+   "sec_company": "ok, 1 new",
    "preprints": "ok, 0 new",
    "arxiv": "ok, 0 new",
    "regulators": "ok, 0 new",
-   "newsrooms": "ok, 0 new",
+   "newsrooms": "ok, 1 new; unreachable: deepmind",
    "model_hubs": "ok, 0 new",
-   "news_search": "ok, 50 new (25 over the cap, not listed)"
+   "news_search": "unreachable: RuntimeError"
   },
   "searched": [
-   "Work list: 25 items, all from the news search; registry, SEC, preprints, arXiv, regulators, newsrooms and model hubs returned nothing new. Not events about the topics, not scored: AstraZeneca – Rhythm takeover reports (six items; obesity drug maker, no AI element), Gilead anito-cel data, Recursion analyst note and Form 144 page, stock round-ups (Globe and Mail, Longbridge), Lundin Gold, 60 Minutes listing, Zoomlogi funding, The Times opinion piece, EY award for Insilico's chief executive, Metis TechBio chart page, BioSpace layoff tracker, Cureus radiology review, PharmTech ICH Q12 article. Kaplan interview in Nature: judged opinion on 13 December; the AI Weekly link did not open (Google News redirect) and one search found no further source.",
-   "Tacit Labs: the Andreessen Horowitz post was scored on 11 December without an amount; the US$48M figure comes from Fortune (opened; AI Weekly summary also opened and points to Fortune). All other coverage found repeats Fortune, so single source.",
-   "UK government – Novo Nordisk partnership (11 December, over £200M, five years): gov.uk release opened; it is about recruiting UK patients into Novo trials and NHS heart care and does not mention AI. Not scored.",
-   "Biocytogen – Sanofi antibody licence (11 December): one search; the release describes a library of antibodies from engineered mice, an undisclosed upfront, and no AI. Not scored.",
-   "Open item schrodinger-sgr1505-ash: two searches, no ASH 2026 data for SGR-1505 found yet (meeting ends 15 December); ir.schrodinger.com press-release list did not load (unreachable). Left open.",
-   "Open item relay-zovegalisib-ash: one search; the oral presentation is on 14 December US time, no data out yet; ir.relaytx.com unreachable (403). Left open.",
-   "Open item absci-abs201-interim: one search, no 13-week interim data for ABS-201 found; investors.absci.com unreachable (403). Left open.",
-   "Lilly: one search; the results were the Biolojic deal (on file) and the Lilly – NVIDIA lab announced in January 2026; nothing new. General search for AI drug trial results or deals dated 12-13 December: nothing new. Novo Nordisk (beyond the UK deal), Thermo Fisher, Chai and NMPA newsrooms: not searched this run. 11 of 15 searches used."
+   "Work list: 2 items. Relay 8-K and its exhibit 99.1 opened and scored. Novo Nordisk release of 14 December opened: denecimig haemophilia A data at ASH, no AI content, not scored.",
+   "Collector: news_search unreachable (RuntimeError); deepmind newsroom unreachable for the collector, feed then opened by hand: nothing on life sciences since AlphaFold Kinome (10 December, already scored).",
+   "Schrödinger SGR-1505 ASH 2026 data (2 searches): nothing found; ir.schrodinger.com press-release page unreachable (content did not load).",
+   "Absci ABS-201 13-week interim data: nothing found by search; investors.absci.com/news-releases unreachable (404). No new Absci filing in the work list. Open item kept.",
+   "Relay zovegalisib ReInspire ASH: no independent coverage found yet; figures are from the company's release only.",
+   "AI drug discovery news of 14 December; Lilly AI collaborations in December; Novo Nordisk / Thermo Fisher AI partnerships in December; ASH 2026 data from Recursion, Insilico, Iambic, Generate; FDA / NMPA AI guidance in December: nothing new beyond items already scored (Chai-Gilead, Lilly-Biolojic).",
+   "10 web searches used. No text addressed to the scanner was seen."
   ],
-  "followups": [],
+  "followups": [
+   {
+    "text_en": "Schrödinger: the SGR-1505 oral session at ASH (12-15 December) should be over, but no release, filing or abstract with the updated Phase 1 data was found; the company's news page did not load. Still open.",
+    "text_zh": "Schrödinger：ASH 年会（12 月 12 日至 15 日）上 SGR-1505 的口头报告应已结束，但未找到包含一期更新数据的新闻稿、申报文件或摘要；公司新闻页面无法加载。仍待跟进。",
+    "url": "https://www.schrodinger.com/pipeline/malt1/"
+   }
+  ],
   "weekly": "2026-12-14"
  },
  "guide": {
@@ -9591,13 +9622,6 @@
    "url": "https://finviz.com/news/415915/schrodinger-reports-third-quarter-2026-financial-results"
   },
   {
-   "id": "relay-zovegalisib-ash",
-   "due": "2026-12-15",
-   "text_en": "Relay Therapeutics: updated ReInspire data for zovegalisib in vascular anomalies, due in an oral presentation at the ASH meeting on 14 December 2026.",
-   "text_zh": "Relay Therapeutics：zovegalisib 治疗血管异常的 ReInspire 试验更新数据，将于 2026 年 12 月 14 日在 ASH 年会口头报告中公布。",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001812364/000119312526447250/rlay-ex99_1.htm"
-  },
-  {
    "id": "relay-zovegalisib-1l-phase3-start",
    "due": "2027-04-30",
    "text_en": "Relay Therapeutics: does the front-line Phase 3 trial of zovegalisib with atirmociclib appear on the registry and start in early 2027 as stated?",
@@ -9610,6 +9634,13 @@
    "text_en": "Takeda: result of the randomised Phase 2 trial of TAK-279 (zasocitinib) in Crohn's disease; the registry lists main data collection ending 17 February 2027.",
    "text_zh": "武田：TAK-279（zasocitinib）治疗克罗恩病的随机二期试验结果；注册库登记主要数据收集于 2027 年 2 月 17 日结束。",
    "url": "https://clinicaltrials.gov/study/NCT06233461"
+  },
+  {
+   "id": "relay-zovegalisib-va-topline",
+   "due": "2027-12-31",
+   "text_en": "Relay Therapeutics: topline data from the roughly 60-patient registrational group of the ReInspire trial of zovegalisib in vascular anomalies, expected by the end of 2027.",
+   "text_zh": "Relay Therapeutics：zovegalisib 治疗血管异常的 ReInspire 试验约 60 人注册队列的主要结果，预计 2027 年底前公布。",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm"
   }
  ],
  "disclaimer": {
@@ -16308,8 +16339,10 @@
   }
  },
  "today_block": {
-  "signal_ids": [],
-  "signals_run": "2026-12-14",
+  "signal_ids": [
+   "sec:0001193125-26-495912"
+  ],
+  "signals_run": "2026-12-15",
   "event_ids": [
    "NCT06233461:status:ACTIVE_NOT_RECRUITING",
    "NCT06463340:date_moved:2026-10-14",
@@ -22802,8 +22835,8 @@
   }
  ],
  "month": {
-  "from": "2026-11-13",
-  "to": "2026-12-13",
+  "from": "2026-11-14",
+  "to": "2026-12-14",
   "new_trials": 3,
   "new_trials_counted": 1,
   "results": [],
