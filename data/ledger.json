@@ -7242,6 +7242,98 @@
  ],
  "signals": [
   {
+   "id": "web:enveda-env-096-ind-cleared",
+   "date": "2026-12-18",
+   "url": "https://www.biospace.com/press-releases/fda-clears-envedas-ai-drafted-ind-for-env-096-its-fourth-asset-to-enter-clinical-trials",
+   "source_kind": "company",
+   "title_en": "Enveda says the FDA cleared its application for ENV-096, an oral drug for alcohol-associated liver disease found with its own platform, with the first-draft investigator's brochure written by an AI model; first healthy volunteers dosed on 1 December",
+   "title_zh": "Enveda 称 FDA 已放行其自有平台发现的口服药物 ENV-096（用于酒精相关肝病）的临床试验申请，其研究者手册初稿由 AI 模型撰写；首批健康受试者已于 12 月 1 日给药",
+   "type": "trial",
+   "direction": "positive",
+   "evidence": 1,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "ANT",
+     "order": "second",
+     "direction": "positive"
+    }
+   ],
+   "so_what_en": "The fourth drug from this platform to reach people, and the first filing the company says was cleared with a core regulatory document drafted by an AI model; the Phase 1 is a safety study in healthy volunteers, so there is no evidence yet that the drug works.",
+   "so_what_zh": "这是该平台第四个进入人体的药物，公司称也是首个由 AI 起草核心监管文件后获放行的申请；一期为健康受试者安全性研究，尚无疗效证据。",
+   "changes_view_en": "the Phase 1 is paused or placed on hold, or a regulator says publicly how it treats AI-drafted submissions",
+   "changes_view_zh": "该一期试验被暂停或叫停，或监管机构公开说明如何对待由 AI 起草的申报材料",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-19"
+  },
+  {
+   "id": "news:captor-therapeutics-signs-research-collaboration-deal-with-isomorphic-",
+   "date": "2026-12-18",
+   "url": "https://www.parkiet.com/medycyna-i-zdrowie/art45657011-captor-ma-umowe-z-ciekawa-firma-kurs-akcji-szybuje",
+   "source_kind": "independent",
+   "title_en": "Isomorphic Labs pays Captor Therapeutics US$12M upfront, in two tranches, for a research collaboration and will cover the research costs; targets and milestone amounts are not disclosed",
+   "title_zh": "Isomorphic Labs 向波兰 Captor Therapeutics 支付 1200 万美元首付款（分两期），并承担研究费用，开展研究合作；靶点与里程碑金额未披露",
+   "type": "deal",
+   "direction": "positive",
+   "evidence": 0,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "GOOGL",
+     "order": "second",
+     "direction": "positive"
+    }
+   ],
+   "so_what_en": "Alphabet's drug-design company is now paying cash to a small protein-degradation specialist for chemistry work, a smaller and narrower deal than its pharma collaborations; Captor says its own pipeline is unaffected and its shares rose about 22%.",
+   "so_what_zh": "Alphabet 旗下的药物设计公司开始向一家小型蛋白降解企业付费购买化学能力，规模远小于其与大药企的合作；Captor 称自身管线不受影响，股价上涨约 22%。",
+   "changes_view_en": "Isomorphic says which target or disease the collaboration covers, or a molecule from it enters development",
+   "changes_view_zh": "Isomorphic 说明该合作涉及的靶点或疾病，或由此产生的分子进入开发阶段",
+   "confidence": "medium",
+   "single_source": false,
+   "run": "2026-12-19"
+  },
+  {
+   "id": "news:noetik-expands-patient-biology-ai-platform-beyond-oncology-through-col",
+   "date": "2026-12-18",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-18-noetik-expands-patient-biology-ai-platform-beyond-oncology-through-collaboration-with-intermountain-health",
+   "source_kind": "company",
+   "title_en": "Noetik gets de-identified records, pathology images and samples from Intermountain Health, a 34-hospital system with over 5 million stored samples, to extend its biology models past cancer; no financial terms given",
+   "title_zh": "Noetik 获得 Intermountain Health（34 家医院、逾 500 万份样本库）的去标识化病历、病理图像和样本，以将其生物学模型扩展到癌症之外；未披露财务条款",
+   "type": "deal",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 0,
+   "names": [],
+   "so_what_en": "A data agreement, not a result: hospital systems are becoming the supply of training data for biology models, a month after the same company's deal with a cancer centre.",
+   "so_what_zh": "这是数据协议而非结果：继上月与一家癌症中心签约后，医院系统正成为生物学模型训练数据的来源。",
+   "changes_view_en": "a prediction from the models built on this data is tested against patient outcomes the model has not seen",
+   "changes_view_zh": "基于这些数据构建的模型，其预测在模型未见过的患者结局上得到检验",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-19"
+  },
+  {
+   "id": "news:biowings-therapeutics-raises-over-rmb-100m-seed-to-advance-ai-drug-r-d",
+   "date": "2026-12-18",
+   "url": "https://www.biospace.com/press-releases/biowings-therapeutics-raises-over-rmb-100-million-in-seed-financing-to-develop-better-medicines-through-ai-protein-engineering",
+   "source_kind": "company",
+   "title_en": "Biowings Therapeutics, a Shanghai protein-design company founded in March 2026 and controlled by Matwings, raises over RMB 100M in seed funding led by Qiming; it says it has started more than ten programmes, none in the clinic",
+   "title_zh": "上海蛋白设计公司 Biowings（2026 年 3 月成立，由天鹜科技控股）完成逾 1 亿元人民币种子轮融资，启明创投领投；公司称已启动十余个项目，均未进入临床",
+   "type": "funding",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 0,
+   "names": [],
+   "so_what_en": "Money, not evidence: a nine-month-old private Chinese company with preclinical programmes only; the benchmark and antibody figures in its release are its parent's work, not results from its own drugs.",
+   "so_what_zh": "这是资金而非证据：一家成立九个月、仅有临床前项目的中国非上市公司；其新闻稿中的基准测试和抗体数据来自母公司的工作，并非其自有药物的结果。",
+   "changes_view_en": "one of these programmes files for a trial in China or abroad",
+   "changes_view_zh": "其中某个项目在中国或境外提交临床试验申请",
+   "confidence": "medium",
+   "single_source": false,
+   "run": "2026-12-19"
+  },
+  {
    "id": "web:iambic-iam-c1-ind",
    "date": "2026-12-17",
    "url": "https://www.stocktitan.net/news/IAM/iambic-submits-ind-for-iam-c1-a-selective-dual-cdk2-4-inhibitor-the-lhypn0a7sj17.html",
@@ -7292,6 +7384,26 @@
    "confidence": "medium",
    "single_source": true,
    "run": "2026-12-18"
+  },
+  {
+   "id": "arxiv:2612.28900v1",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.28900v1",
+   "source_kind": "company",
+   "title_en": "Latent Labs preprint: its latest model designs antibodies against targets the company calls hard, reporting binding to seven targets and a 100% target-level hit rate on a 24-antigen benchmark",
+   "title_zh": "Latent Labs 预印本：其最新模型针对公司所称的困难靶点设计抗体，报告与七个靶点结合，并在 24 个抗原的基准测试中达到 100% 的靶点级命中率",
+   "type": "benchmark",
+   "direction": "positive",
+   "evidence": 1,
+   "market": 0,
+   "names": [],
+   "so_what_en": "Company-reported laboratory results from the firm AbbVie signed with on 10 December, not peer-reviewed and not replicated by anyone else; no molecule here is in development.",
+   "so_what_zh": "这是艾伯维于 12 月 10 日签约的那家公司自行报告的实验室结果，未经同行评审，也未经他人重复；其中没有任何分子进入开发阶段。",
+   "changes_view_en": "an outside group reproduces the hit rate, or a partner takes one of these antibodies into development",
+   "changes_view_zh": "外部团队重复出该命中率，或合作方将其中一个抗体推进开发",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-19"
   },
   {
    "id": "news:iambic-achieves-second-preclinical-milestone-in-ai-driven-collaboratio",
@@ -7421,6 +7533,26 @@
    "confidence": "medium",
    "single_source": true,
    "run": "2026-12-17"
+  },
+  {
+   "id": "biorxiv:10.64898/2026.12.14.773951",
+   "date": "2026-12-16",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773951v1",
+   "source_kind": "company",
+   "title_en": "Preprint from Onava with two universities: computer-designed mini-proteins bind the protein that clumps in Parkinson's disease at nanomolar strength and cut its clumping in the test tube by over 90%",
+   "title_zh": "Onava 与两所大学的预印本：计算设计的微型蛋白以纳摩尔强度结合帕金森病中聚集的蛋白，并在试管中将其聚集减少逾 90%",
+   "type": "benchmark",
+   "direction": "positive",
+   "evidence": 1,
+   "market": 0,
+   "names": [],
+   "so_what_en": "Test-tube work only, with no cell or animal data in the abstract, on a disease protein long considered hard to bind; the company is private and not on the watch list.",
+   "so_what_zh": "仅为试管实验，摘要中没有细胞或动物数据，针对的是长期被认为难以结合的疾病蛋白；该公司为非上市公司，不在关注名单上。",
+   "changes_view_en": "the same designs reduce the clumping in animals, or the work is peer-reviewed and repeated elsewhere",
+   "changes_view_zh": "同样的设计在动物体内减少聚集，或该工作通过同行评审并在他处重复",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-19"
   },
   {
    "id": "news:xtalpi-and-jw-holdings-launch-exclusive-commercial-partnership-to-roll",
@@ -9871,37 +10003,37 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-12-17T22:55:50Z",
-  "last_date": "2026-12-18",
+  "last_finish": "2026-12-18T22:56:31Z",
+  "last_date": "2026-12-19",
   "sources": {
    "registry": "ok, 0 new",
    "sec_search": "ok, 0 new",
    "sec_company": "ok, 0 new",
-   "preprints": "ok, 0 new",
-   "arxiv": "ok, 1 new",
+   "preprints": "ok, 1 new",
+   "arxiv": "ok, 3 new",
    "regulators": "ok, 0 new",
-   "newsrooms": "ok, 1 new",
+   "newsrooms": "ok, 0 new; unreachable: deepmind",
    "model_hubs": "ok, 0 new",
-   "news_search": "ok, 86 new (61 over the cap, not listed)"
+   "news_search": "ok, 91 new (66 over the cap, not listed)"
   },
   "searched": [
-   "15 web searches: Claude Conjectures; Edison Scientific and Lilly (2); PeptiDream and Lilly (2); Iambic milestone and IND (2); Immunai and Crohn's & Colitis Foundation (2); Schrödinger SGR-1505 at ASH (2); Lantern LP-300 HARMONIC; Enveda ENV-294; AlphaFold Kinome; Chai / Thermo Fisher / Lilly newsrooms.",
-   "Results due: the registry records of NCT05456256 (LP-300), NCT07298395 and NCT07301255 (ENV-294) were opened; all three are still recruiting with no results posted, and no company result was found. To be looked for again.",
-   "Unreachable: ir.iambic.ai and globenewswire.com (403; the Iambic releases were read on a StockTitan copy); investor.lilly.com news releases (403); peptidream.com news (403; release read on a FinancialContent copy); edisonscientific.com and immunai.com news pages (404); ir.schrodinger.com and ir.lanternpharma.com press lists (did not render); nmpa.gov.cn (412); the Drug Discovery News article on Isomorphic Labs and the OCXLabs / BAAI OCDDE release (404). Thermo Fisher's newsroom was not reached by search.",
-   "Google News links in the work list did not resolve to the original pages; originals were found by search or on the company's site.",
-   "Not scored again: AlphaFold Kinome (scored 10 December), Tacit Labs Series A (scored 10 December), OpenAI Foundation grants (scored 16 December). Skipped as not events on the topic: stock commentary, year-end round-ups, arXiv 2612.25794 (not life sciences), the Novo Nordisk CagriSema approval (not an AI-origin drug; noted in follow-ups).",
-   "Chai Discovery's news page was opened: nothing newer than 8 December."
+   "Work list: 29 items (1 preprint, 3 arXiv, 25 news-search results; registry, SEC, regulators, newsrooms and model hubs returned nothing new). 9 web searches used.",
+   "Captor Therapeutics – Isomorphic Labs (2 searches): Parkiet and the ISBnews report on gospodarka.sos.pl both opened; the US$12M upfront in two tranches and Isomorphic covering research costs come from the company's announcement as relayed by ISBnews. Captor's own investor page was not reached; no English-language primary release found.",
+   "Enveda ENV-096 (2 searches): the Business Wire release was opened on BioSpace. The Endpoints News interview is behind a paywall and was not opened; its content is not used.",
+   "Noetik – Intermountain Health (1 search): the Business Wire release opened on FinancialContent; rdworldonline.com was not opened (403 in earlier runs).",
+   "Biowings Therapeutics (2 searches): the release opened on BioSpace; the first search found nothing, the extended one did.",
+   "Schrödinger SGR-1505 at ASH (1 search): nothing found; ir.schrodinger.com still does not load.",
+   "General searches for AI-drug trial failures, holds or terminations dated 17-18 December, and for Lilly, Novo Nordisk, Thermo Fisher and Chai Discovery announcements: nothing new found. NMPA not searched this run.",
+   "Unreachable: biorxiv.org and rutlandherald.com returned HTTP 429 on the first attempt (the bioRxiv abstract opened on the second); endpoints.news paywalled; Google News links in the work list do not resolve to the original pages.",
+   "Not scored, not events on the topics: Yahoo Finance and Fierce Biotech commentary on the Lilly – Edison Scientific deal and the Claude Conjectures catalogue (both scored 18 December), STAT and Technology Org copies of the same two stories, FDA device-regulation and 505(b)(2) legal commentary, an open letter on AI standards in trials, PharmExec's 2027 outlook, biotech VC charts, an Anthropic UK pay story, a Conversation opinion piece, European health-tech funding round-ups, Broadcom and stock-market pages, a J.P. Morgan rating and a valuation page on Recursion, a BioCentury interview with Insilico's chief executive (opinion), and a Massachusetts IPO round-up.",
+   "Not scored, methods papers rather than events: arXiv 2612.29045 (detecting plate-to-plate variation in automated laboratories) and 2611.36987v2 (surrogate models for automated laboratories).",
+   "No page opened in this run contained text addressed to the scanner."
   ],
   "followups": [
    {
-    "text_en": "Schrödinger SGR-1505: the ASH meeting (12-15 December) has ended and no report of the updated Phase 1 data was found; no 8-K has been filed since 4 November. That 8-K says the company has not started the combination study its abstract described and is exploring strategic opportunities to continue the drug's development. Still open.",
-    "text_zh": "Schrödinger SGR-1505：ASH 年会（12 月 12 日至 15 日）已结束，未找到一期更新数据的报道；11 月 4 日之后没有新的 8-K。该 8-K 称公司并未启动摘要所述的联合用药研究，正在寻求战略合作以继续开发该药。此项仍待结果。",
+    "text_en": "Schrödinger SGR-1505: searched again; still no release, filing or abstract with the updated Phase 1 data promised for the ASH meeting that ended on 15 December. The company's press-release page did not load and the latest 8-K remains the one of 4 November. Still open.",
+    "text_zh": "Schrödinger SGR-1505：再次搜索；仍未找到承诺在 12 月 15 日结束的 ASH 年会上公布的一期更新数据的新闻稿、文件或摘要。公司新闻稿页面无法打开，最新 8-K 仍为 11 月 4 日那份。继续跟踪。",
     "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000075/sdgr-20261104.htm"
-   },
-   {
-    "text_en": "Novo Nordisk: the FDA approved CagriSema (Glemway) for weight management on 17 December. Not scored: the drug is not from an AI discovery programme.",
-    "text_zh": "诺和诺德：FDA 于 12 月 17 日批准 CagriSema（Glemway）用于体重管理。未计分：该药并非来自 AI 发现项目。",
-    "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=922643"
    }
   ],
   "weekly": "2026-12-14"
@@ -10081,6 +10213,20 @@
    "text_en": "Iambic: does the FDA clear the IAM-C1 IND filed on 17 December 2026, and does the Phase 1/2 trial appear on the registry?",
    "text_zh": "Iambic：FDA 是否放行 2026 年 12 月 17 日提交的 IAM-C1 IND，一/二期试验是否出现在注册库中？",
    "url": "https://www.stocktitan.net/news/IAM/iambic-submits-ind-for-iam-c1-a-selective-dual-cdk2-4-inhibitor-the-lhypn0a7sj17.html"
+  },
+  {
+   "id": "enveda-env096-phase1",
+   "due": "2027-09-30",
+   "text_en": "Enveda ENV-096: does the Phase 1 healthy-volunteer study report safety and pharmacokinetic results, and does the drug move into patients with alcohol-associated liver disease as the company expects?",
+   "text_zh": "Enveda ENV-096：健康受试者一期试验是否公布安全性和药代动力学结果，该药是否如公司预期进入酒精相关肝病患者试验？",
+   "url": "https://www.biospace.com/press-releases/fda-clears-envedas-ai-drafted-ind-for-env-096-its-fourth-asset-to-enter-clinical-trials"
+  },
+  {
+   "id": "captor-isomorphic-scope",
+   "due": "2027-06-30",
+   "text_en": "Captor – Isomorphic Labs: is the target, disease area or term of the collaboration disclosed, and is the second tranche of the US$12M upfront paid?",
+   "text_zh": "Captor 与 Isomorphic Labs：合作的靶点、疾病领域或期限是否披露，1200 万美元首付款的第二期是否支付？",
+   "url": "https://www.parkiet.com/medycyna-i-zdrowie/art45657011-captor-ma-umowe-z-ciekawa-firma-kurs-akcji-szybuje"
   }
  ],
  "disclaimer": {
@@ -16790,10 +16936,8 @@
   }
  },
  "today_block": {
-  "signal_ids": [
-   "web:iambic-iam-c1-ind"
-  ],
-  "signals_run": "2026-12-18",
+  "signal_ids": [],
+  "signals_run": "2026-12-19",
   "event_ids": [
    "NCT05130866:results_posted:results",
    "NCT06233461:status:ACTIVE_NOT_RECRUITING",
