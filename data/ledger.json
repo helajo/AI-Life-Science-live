@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-17T11:48:07Z",
- "today": "2026-12-17",
+ "generated_at": "2026-12-18T11:29:00Z",
+ "today": "2026-12-18",
  "baseline": "2026-11-19",
  "sources": {
   "registry": "ok",
@@ -626,6 +626,80 @@
  ],
  "trials": [
   {
+   "nct": "NCT07214311",
+   "title": "Evaluation of PLG0206 in Prevention of Recurrent Infection in Patients Undergoing Debridement, Antibiotics, and Implant Retention (DAIR) for Treatment of a Periprosthetic Joint Infection (PJI) Following Knee Arthroplasty",
+   "lead_sponsor": "Peptilogics",
+   "phase": "Phase 2/3",
+   "status": "RECRUITING",
+   "first_posted": "2025-10-09",
+   "last_update": "2026-12-17",
+   "primary_completion": "2028-09-01",
+   "completion": "2028-09-01",
+   "conditions": [
+    "Prosthetic-joint Infection"
+   ],
+   "interventions": [
+    "PLG0206"
+   ],
+   "enrollment": 240,
+   "randomised": true,
+   "has_results": false,
+   "why_stopped": null,
+   "sponsor_id": "peptilogics",
+   "via": "sponsor",
+   "origin": "acquired",
+   "drug": "PLG0206",
+   "drug_id": "peptilogics:PLG0206",
+   "outcome": null,
+   "endpoint": null,
+   "bucket": "active",
+   "phase_rank": 4,
+   "tier": "ai",
+   "ticker": null,
+   "co": "peptilogics",
+   "search": "nct07214311 evaluation of plg0206 in prevention of recurrent infection in patients undergoing debridement, antibiotics, and implant retention (dair) for treatment of a periprosthetic joint infection (pji) following knee arthroplasty plg0206 prosthetic-joint infection peptilogics peptilogics nct07214311 evaluation of plg0206 in prevention of recurrent infection in patients undergoing debridement, antibiotics, and implant retention (dair) for treatment of a periprosthetic joint infection (pji) following knee arthroplasty plg0206 prosthetic-joint infection peptilogics peptilogics",
+   "groups": [
+    "joint-implant-infection"
+   ]
+  },
+  {
+   "nct": "NCT07751991",
+   "title": "A Study of CHM-029 in Participants With NPM1 Mutated, KMT2A or NUP98 Rearranged AML",
+   "lead_sponsor": "Charm Therapeutics",
+   "phase": "Phase 1",
+   "status": "RECRUITING",
+   "first_posted": "2026-08-07",
+   "last_update": "2026-12-17",
+   "primary_completion": "2027-12-01",
+   "completion": "2029-03-01",
+   "conditions": [
+    "AML (Acute Myeloid Leukemia)"
+   ],
+   "interventions": [
+    "CHM-029"
+   ],
+   "enrollment": 40,
+   "randomised": false,
+   "has_results": false,
+   "why_stopped": null,
+   "sponsor_id": "charm",
+   "via": "sponsor",
+   "origin": "platform",
+   "drug": "CHM-029",
+   "drug_id": "charm:CHM-029",
+   "outcome": null,
+   "endpoint": null,
+   "bucket": "active",
+   "phase_rank": 1,
+   "tier": "ai",
+   "ticker": null,
+   "co": "charm",
+   "search": "nct07751991 a study of chm-029 in participants with npm1 mutated, kmt2a or nup98 rearranged aml chm-029 aml (acute myeloid leukemia) charm therapeutics charm therapeutics nct07751991 a study of chm-029 in participants with npm1 mutated, kmt2a or nup98 rearranged aml chm-029 aml (acute myeloid leukemia) charm therapeutics charm therapeutics",
+   "groups": [
+    "leukaemia"
+   ]
+  },
+  {
    "nct": "NCT07752108",
    "title": "A Study of Zasocitinib in Adults With Non-pustular Palmoplantar Psoriasis",
    "lead_sponsor": "Takeda",
@@ -699,43 +773,6 @@
    "groups": [
     "healthy",
     "asthma"
-   ]
-  },
-  {
-   "nct": "NCT07214311",
-   "title": "Evaluation of PLG0206 in Prevention of Recurrent Infection in Patients Undergoing Debridement, Antibiotics, and Implant Retention (DAIR) for Treatment of a Periprosthetic Joint Infection (PJI) Following Knee Arthroplasty",
-   "lead_sponsor": "Peptilogics",
-   "phase": "Phase 2/3",
-   "status": "RECRUITING",
-   "first_posted": "2025-10-09",
-   "last_update": "2026-12-15",
-   "primary_completion": "2028-09-01",
-   "completion": "2028-09-01",
-   "conditions": [
-    "Prosthetic-joint Infection"
-   ],
-   "interventions": [
-    "PLG0206"
-   ],
-   "enrollment": 240,
-   "randomised": true,
-   "has_results": false,
-   "why_stopped": null,
-   "sponsor_id": "peptilogics",
-   "via": "sponsor",
-   "origin": "acquired",
-   "drug": "PLG0206",
-   "drug_id": "peptilogics:PLG0206",
-   "outcome": null,
-   "endpoint": null,
-   "bucket": "active",
-   "phase_rank": 4,
-   "tier": "ai",
-   "ticker": null,
-   "co": "peptilogics",
-   "search": "nct07214311 evaluation of plg0206 in prevention of recurrent infection in patients undergoing debridement, antibiotics, and implant retention (dair) for treatment of a periprosthetic joint infection (pji) following knee arthroplasty plg0206 prosthetic-joint infection peptilogics peptilogics nct07214311 evaluation of plg0206 in prevention of recurrent infection in patients undergoing debridement, antibiotics, and implant retention (dair) for treatment of a periprosthetic joint infection (pji) following knee arthroplasty plg0206 prosthetic-joint infection peptilogics peptilogics",
-   "groups": [
-    "joint-implant-infection"
    ]
   },
   {
@@ -1986,43 +2023,6 @@
     "pancreatic-cancer",
     "lung-cancer",
     "womb-cancer"
-   ]
-  },
-  {
-   "nct": "NCT07751991",
-   "title": "A Study of CHM-029 in Participants With NPM1 Mutated, KMT2A or NUP98 Rearranged AML",
-   "lead_sponsor": "Charm Therapeutics",
-   "phase": "Phase 1",
-   "status": "RECRUITING",
-   "first_posted": "2026-08-07",
-   "last_update": "2026-11-06",
-   "primary_completion": "2027-12-01",
-   "completion": "2029-03-01",
-   "conditions": [
-    "AML (Acute Myeloid Leukemia)"
-   ],
-   "interventions": [
-    "CHM-029"
-   ],
-   "enrollment": 40,
-   "randomised": false,
-   "has_results": false,
-   "why_stopped": null,
-   "sponsor_id": "charm",
-   "via": "sponsor",
-   "origin": "platform",
-   "drug": "CHM-029",
-   "drug_id": "charm:CHM-029",
-   "outcome": null,
-   "endpoint": null,
-   "bucket": "active",
-   "phase_rank": 1,
-   "tier": "ai",
-   "ticker": null,
-   "co": "charm",
-   "search": "nct07751991 a study of chm-029 in participants with npm1 mutated, kmt2a or nup98 rearranged aml chm-029 aml (acute myeloid leukemia) charm therapeutics charm therapeutics nct07751991 a study of chm-029 in participants with npm1 mutated, kmt2a or nup98 rearranged aml chm-029 aml (acute myeloid leukemia) charm therapeutics charm therapeutics",
-   "groups": [
-    "leukaemia"
    ]
   },
   {
@@ -10347,7 +10347,7 @@
     ],
     "spark_from": "2026-11-19",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "openai": {
@@ -10574,7 +10574,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "LLY": {
@@ -10759,7 +10759,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "NVO": {
@@ -10948,7 +10948,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "RXRX": {
@@ -11168,7 +11168,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "3696.HK": {
@@ -11255,142 +11255,143 @@
     "cash_as_of": null,
     "cash_incl_inv": false,
     "loss_making": false,
-    "as_of": "2026-12-17",
-    "price": 33.98,
+    "as_of": "2026-12-18",
+    "price": 32.38,
     "currency": "HKD",
-    "mcap_usd": 2543594514.5364785,
+    "mcap_usd": 2424079910.254576,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 80.9,
     "lo52": 28.92,
-    "pos52": 0.097,
+    "pos52": 0.067,
     "range_since": "2025-12-30",
-    "chg_1m": -0.005,
-    "chg_3m": -0.368,
-    "chg_ytd": -0.085,
+    "chg_1m": -0.065,
+    "chg_3m": -0.467,
+    "chg_ytd": -0.128,
     "spark": [
-     37.14,
-     37.38,
-     40.5,
-     47.0,
-     53.3,
-     55.15,
-     52.05,
-     57.0,
-     62.6,
-     60.7,
-     65.5,
-     60.25,
-     69.1,
-     62.15,
-     72.25,
-     73.65,
-     76.9,
-     68.3,
-     62.25,
-     61.95,
-     54.2,
-     56.1,
-     59.45,
-     63.85,
-     55.15,
-     55.45,
-     53.9,
-     49.24,
-     52.05,
-     57.2,
-     56.0,
-     57.25,
-     62.05,
-     60.55,
-     60.35,
-     60.8,
-     68.35,
-     71.55,
+     29.98,
+     37.58,
+     38.14,
+     44.9,
+     54.5,
+     57.95,
+     55.2,
+     53.05,
+     58.9,
+     56.65,
+     59.7,
+     62.9,
+     69.0,
+     68.0,
+     67.15,
+     73.2,
+     73.5,
+     73.3,
+     65.55,
+     62.85,
+     58.6,
+     51.65,
+     55.5,
      65.85,
-     64.3,
-     64.3,
-     61.3,
-     64.3,
-     64.3,
-     58.25,
-     52.35,
-     48.16,
-     50.4,
-     48.1,
-     41.58,
-     40.24,
-     38.74,
-     35.74,
-     33.12,
-     33.84,
-     32.88,
-     38.34,
-     42.88,
-     45.5,
-     41.38,
-     38.0,
-     36.8,
-     37.0,
-     42.82,
-     46.32,
-     49.02,
-     44.58,
-     45.44,
-     47.06,
-     42.9,
-     42.06,
-     42.02,
-     41.58,
-     45.44,
-     48.0,
-     46.38,
-     45.0,
-     39.42,
-     40.62,
-     46.3,
-     47.02,
-     43.74,
-     44.96,
-     48.76,
-     50.85,
-     53.9,
-     51.9,
+     60.85,
+     56.65,
+     56.8,
+     54.9,
+     52.3,
      50.3,
+     58.7,
      60.8,
-     63.7,
-     56.3,
-     53.8,
-     60.1,
-     57.0,
+     59.05,
+     62.1,
+     60.35,
+     62.4,
+     69.35,
+     75.25,
+     70.75,
+     62.2,
+     63.05,
+     62.3,
+     65.4,
+     68.2,
+     59.5,
+     52.95,
+     51.6,
+     45.84,
+     48.28,
+     46.32,
+     39.58,
+     40.72,
+     37.98,
+     33.4,
+     34.42,
+     34.52,
+     33.68,
+     40.02,
+     42.2,
+     38.22,
+     39.62,
+     37.38,
+     36.02,
+     39.84,
+     44.94,
+     51.0,
+     43.2,
+     44.24,
+     48.44,
+     47.76,
+     43.5,
+     45.7,
+     42.44,
+     40.98,
+     48.48,
+     46.0,
+     44.56,
+     41.48,
+     44.2,
+     40.4,
+     47.0,
+     46.3,
+     45.0,
+     47.0,
+     47.66,
      53.0,
-     49.0,
-     43.62,
-     37.64,
-     39.44,
-     36.0,
-     36.5,
-     37.62,
-     36.0,
-     36.68,
+     50.5,
+     50.65,
+     53.75,
+     63.85,
+     58.65,
+     55.65,
+     55.4,
+     57.6,
+     59.3,
+     48.24,
+     47.32,
+     41.6,
+     39.1,
+     38.6,
+     36.44,
+     36.18,
+     36.62,
+     37.26,
      39.38,
-     38.0,
-     39.48,
-     37.82,
-     34.16,
-     33.46,
-     31.36,
-     29.12,
-     32.44,
-     33.78,
-     33.46,
-     32.24,
-     32.7,
-     32.62,
-     32.36,
-     33.98
+     37.46,
+     38.94,
+     39.16,
+     35.56,
+     34.62,
+     30.6,
+     31.26,
+     29.56,
+     34.22,
+     33.64,
+     31.94,
+     33.52,
+     32.84,
+     33.5,
+     33.68,
+     32.38
     ],
-    "spark_from": "2025-12-31",
+    "spark_from": "2025-12-30",
     "source": "Tencent (qt.gtimg.cn)",
     "stale_since": null
    }
@@ -11573,7 +11574,7 @@
     ],
     "spark_from": "2026-02-27",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "SDGR": {
@@ -11772,7 +11773,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "ABSI": {
@@ -11970,7 +11971,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "ABCL": {
@@ -12175,7 +12176,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "RLAY": {
@@ -12394,7 +12395,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "IAM": {
@@ -12513,7 +12514,7 @@
     ],
     "spark_from": "2026-10-15",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "TEM": {
@@ -12697,7 +12698,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "2228.HK": {
@@ -12742,145 +12743,145 @@
     "cash_as_of": null,
     "cash_incl_inv": false,
     "loss_making": false,
-    "as_of": "2026-12-17",
-    "price": 4.92,
+    "as_of": "2026-12-18",
+    "price": 4.81,
     "currency": "HKD",
-    "mcap_usd": 2698257345.5126524,
-    "pe": 154.29,
+    "mcap_usd": 2638209273.2170095,
+    "pe": 150.84,
     "pe_fiscal_year": false,
     "hi52": 14.28,
     "lo52": 4.37,
-    "pos52": 0.056,
+    "pos52": 0.045,
     "range_since": null,
-    "chg_1m": -0.075,
-    "chg_3m": -0.28600000000000003,
-    "chg_ytd": -0.48,
+    "chg_1m": -0.10800000000000001,
+    "chg_3m": -0.4,
+    "chg_ytd": -0.49200000000000005,
     "spark": [
-     9.76,
-     9.72,
-     9.59,
-     9.46,
-     10.45,
-     11.54,
-     12.54,
-     13.45,
-     12.47,
-     13.03,
-     12.93,
-     13.48,
-     12.57,
-     12.51,
-     11.52,
-     11.38,
-     11.28,
-     11.4,
-     11.16,
-     11.25,
-     11.26,
-     10.51,
-     10.36,
-     9.54,
-     9.73,
-     9.74,
-     9.9,
+     9.88,
      9.5,
-     9.96,
-     9.57,
-     8.92,
-     9.08,
-     9.6,
-     9.01,
-     9.6,
-     9.61,
-     9.54,
-     10.13,
+     9.5,
+     9.99,
+     11.14,
+     11.35,
+     12.95,
+     13.97,
+     12.64,
+     12.93,
+     12.9,
+     12.63,
+     12.43,
+     12.08,
+     11.66,
+     11.28,
+     11.29,
+     11.37,
+     11.21,
+     11.25,
+     10.66,
      10.16,
-     9.97,
-     8.99,
-     8.46,
-     9.14,
+     9.74,
+     9.57,
+     10.06,
+     10.02,
+     9.76,
+     9.89,
+     10.09,
+     9.5,
+     9.09,
+     9.27,
+     9.29,
+     9.74,
+     9.95,
+     9.8,
+     9.68,
+     10.32,
+     9.98,
+     9.34,
+     8.32,
+     8.48,
      9.53,
-     8.96,
-     9.14,
-     9.0,
-     8.54,
-     8.17,
-     7.9,
-     7.95,
-     8.05,
-     8.24,
-     8.03,
-     7.65,
-     7.09,
-     6.97,
-     7.04,
-     6.56,
-     6.61,
-     7.07,
-     6.77,
-     7.74,
-     7.48,
-     8.19,
-     7.7,
-     7.92,
-     7.44,
-     7.96,
-     7.21,
-     7.0,
-     7.2,
-     7.12,
-     6.44,
-     6.87,
-     7.325,
-     7.55,
-     8.325,
-     8.19,
-     7.92,
-     7.23,
-     7.71,
-     7.605,
-     7.46,
-     7.44,
-     7.18,
-     7.33,
-     7.135,
-     7.205,
-     6.835,
-     6.875,
-     8.02,
-     8.68,
-     8.065,
-     7.645,
+     9.34,
+     9.25,
+     9.18,
+     8.84,
      8.18,
-     7.84,
-     7.3,
-     6.985,
-     6.47,
-     5.89,
-     6.085,
-     5.855,
+     8.18,
+     7.99,
+     8.37,
+     8.6,
+     7.94,
+     7.8,
+     7.49,
+     6.98,
+     6.83,
+     6.95,
+     6.57,
+     6.73,
+     7.01,
+     6.75,
+     7.65,
+     7.9,
+     7.81,
+     7.82,
+     7.72,
+     7.85,
+     7.18,
+     7.05,
+     7.04,
+     7.17,
+     6.79,
+     6.84,
+     7.02,
+     7.235,
+     8.13,
+     8.21,
+     7.855,
+     7.5,
+     8.045,
+     7.375,
+     7.55,
+     7.6,
+     7.2,
+     7.195,
+     7.14,
+     7.265,
+     6.93,
+     6.925,
+     6.895,
+     8.495,
+     8.385,
+     7.75,
+     7.89,
+     7.945,
+     8.305,
+     7.14,
+     6.89,
+     6.24,
+     5.92,
+     6.105,
+     6.045,
      6.115,
-     6.18,
+     6.22,
+     6.015,
      6.115,
-     5.85,
+     6.125,
      6.37,
-     6.255,
-     6.365,
-     5.87,
-     5.32,
-     5.23,
-     4.745,
-     4.405,
-     4.735,
-     5.115,
-     5.025,
-     4.72,
-     4.815,
-     4.73,
-     4.74,
-     4.92
+     6.06,
+     5.525,
+     5.39,
+     4.8,
+     4.58,
+     4.395,
+     4.91,
+     5.03,
+     4.685,
+     4.825,
+     4.91,
+     4.845,
+     4.785,
+     4.81
     ],
-    "spark_from": "2025-12-19",
+    "spark_from": "2025-12-22",
     "source": "Tencent (qt.gtimg.cn)",
     "stale_since": null
    }
@@ -13094,7 +13095,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "AZN": {
@@ -13262,7 +13263,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "GILD": {
@@ -13430,7 +13431,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "benevolent": {
@@ -13656,7 +13657,7 @@
     "spark": null,
     "spark_from": null,
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "bpgbio": {
@@ -13945,7 +13946,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "healx": {
@@ -14359,7 +14360,7 @@
     "spark": null,
     "spark_from": null,
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "nimbus": {
@@ -14606,7 +14607,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "hotspot": {
@@ -14891,7 +14892,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "GOOGL": {
@@ -15079,7 +15080,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "MSFT": {
@@ -15267,7 +15268,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "AMZN": {
@@ -15455,7 +15456,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "DHR": {
@@ -15644,7 +15645,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "IQV": {
@@ -15832,7 +15833,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "CERT": {
@@ -16016,7 +16017,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "VEEV": {
@@ -16200,7 +16201,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "TAK": {
@@ -16410,7 +16411,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "NVS": {
@@ -16599,7 +16600,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   },
   "MRK": {
@@ -16784,7 +16785,7 @@
     ],
     "spark_from": "2025-12-17",
     "source": "Nasdaq.com historical quotes (unadjusted)",
-    "stale_since": null
+    "stale_since": "2026-12-18"
    }
   }
  },
@@ -23303,8 +23304,8 @@
   }
  ],
  "month": {
-  "from": "2026-11-17",
-  "to": "2026-12-17",
+  "from": "2026-11-18",
+  "to": "2026-12-18",
   "new_trials": 3,
   "new_trials_counted": 1,
   "results": [],
@@ -23457,7 +23458,7 @@
    }
   }
  ],
- "quotes_as_of": "2026-12-17",
+ "quotes_as_of": "2026-12-18",
  "prices_shown": true,
  "watchlist": [
   {
@@ -24031,6 +24032,11 @@
  "headlines": {
   "pipeline": [
    {
+    "title": "Was It Picasso's Work? Is It Yours?",
+    "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+    "date": "2026-12-17"
+   },
+   {
     "title": "Data Fakery From Two Different Angles",
     "url": "https://www.science.org/content/blog-post/data-fakery-two-different-angles",
     "date": "2026-12-15"
@@ -24049,14 +24055,24 @@
     "title": "Into the Brain We Go",
     "url": "https://www.science.org/content/blog-post/brain-we-go",
     "date": "2026-12-08"
-   },
-   {
-    "title": "After the Lead Detonation in Iowa",
-    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-    "date": "2026-12-07"
    }
   ],
   "stat": [
+   {
+    "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+    "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+    "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "STAT+: Epic’s lobbying over AI laws in its home state",
+    "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
+    "date": "2026-12-17"
+   },
    {
     "title": "STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
     "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
@@ -24066,21 +24082,6 @@
     "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
     "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
     "date": "2026-12-17"
-   },
-   {
-    "title": "STAT+: Were your 2026 health AI predictions right?",
-    "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
-    "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
-    "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-    "date": "2026-12-16"
    }
   ],
   "biopharmadive": [],
@@ -24092,6 +24093,11 @@
    }
   ],
   "lifespan": [
+   {
+    "title": "Reversing a Feedback Loop of Kidney Senescence",
+    "url": "https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/",
+    "date": "2026-12-17"
+   },
    {
     "title": "A Gut Microbial Metabolite Alters RNA Splicing in the Brain",
     "url": "https://lifespan.io/a-gut-microbial-metabolite-alters-rna-splicing-in-the-brain/",
@@ -24111,14 +24117,19 @@
     "title": "A Promising Target for Preserving Hearing",
     "url": "https://lifespan.io/a-promising-target-for-preserving-hearing/",
     "date": "2026-12-10"
-   },
-   {
-    "title": "Clinical Trials Targeting Hallmarks of Aging",
-    "url": "https://lifespan.io/clinical-trials-targeting-hallmarks-of-aging/",
-    "date": "2026-12-09"
    }
   ],
   "fightaging": [
+   {
+    "title": "Clonal Hematopoiesis of Indeterminate Potential Correlates with Increased Mortality Risk",
+    "url": "https://www.fightaging.org/archives/2026/12/clonal-hematopoiesis-of-indeterminate-potential-correlates-with-increased-mortality-risk/",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "A Survey of Biological Therapies for the Treatment of Aging",
+    "url": "https://www.fightaging.org/archives/2026/12/a-survey-of-biological-therapies-for-the-treatment-of-aging/",
+    "date": "2026-12-17"
+   },
    {
     "title": "Factors from Calorie Restricted Blood Reduce Mitochondrial Respiration",
     "url": "https://www.fightaging.org/archives/2026/12/factors-from-calorie-restricted-blood-reduce-mitochondrial-respiration/",
@@ -24133,16 +24144,6 @@
     "title": "Some HLA Variants Correlate with a Shorter Life Expectancy",
     "url": "https://www.fightaging.org/archives/2026/12/some-hla-variants-correlate-with-a-shorter-life-expectancy/",
     "date": "2026-12-16"
-   },
-   {
-    "title": "A DNMT3A Mutation in Clonal Hematopoiesis Drives Inflammatory Behavior in Neutrophils",
-    "url": "https://www.fightaging.org/archives/2026/12/a-dnmt3a-mutation-in-clonal-hematopoiesis-drives-inflammatory-behavior-in-neurotrophils/",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Pericyte Cell Therapy Repairs the Blood-Brain Barrier in a Mouse Model of Pericyte Deficiency",
-    "url": "https://www.fightaging.org/archives/2026/12/pericyte-cell-therapy-repairs-the-blood-brain-barrier-in-a-mouse-model-of-pericyte-deficiency/",
-    "date": "2026-12-15"
    }
   ],
   "decodingbio": [
