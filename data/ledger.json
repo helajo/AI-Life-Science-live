@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-18T11:29:00Z",
- "today": "2026-12-18",
+ "generated_at": "2026-12-19T10:53:40Z",
+ "today": "2026-12-19",
  "baseline": "2026-11-19",
  "sources": {
   "registry": "ok",
@@ -11404,7 +11404,7 @@
     "as_of": "2026-12-18",
     "price": 32.38,
     "currency": "HKD",
-    "mcap_usd": 2424079910.254576,
+    "mcap_usd": 2423535538.703677,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 80.9,
@@ -12892,7 +12892,7 @@
     "as_of": "2026-12-18",
     "price": 4.81,
     "currency": "HKD",
-    "mcap_usd": 2638209273.2170095,
+    "mcap_usd": 2637616814.9949923,
     "pe": 150.84,
     "pe_fiscal_year": false,
     "hi52": 14.28,
@@ -23448,9 +23448,9 @@
   }
  ],
  "month": {
-  "from": "2026-11-18",
-  "to": "2026-12-18",
-  "new_trials": 3,
+  "from": "2026-11-19",
+  "to": "2026-12-19",
+  "new_trials": 1,
   "new_trials_counted": 1,
   "results": [],
   "results_met": 0,
@@ -23602,7 +23602,7 @@
    }
   }
  ],
- "quotes_as_of": "2026-12-18",
+ "quotes_as_of": "2026-12-19",
  "prices_shown": true,
  "watchlist": [
   {
@@ -24176,6 +24176,11 @@
  "headlines": {
   "pipeline": [
    {
+    "title": "Weirdness At the Interface",
+    "url": "https://www.science.org/content/blog-post/weirdness-interface",
+    "date": "2026-12-18"
+   },
+   {
     "title": "Was It Picasso's Work? Is It Yours?",
     "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
     "date": "2026-12-17"
@@ -24194,11 +24199,6 @@
     "title": "A Close Look at Brain Protein Transport",
     "url": "https://www.science.org/content/blog-post/close-look-brain-protein-transport",
     "date": "2026-12-10"
-   },
-   {
-    "title": "Into the Brain We Go",
-    "url": "https://www.science.org/content/blog-post/brain-we-go",
-    "date": "2026-12-08"
    }
   ],
   "stat": [
@@ -24211,21 +24211,6 @@
     "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
     "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
     "date": "2026-12-18"
-   },
-   {
-    "title": "STAT+: Epic’s lobbying over AI laws in its home state",
-    "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
-    "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
-    "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
-    "date": "2026-12-17"
    }
   ],
   "biopharmadive": [],
@@ -24237,6 +24222,11 @@
    }
   ],
   "lifespan": [
+   {
+    "title": "Richard Miller Has Seven Problems With Geroscience",
+    "url": "https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/",
+    "date": "2026-12-18"
+   },
    {
     "title": "Reversing a Feedback Loop of Kidney Senescence",
     "url": "https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/",
@@ -24256,14 +24246,24 @@
     "title": "Blocking Inflammation Improves Amyloid Clearance in Mice",
     "url": "https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/",
     "date": "2026-12-11"
-   },
-   {
-    "title": "A Promising Target for Preserving Hearing",
-    "url": "https://lifespan.io/a-promising-target-for-preserving-hearing/",
-    "date": "2026-12-10"
    }
   ],
   "fightaging": [
+   {
+    "title": "Can the Reverse Development of Jellyfish Shed Any Light on Rejuvenation?",
+    "url": "https://www.fightaging.org/archives/2026/12/can-the-reverse-development-of-jellyfish-shed-any-light-on-rejuvenation/",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Sleep Apnea Causes Proteomic Shifts Associated with Accelerated Aging",
+    "url": "https://www.fightaging.org/archives/2026/12/sleep-apnea-causes-proteomic-shifts-associated-with-accelerated-aging/",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Modeling the Landscape of Late Life Rejuvenation in Nematode Worms",
+    "url": "https://www.fightaging.org/archives/2026/12/modeling-the-landscape-of-late-life-rejuvenation-in-nematode-worms/",
+    "date": "2026-12-18"
+   },
    {
     "title": "Clonal Hematopoiesis of Indeterminate Potential Correlates with Increased Mortality Risk",
     "url": "https://www.fightaging.org/archives/2026/12/clonal-hematopoiesis-of-indeterminate-potential-correlates-with-increased-mortality-risk/",
@@ -24273,21 +24273,6 @@
     "title": "A Survey of Biological Therapies for the Treatment of Aging",
     "url": "https://www.fightaging.org/archives/2026/12/a-survey-of-biological-therapies-for-the-treatment-of-aging/",
     "date": "2026-12-17"
-   },
-   {
-    "title": "Factors from Calorie Restricted Blood Reduce Mitochondrial Respiration",
-    "url": "https://www.fightaging.org/archives/2026/12/factors-from-calorie-restricted-blood-reduce-mitochondrial-respiration/",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "Herpesviruses Provoke Microglial Activation to Impair Maintenance of Synaptic Connections",
-    "url": "https://www.fightaging.org/archives/2026/12/herpesviruses-provoke-microglial-activation-to-impair-maintenance-of-synaptic-connections/",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Some HLA Variants Correlate with a Shorter Life Expectancy",
-    "url": "https://www.fightaging.org/archives/2026/12/some-hla-variants-correlate-with-a-shorter-life-expectancy/",
-    "date": "2026-12-16"
    }
   ],
   "decodingbio": [
