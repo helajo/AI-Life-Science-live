@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-19T10:53:40Z",
- "today": "2026-12-19",
+ "generated_at": "2026-12-20T10:57:07Z",
+ "today": "2026-12-20",
  "baseline": "2026-11-19",
  "sources": {
   "registry": "ok",
@@ -23490,8 +23490,8 @@
   }
  ],
  "month": {
-  "from": "2026-11-19",
-  "to": "2026-12-19",
+  "from": "2026-11-20",
+  "to": "2026-12-20",
   "new_trials": 1,
   "new_trials_counted": 1,
   "results": [],
@@ -23644,7 +23644,7 @@
    }
   }
  ],
- "quotes_as_of": "2026-12-19",
+ "quotes_as_of": "2026-12-20",
  "prices_shown": true,
  "watchlist": [
   {
