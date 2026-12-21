@@ -7242,6 +7242,84 @@
  ],
  "signals": [
   {
+   "id": "sec:0001171843-26-008189",
+   "date": "2026-12-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828253/000117184326008189/exh_991.htm",
+   "source_kind": "company",
+   "title_en": "Evaxion starts a second research collaboration with Merck (MSD): its AI-Immunology platform will redesign hard-to-make bacterial vaccine antigens; financial terms not disclosed.",
+   "title_zh": "Evaxion 与默沙东（MSD）开展第二项研究合作：用其 AI-Immunology 平台重新设计难以生产的细菌疫苗抗原；财务条款未披露。",
+   "type": "deal",
+   "direction": "positive",
+   "evidence": 0,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "MRK",
+     "order": "second",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "A large drugmaker comes back to the same AI vaccine company for a second project, but the pathogen and the money are undisclosed and Evaxion says its cash runway, towards the end of 2027, is unchanged.",
+   "so_what_zh": "一家大型药企再次与同一家 AI 疫苗公司合作，但病原体和金额均未披露，Evaxion 称其现金可支撑到接近 2027 年底的状况不变。",
+   "changes_view_en": "Evaxion or Merck discloses a payment, or a redesigned antigen is reported to raise an immune response in animals.",
+   "changes_view_zh": "Evaxion 或默沙东披露付款金额，或重新设计的抗原被报告在动物中引发免疫反应。",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-22"
+  },
+  {
+   "id": "news:anthropic-launches-opus-5-6-and-sonnet-5-6-with-cryptography-restricti",
+   "date": "2026-12-21",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source_kind": "company",
+   "title_en": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 and says Opus 5.6 has stronger biological research skills than any model it has released; blocked biology requests are passed to Opus 5 and wider access needs its Life Sciences Verification Program.",
+   "title_zh": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，称 Opus 5.6 的生物学研究能力强于其此前发布的所有模型；被拦截的生物学请求转由 Opus 5 处理，更广的使用权限需通过其生命科学验证计划申请。",
+   "type": "tool",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "ANT",
+     "order": "first",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "The biology claim comes with no biology benchmark in the post, and part of the capability is held behind a verification programme, so what research users actually get is not yet measurable.",
+   "so_what_zh": "这一生物学能力的说法在公告中没有附生物学基准数据，且部分能力需通过验证计划才能使用，科研用户实际能得到什么尚无法衡量。",
+   "changes_view_en": "An independent biology or drug-discovery benchmark reports scores for Opus 5.6, or a named drug company describes work done with it.",
+   "changes_view_zh": "独立的生物学或药物发现基准公布 Opus 5.6 的得分，或有具名药企说明用它完成的工作。",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-22"
+  },
+  {
+   "id": "news:korean-biotech-imbiologics-joins-lilly-tunelab-to-use-ai-predictions",
+   "date": "2026-12-21",
+   "url": "https://en.edaily.co.kr/news/eda202612215112/",
+   "source_kind": "company",
+   "title_en": "South Korea's IMBiologics joins Lilly TuneLab and will use Lilly's antibody property-prediction models (AbLab, NanoLab) on its autoimmune antibody candidates; no payment stated.",
+   "title_zh": "韩国 IMBiologics 加入礼来 TuneLab，将把礼来的抗体性质预测模型（AbLab、NanoLab）用于其自身免疫抗体候选药物；未提及付款。",
+   "type": "deal",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 0,
+   "names": [
+    {
+     "ticker": "LLY",
+     "order": "first",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "One more small biotech signs up to Lilly's shared-model platform; the article gives no money, no count of participants and no measure of how good the predictions are.",
+   "so_what_zh": "又一家小型生物技术公司加入礼来的共享模型平台；报道未给出金额、参与公司数量，也没有说明预测的准确程度。",
+   "changes_view_en": "Lilly publishes how many companies use TuneLab or how much partner data improved its models.",
+   "changes_view_zh": "礼来公布使用 TuneLab 的公司数量，或合作方数据使其模型改进了多少。",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-22"
+  },
+  {
    "id": "web:enveda-env-096-ind-cleared",
    "date": "2026-12-18",
    "url": "https://www.biospace.com/press-releases/fda-clears-envedas-ai-drafted-ind-for-env-096-its-fourth-asset-to-enter-clinical-trials",
@@ -10135,42 +10213,38 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-12-20T22:54:57Z",
-  "last_date": "2026-12-21",
+  "last_finish": "2026-12-21T22:54:34Z",
+  "last_date": "2026-12-22",
   "sources": {
    "registry": "ok, 0 new",
-   "sec_search": "ok, 0 new",
+   "sec_search": "ok, 1 new",
    "sec_company": "ok, 0 new",
-   "preprints": "ok, 1 new",
+   "preprints": "ok, 0 new",
    "arxiv": "ok, 0 new",
    "regulators": "ok, 0 new",
-   "newsrooms": "ok, 0 new",
+   "newsrooms": "ok, 0 new; unreachable: deepmind",
    "model_hubs": "ok, 0 new",
-   "news_search": "ok, 51 new (26 over the cap, not listed)"
+   "news_search": "ok, 71 new (46 over the cap, not listed)"
   },
   "searched": [
-   "Work list: 25 news items and 1 preprint; registry, SEC, regulators, newsrooms, arXiv and model hubs 0 new. The news search returned 26 more items over the cap that were not listed.",
-   "Already scored on 18-20 December and not repeated: Iambic IAM-C1 IND, Anthropic Claude Conjectures, OpenAI Foundation grants (Liverpool School of Tropical Medicine piece), UK MHRA cancer vaccine guidance. The shattered.io piece on Pharma.AI is the same event as the Insilico item.",
-   "Skipped as not about AI in drug discovery: FDA approval of a Novo Nordisk weight-loss drug (two pieces), Lilly weight-loss drug comparison, NeuroBell device clearance, EyePoint layoffs, Mexico vaccine approval, CVRx class action, Meta R&D spending, OpenAI executive departures.",
-   "Skipped as opinion, stock commentary or listicle: Fortune interview, Venturesquare feature, Scott Galloway pieces (two), Globe and Mail on Lilly, TIKR on Gilead, MarketBeat on a Tempus insider sale.",
-   "Recursion (Pluang piece on REC-4881, REC-1245 and runway into 2029): two searches found no new company release or filing after 15 December; the figures match the November third-quarter update already scored, so no item. The Google News link itself could not be read.",
-   "Search: FDA proposed rule TrialBlazer. hhs.gov release: unreachable (403); RAPS opened instead. The RAPS article does not mention AI and gives no cost figure.",
-   "Search: Insilico Pharma.AI Q4 2026 (twice, one extended). EurekAlert release 1156735 opened; figures are company-reported and in that release only. No text addressed to an AI reader was found in any page opened.",
-   "Search: Terray Series C. fiercebiotech.com and wsgr.com: unreachable (403); Pharmaceutical Technology (17 December) opened. The announcement date of 16 December comes from search results, not from the page opened.",
-   "Search: Schrödinger SGR-1505 ASH 2026: only 2025 posters and releases found.",
-   "Searches for newsrooms without a feed: Lilly (nothing new beyond the Biolojic and Edison deals already scored), Chai / Thermo Fisher / Schrödinger (nothing dated this week), NMPA AI drug-development guidance (none found for December). Novo Nordisk: only the weight-loss approval, not about AI.",
-   "bioRxiv returned 429 twice before the EthoPACER page opened on the third try."
+   "Work list: 1 SEC filing and 25 news items; registry, SEC company filings, preprints, arXiv, regulators, newsrooms and model hubs 0 new. Newsroom unreachable: deepmind. The news search returned 46 more items over the cap that were not listed.",
+   "Already scored on 17-19 December and not repeated: Enveda ENV-096 IND (two pieces), OpenAI Foundation grants, Noetik and Intermountain Health. The TradingView piece on Evaxion is the same event as the SEC filing.",
+   "Search: Amgen Soufflé. Amgen's release on sec.gov opened (US$500M upfront, siRNA medicines); it does not mention AI or computational design, so no item.",
+   "Search: Veraxa Johnson & Johnson BiTAC (two work-list pieces). Search results show a US$35M upfront licence signed 18 December; the AI work Veraxa announced in July is with another partner and is not part of this deal, so no item. The filing itself was not opened.",
+   "Search: Engitix Takeda milestone. No original release found; only the 2020 and 2022 deals. Not scored.",
+   "Search: Warp.xyz Kevin Weil. The company (Warp Sciences) launched on 22 October 2026 with US$215M; the work-list piece is not a new event, so no item.",
+   "Search: IMBiologics Lilly TuneLab (three searches, one in Korean, one extended). The Google News link could not be read; the EDAILY article of 21 December opened instead.",
+   "Search: Anthropic Opus 5.6 Sonnet 5.6. Search found nothing; anthropic.com/news and the release post opened directly. The post reports a healthcare benchmark (HealthBench Professional) but no biology or drug-discovery benchmark.",
+   "Search: Evaxion MSD December 2026: only the 2023-2025 agreements found, so the figures in the item come from the company's filing alone.",
+   "Search: Schrödinger SGR-1505 ASH 2026 (two searches, one extended): no clinical update found.",
+   "Skipped as opinion, feature, listicle or not about AI in drug discovery: AIM Media House, JournalArta, Cureus review on medical affairs, Clinical Trial Vanguard on gene-editing rules, CASRAI and ZDNET (same event as the Anthropic item), ROBO index change, Seeking Alpha on XBI, FAI biosecurity programme, GPT-Ada in Microsoft Foundry, Partex.AI and Altibbi, Newcomer, Tech Funding News, Sifted.",
+   "Newsrooms without a feed: no searches were left for Novo Nordisk, Thermo Fisher, Chai or NMPA today. 13 searches used. No text addressed to an AI reader was found in any page opened."
   ],
   "followups": [
    {
-    "text_en": "Schrödinger SGR-1505: the updated Phase 1 data due at the ASH meeting (12-15 December) were again not found in a third day of searching; the open item stays open.",
-    "text_zh": "Schrödinger SGR-1505：原定在 ASH 年会（12 月 12 日至 15 日）公布的一期更新数据，连续第三天检索仍未找到；该待办事项保持未结。",
+    "text_en": "Schrödinger SGR-1505: the updated Phase 1 data due at the ASH meeting (12-15 December) were not found in a fourth day of searching; only a preclinical ASH abstract and 2025 data turned up. The open item stays open.",
+    "text_zh": "Schrödinger SGR-1505：原定在 ASH 年会（12 月 12 日至 15 日）公布的一期更新数据，第四天搜索仍未找到；只找到一份临床前 ASH 摘要和 2025 年的数据。该待跟进事项保持开放。",
     "url": "https://finviz.com/news/415915/schrodinger-reports-third-quarter-2026-financial-results"
-   },
-   {
-    "text_en": "FDA clinical trial proposal: docket FDA-2026-N-14105 opens on 21 December 2026, with comments accepted until 21 March 2027.",
-    "text_zh": "FDA 临床试验规则提案：案卷 FDA-2026-N-14105 于 2026 年 12 月 21 日开放，征求意见至 2027 年 3 月 21 日。",
-    "url": "https://www.raps.org/resource/this-week-at-fda-fda-proposes-clinical-trial-overhaul-names-ind-pilot-participants-and-more.html"
    }
   ],
   "weekly": "2026-12-21"
@@ -17074,7 +17148,7 @@
  },
  "today_block": {
   "signal_ids": [],
-  "signals_run": "2026-12-21",
+  "signals_run": "2026-12-22",
   "event_ids": [
    "NCT05130866:results_posted:results",
    "NCT06233461:status:ACTIVE_NOT_RECRUITING",
