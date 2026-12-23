@@ -49,7 +49,7 @@
    "mixed": 0,
    "unclear": 0
   },
-  "outcomes_all": 29,
+  "outcomes_all": 30,
   "core_stopped": 7,
   "core_with_results": 3,
   "core_new_90d": 4,
@@ -4334,7 +4334,7 @@
    "origin": "platform",
    "drug": "SGR-1505",
    "drug_id": "schrodinger:SGR-1505",
-   "outcome": null,
+   "outcome": "unclear",
    "endpoint": null,
    "bucket": "active",
    "phase_rank": 1,
@@ -7242,6 +7242,97 @@
  ],
  "signals": [
   {
+   "id": "news:alibaba-backed-ai-parkinson-s-drug-wins-us-fda-approval-for-clinical-t",
+   "date": "2026-12-23",
+   "url": "https://www.yicaiglobal.com/news/alibabas-ai-developed-parkinsons-therapy-wins-fda-clearance-paving-way-for-new-neurological-treatments",
+   "source_kind": "company",
+   "title_en": "Alibaba's DAMO Academy and Westlake University say ALC01, a stem-cell therapy for Parkinson's disease, has FDA clearance to start human trials and that an AI model chose how the cells are produced",
+   "title_zh": "阿里巴巴达摩院与西湖大学称，帕金森病干细胞疗法 ALC01 已获 FDA 许可开展人体试验，其细胞制备方案由人工智能模型筛选",
+   "type": "regulatory",
+   "direction": "positive",
+   "evidence": 1,
+   "market": 1,
+   "names": [],
+   "so_what_en": "AI is claimed here for the manufacturing recipe of a cell therapy, not for a molecule; the animal results and the \"three to five times\" production figures are the developers' own, with no paper cited and no first-patient date.",
+   "so_what_zh": "这里人工智能的作用是筛选细胞疗法的制备方案，而非设计分子；动物实验结果和“三到五倍”的生产指标均为研发方自述，未引用论文，也未公布首例患者给药时间。",
+   "changes_view_en": "the ALC01 trial appears on a registry with a start date, or the Qiyuan model and the animal data are published in a peer-reviewed journal",
+   "changes_view_zh": "ALC01 试验出现在注册库并标明启动日期，或“启元”模型和动物数据在同行评议期刊发表",
+   "confidence": "medium",
+   "single_source": false,
+   "run": "2026-12-24"
+  },
+  {
+   "id": "news:hitgen-enters-strategic-multi-target-collaboration-with-pfizer",
+   "date": "2026-12-23",
+   "url": "https://en.prnasia.com/releases/global/hitgen-enters-into-strategic-multi-target-collaboration-with-pfizer-to-advance-induced-proximity-therapeutics-561607.shtml",
+   "source_kind": "company",
+   "title_en": "HitGen signs a multi-target discovery and licence deal with Pfizer for induced-proximity drugs: upfront payment not disclosed, more than US$250M per programme in possible milestones, plus royalties",
+   "title_zh": "成都先导与辉瑞签署多靶点邻近诱导药物发现与许可协议：首付款金额未披露，每个项目潜在里程碑付款超过 2.5 亿美元，另有销售分成",
+   "type": "deal",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 1,
+   "names": [],
+   "so_what_en": "The headline figure is a per-programme ceiling; neither the cash paid upfront nor the number of targets is given, and AI appears only as one part of HitGen's \"DEL + AI + automation\" optimisation engine.",
+   "so_what_zh": "标题数字是单个项目的上限；首付现金和靶点数量均未披露，人工智能只是成都先导“DEL + AI + 自动化”优化平台的一部分。",
+   "changes_view_en": "HitGen's exchange filing or Pfizer discloses the upfront payment and the number of programmes",
+   "changes_view_zh": "成都先导的交易所公告或辉瑞披露首付款金额和项目数量",
+   "confidence": "medium",
+   "single_source": false,
+   "run": "2026-12-24"
+  },
+  {
+   "id": "news:lab-equipment-stocks-soar-on-ai-drug-discovery-bet",
+   "date": "2026-12-23",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html",
+   "source_kind": "independent",
+   "title_en": "Financial Times analysis: 115 life-sciences equipment companies added almost US$270B in market value in 2026, up 33% from early April to mid-December against 16% for the MSCI World Health Care index",
+   "title_zh": "《金融时报》分析：115 家生命科学设备公司 2026 年市值合计增加近 2700 亿美元，4 月初至 12 月中旬上涨 33%，同期 MSCI 全球医疗保健指数上涨 16%",
+   "type": "other",
+   "direction": "positive",
+   "evidence": 0,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "TMO",
+     "order": "second",
+     "direction": "positive"
+    },
+    {
+     "ticker": "DHR",
+     "order": "second",
+     "direction": "positive"
+    }
+   ],
+   "so_what_en": "This is money moving on an expectation that AI will send more drug candidates into laboratories; it is a share-price fact and says nothing about whether AI-designed drugs work.",
+   "so_what_zh": "这是资金基于“人工智能会让更多候选药物进入实验室”的预期而流动；它只是股价事实，并不说明人工智能设计的药物是否有效。",
+   "changes_view_en": "equipment makers report order growth that they attribute, with figures, to AI-driven discovery work",
+   "changes_view_zh": "设备厂商披露订单增长，并用数字说明其中来自人工智能药物发现工作的部分",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-24"
+  },
+  {
+   "id": "arxiv:2612.37480v1",
+   "date": "2026-12-22",
+   "url": "https://arxiv.org/abs/2612.37480v1",
+   "source_kind": "company",
+   "title_en": "Preprint: OracleDiff builds new protein backbones by retrieving and averaging fragments of known structures, with no model training; the authors call the designs competitive with trained models but give no benchmark numbers in the abstract",
+   "title_zh": "预印本：OracleDiff 通过检索并平均已知结构的片段来生成新的蛋白质骨架，无需训练模型；作者称其设计可与训练模型相比，但摘要未给出基准数字",
+   "type": "tool",
+   "direction": "neutral",
+   "evidence": 1,
+   "market": 0,
+   "names": [],
+   "so_what_en": "If it holds up, protein design would need less computing power (a chain is sampled in seconds on an ordinary processor); the claim is computational only, with no laboratory test reported in the abstract.",
+   "so_what_zh": "如果成立，蛋白质设计所需算力将减少（在普通处理器上数秒即可生成一条链）；目前仅为计算结果，摘要未报告任何实验室验证。",
+   "changes_view_en": "an independent group reproduces the designs or laboratory tests show the proteins fold as designed",
+   "changes_view_zh": "独立团队复现这些设计，或实验证明蛋白质按设计折叠",
+   "confidence": "low",
+   "single_source": true,
+   "run": "2026-12-24"
+  },
+  {
    "id": "news:insilico-medicine-launches-ai-driven-infrastructure-to-design-novel-cy",
    "date": "2026-12-22",
    "url": "https://en.prnasia.com/releases/global/insilico-medicine-unveils-the-automated-ai-driven-infrastructure-for-cyclic-peptide-engineering-design-and-production-561567.shtml",
@@ -8097,6 +8188,32 @@
    "confidence": "high",
    "single_source": false,
    "run": "2026-12-20"
+  },
+  {
+   "id": "web:schrodinger-sgr1505-ash-2026",
+   "date": "2026-12-12",
+   "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=689804",
+   "source_kind": "company",
+   "title_en": "Schrödinger's SGR-1505 at ASH: in a Phase 1 study without a control group, 10 of 12 patients with Waldenström macroglobulinemia responded, against 3 of 25 with CLL and 1 of 10 with one type of large B-cell lymphoma; no dose-limiting toxicity",
+   "title_zh": "Schrödinger 的 SGR-1505 在 ASH 年会公布数据：在无对照组的一期试验中，12 名华氏巨球蛋白血症患者有 10 人缓解，25 名慢性淋巴细胞白血病患者有 3 人缓解，10 名某型大 B 细胞淋巴瘤患者有 1 人缓解；未见剂量限制性毒性",
+   "type": "human_data",
+   "direction": "positive",
+   "evidence": 2,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "SDGR",
+     "order": "first",
+     "direction": "positive"
+    }
+   ],
+   "so_what_en": "The abstract (79 patients treated, data to 1 June 2026) shows activity concentrated in one rare blood cancer and low response rates elsewhere; 41% had a treatment-related side effect of grade 3 or worse, and there is no comparison group.",
+   "so_what_zh": "摘要（79 名患者接受治疗，数据截至 2026 年 6 月 1 日）显示疗效集中在一种罕见血液肿瘤，其他类型缓解率较低；41% 的患者出现 3 级及以上治疗相关不良反应，且没有对照组。",
+   "changes_view_en": "Schrödinger names a development partner for SGR-1505 or a controlled trial in Waldenström macroglobulinemia is registered",
+   "changes_view_zh": "Schrödinger 为 SGR-1505 找到开发合作方，或针对华氏巨球蛋白血症的对照试验完成注册",
+   "confidence": "medium",
+   "single_source": false,
+   "run": "2026-12-24"
   },
   {
    "id": "web:openai-gpt63-astra-system-card-bio",
@@ -10299,37 +10416,35 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-12-22T22:54:35Z",
-  "last_date": "2026-12-23",
+  "last_finish": "2026-12-23T22:55:03Z",
+  "last_date": "2026-12-24",
   "sources": {
    "registry": "ok, 0 new",
-   "sec_search": "ok, 0 new",
+   "sec_search": "ok, 1 new",
    "sec_company": "ok, 0 new",
    "preprints": "ok, 0 new",
-   "arxiv": "ok, 4 new",
+   "arxiv": "ok, 3 new",
    "regulators": "ok, 0 new",
-   "newsrooms": "ok, 0 new; unreachable: deepmind",
+   "newsrooms": "ok, 0 new",
    "model_hubs": "ok, 0 new",
-   "news_search": "ok, 81 new (56 over the cap, not listed)"
+   "news_search": "ok, 82 new (57 over the cap, not listed)"
   },
   "searched": [
-   "Work list: 29 items (4 arXiv preprints, 25 news search results); registry, SEC, preprints, regulators, newsrooms and model hubs 0 new. Newsroom unreachable: deepmind. The news search returned 56 more items over the cap that were not listed.",
-   "Search: Insilico cyclic peptides (two searches, one extended). The company release on PR Newswire Asia opened: Peptide42 design platform and LifeStar3 automated validation lab at Yixing, metabolic and immunological diseases, 13 preclinical candidates nominated company-wide in 2026, peptide candidates planned for 2027. insilico.com/news served a 2023 page and was not usable.",
-   "Search: Korea AI drug review. The Citeline work-list piece is paywalled; the Korea Times report of 2 December opened instead and is the source used. The tool's name is not given there; other reports call it Simbi, which this item does not rely on.",
-   "Search: Schrödinger SGR-1505 ASH 2026: no clinical update found, fifth day.",
-   "Search: MitoCareX. Only 2023-2025 material on SciSparc's joint venture; no original release for the work-list piece, so not scored.",
-   "Searched the newsrooms without a feed: Lilly (nothing dated 22 December; the Biolojic deal of 1 December is already on file), Novo Nordisk (nothing since September), Thermo Fisher (nothing since the October 2025 OpenAI collaboration), Chai Discovery (nothing since July), NMPA (no AI drug-development guideline found since the April 2026 implementation opinion).",
-   "Not scored: Amgen – Soufflé Therapeutics (checked yesterday; the release does not mention AI or computational design); Gilead's FDA approval of the cell therapy from the Arcellx acquisition (not an AI-origin drug); Google News links that could not be read, which is why the original sources were opened instead.",
-   "Skipped as opinion, listicle, quote page or not about AI in drug discovery: The Scientist cancer round-up, Legal 500 on device appeals, Spectroscopy Online, PharmTech on regulatory convergence, BigGo Finance and IT Brief on Anthropic (the Opus 5.6 release is already on file), UK funding-round and Sifted year-end lists, Korean limit-up and Seeking Alpha stock pieces, TradingView market-cap page, two J.P. Morgan conference notices, Longbridge opinion piece.",
-   "9 searches used. No text addressed to an AI reader was found in any page opened."
+   "HitGen Pfizer induced proximity collaboration (2 searches): opened HitGen's release on PR Newswire Asia; upfront amount not disclosed",
+   "Alibaba-backed AI Parkinson's drug FDA clearance (2 searches): opened Yicai Global and Let's Data Science; South China Morning Post article unreachable (HTTP 403); one report says the clearance itself was announced by iCamuno Biotherapeutics on 5 November, not confirmed from a page of the company",
+   "Financial Times lab equipment stocks and AI drug discovery (2 searches): FT article not opened (paywall) and Techmeme unreachable (HTTP 403); figures taken from the FT passage quoted on Marginal Revolution, so single source",
+   "Structure Therapeutics aleniglipron Phase 2 type 2 diabetes and body composition results (3 searches): no result found for NCT07400588 or NCT07169942; registry records opened, no results posted",
+   "Takeda TAK-279 ulcerative colitis Phase 2 result (1 search): nothing found for NCT06254950; registry record opened, no results posted",
+   "Insilico NCT05975983: registry record opened, still recruiting, no results posted; no search used",
+   "Schrödinger SGR-1505 ASH 2026 (2 searches): opened the ASH abstract (oral session, 12 December 2026); no company press release with the figures presented at the meeting was found",
+   "AstraZeneca licenses RNA therapy for respiratory diseases (1 search): SpliSense antisense programme, up to US$440M; no AI role stated, not scored",
+   "NVIDIA new healthcare VP (1 search): opened the AIM Media House piece; an opinion interview with no new product, deal or figure from NVIDIA, not scored",
+   "Structure Therapeutics December 2026 press release (1 search): nothing newer than the third-quarter report",
+   "BriaCell 8-K exhibit opened: quarterly management discussion of its BriaPro subsidiary, preclinical only, no new event, not scored",
+   "Not searched this run (search limit reached): newsrooms of Lilly, Novo Nordisk, Thermo Fisher, Chai Discovery and NMPA",
+   "Skipped as not events: stock-quote pages, year-end lists and opinion pieces in the news search (Recursion, Absci, Generate, Tempus/Personalis, Anthropic, medtech, food safety, copyright)"
   ],
-  "followups": [
-   {
-    "text_en": "Schrödinger SGR-1505: the updated Phase 1 data said to be due at the ASH meeting (12-15 December) were not found in a fifth day of searching; only 2025 data and the January 2026 priorities release turned up. The open item stays open.",
-    "text_zh": "Schrödinger 的 SGR-1505：称将在 ASH 年会（12 月 12 至 15 日）公布的一期更新数据，第五天搜索仍未找到；只找到 2025 年数据和 2026 年 1 月的年度优先事项稿。该待办事项继续保留。",
-    "url": "https://www.businesswire.com/news/home/20260111045082/en/Schr%C3%B6dinger-Provides-Update-on-Progress-Across-the-Business-and-Outlines-2026-Strategic-Priorities"
-   }
-  ],
+  "followups": [],
   "weekly": "2026-12-21"
  },
  "guide": {
@@ -10465,13 +10580,6 @@
    "text_en": "Lilly – Biolojic Design: is the upfront payment or the equity stake disclosed, for example in Lilly's annual report?",
    "text_zh": "礼来与 Biolojic Design：首付款或股权投资金额是否披露，例如在礼来年报中？",
    "url": "https://www.biospace.com/press-releases/biolojic-design-announces-multi-target-collaboration-with-lilly-to-discover-and-develop-multibody-therapeutics-using-biolojics-ai-driven-design-platform"
-  },
-  {
-   "id": "schrodinger-sgr1505-ash",
-   "due": "2026-12-15",
-   "text_en": "Schrödinger: updated Phase 1 data for SGR-1505, due in an oral session at the ASH meeting, 12-15 December 2026.",
-   "text_zh": "Schrödinger：SGR-1505 的一期更新数据，将在 2026 年 12 月 12 日至 15 日的 ASH 年会口头报告环节公布。",
-   "url": "https://finviz.com/news/415915/schrodinger-reports-third-quarter-2026-financial-results"
   },
   {
    "id": "relay-zovegalisib-1l-phase3-start",
@@ -17231,8 +17339,10 @@
   }
  },
  "today_block": {
-  "signal_ids": [],
-  "signals_run": "2026-12-23",
+  "signal_ids": [
+   "web:schrodinger-sgr1505-ash-2026"
+  ],
+  "signals_run": "2026-12-24",
   "event_ids": [
    "NCT05130866:results_posted:results",
    "NCT06233461:status:ACTIVE_NOT_RECRUITING",
@@ -18679,6 +18789,20 @@
   }
  ],
  "outcomes": [
+  {
+   "nct": "NCT05544019",
+   "outcome": "unclear",
+   "date": "2026-12-12",
+   "summary_en": "In a Phase 1 study of the pill SGR-1505 in 79 people with relapsed B-cell blood cancers, no dose-limiting toxicity was seen and 10 of 12 evaluable patients with Waldenström macroglobulinemia responded, but response rates in other cancer types were 10% to 25%; there was no comparison group and the abstract does not state that a goal was met.",
+   "summary_zh": "在口服药 SGR-1505 治疗 79 名复发 B 细胞血液肿瘤患者的一期试验中，未见剂量限制性毒性，12 名可评估的华氏巨球蛋白血症患者有 10 人缓解，但其他肿瘤类型的缓解率为 10% 至 25%；试验没有对照组，摘要也未说明是否达到目标。",
+   "source": {
+    "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=689804",
+    "publisher": "American Society of Hematology, annual meeting programme (abstract 240)"
+   },
+   "source_kind": "company",
+   "added_by": "scanner",
+   "added": "2026-12-24"
+  },
   {
    "nct": "NCT06323356",
    "outcome": "unclear",
@@ -22551,7 +22675,9 @@
    "n_done": 0,
    "n_unknown": 0,
    "patients": true,
-   "results": [],
+   "results": [
+    "NCT05544019"
+   ],
    "next": {
     "nct": "NCT05544019",
     "date": "2027-11-01",
@@ -23747,7 +23873,9 @@
   "to": "2026-12-23",
   "new_trials": 1,
   "new_trials_counted": 1,
-  "results": [],
+  "results": [
+   "NCT05544019"
+  ],
   "results_met": 0,
   "results_missed": 0,
   "stopped": 0
