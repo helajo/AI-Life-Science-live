@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-24T12:39:04Z",
- "today": "2026-12-24",
+ "generated_at": "2026-12-25T12:25:48Z",
+ "today": "2026-12-25",
  "baseline": "2026-11-19",
  "sources": {
   "registry": "ok",
@@ -11891,7 +11891,7 @@
     "as_of": "2026-12-24",
     "price": 27.4,
     "currency": "HKD",
-    "mcap_usd": 2050228314.9907396,
+    "mcap_usd": 2050062765.8813004,
     "pe": null,
     "pe_fiscal_year": false,
     "hi52": 80.9,
@@ -13381,7 +13381,7 @@
     "as_of": "2026-12-24",
     "price": 5.32,
     "currency": "HKD",
-    "mcap_usd": 2916711298.799068,
+    "mcap_usd": 2916475784.0739636,
     "pe": 166.84,
     "pe_fiscal_year": false,
     "hi52": 14.28,
@@ -23953,8 +23953,8 @@
   }
  ],
  "month": {
-  "from": "2026-11-24",
-  "to": "2026-12-24",
+  "from": "2026-11-25",
+  "to": "2026-12-25",
   "new_trials": 1,
   "new_trials_counted": 1,
   "results": [
@@ -24109,7 +24109,7 @@
    }
   }
  ],
- "quotes_as_of": "2026-12-24",
+ "quotes_as_of": "2026-12-25",
  "prices_shown": true,
  "watchlist": [
   {
@@ -24710,6 +24710,11 @@
   ],
   "stat": [
    {
+    "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+    "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+    "date": "2026-12-24"
+   },
+   {
     "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
     "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
     "date": "2026-12-23"
@@ -24746,6 +24751,21 @@
   ],
   "fightaging": [
    {
+    "title": "Reviewing the Contribution of the Aging Gut Microbiome to Sarcopenia",
+    "url": "https://www.fightaging.org/archives/2026/12/reviewing-the-contribution-of-the-aging-gut-microbiome-to-sarcopenia/",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "A Review of Progress in Cell Reprogramming",
+    "url": "https://www.fightaging.org/archives/2026/12/a-review-of-progress-in-cell-reprogramming/",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "A Feedback Loop Between Microglial Inflammation and Glymphatic Dysfunction in the Aging Brain",
+    "url": "https://www.fightaging.org/archives/2026/12/a-feedback-loop-between-microglial-inflammation-and-glymphatic-dysfunction-in-the-aging-brain/",
+    "date": "2026-12-24"
+   },
+   {
     "title": "Towards Electroceuticals to Treat Alzheimer's Disease",
     "url": "https://www.fightaging.org/archives/2026/12/towards-electroceuticals-to-treat-alzheimers-disease/",
     "date": "2026-12-24"
@@ -24754,21 +24774,6 @@
     "title": "Respiration and Aerobic Capacity as Targets for Longevity Enhancing Therapies",
     "url": "https://www.fightaging.org/archives/2026/12/respiration-and-aerobic-capacity-as-targets-for-longevity-enhancing-therapies/",
     "date": "2026-12-24"
-   },
-   {
-    "title": "Epigenetic Age Acceleration Predicts Faster Cognitive Decline and Neurodegeneration",
-    "url": "https://www.fightaging.org/archives/2026/12/epigenetic-age-acceleration-predicts-faster-cognitive-decline-and-neurodegeneration/",
-    "date": "2026-12-23"
-   },
-   {
-    "title": "Are Genetic Variants Collectively More Important than Individual Analysis Suggests?",
-    "url": "https://www.fightaging.org/archives/2026/12/are-genetic-variants-collectively-more-important-than-individual-analysis-suggests/",
-    "date": "2026-12-23"
-   },
-   {
-    "title": "FOXO3 Mutations Make Transplanted Stem Cells Resistant to Cellular Senescence",
-    "url": "https://www.fightaging.org/archives/2026/12/foxo3-mutations-make-transplanted-stem-cells-resistant-to-cellular-senescence/",
-    "date": "2026-12-23"
    }
   ],
   "decodingbio": [
