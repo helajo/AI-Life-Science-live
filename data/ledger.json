@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2026-12-25T12:25:48Z",
- "today": "2026-12-25",
+ "generated_at": "2026-12-26T11:48:29Z",
+ "today": "2026-12-26",
  "baseline": "2026-11-19",
  "sources": {
   "registry": "ok",
@@ -23977,8 +23977,8 @@
   }
  ],
  "month": {
-  "from": "2026-11-25",
-  "to": "2026-12-25",
+  "from": "2026-11-26",
+  "to": "2026-12-26",
   "new_trials": 1,
   "new_trials_counted": 1,
   "results": [
@@ -24133,7 +24133,7 @@
    }
   }
  ],
- "quotes_as_of": "2026-12-25",
+ "quotes_as_of": "2026-12-26",
  "prices_shown": true,
  "watchlist": [
   {
@@ -24775,6 +24775,11 @@
   ],
   "fightaging": [
    {
+    "title": "Age Acceleration in Clinical Chemistry Clocks Correlates with Low Muscle Mass",
+    "url": "https://www.fightaging.org/archives/2026/12/age-acceleration-in-clinical-chemistry-clocks-correlates-with-low-muscle-mass/",
+    "date": "2026-12-25"
+   },
+   {
     "title": "Reviewing the Contribution of the Aging Gut Microbiome to Sarcopenia",
     "url": "https://www.fightaging.org/archives/2026/12/reviewing-the-contribution-of-the-aging-gut-microbiome-to-sarcopenia/",
     "date": "2026-12-25"
@@ -24792,11 +24797,6 @@
    {
     "title": "Towards Electroceuticals to Treat Alzheimer's Disease",
     "url": "https://www.fightaging.org/archives/2026/12/towards-electroceuticals-to-treat-alzheimers-disease/",
-    "date": "2026-12-24"
-   },
-   {
-    "title": "Respiration and Aerobic Capacity as Targets for Longevity Enhancing Therapies",
-    "url": "https://www.fightaging.org/archives/2026/12/respiration-and-aerobic-capacity-as-targets-for-longevity-enhancing-therapies/",
     "date": "2026-12-24"
    }
   ],
