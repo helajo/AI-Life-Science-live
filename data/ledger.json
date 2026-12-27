@@ -7445,6 +7445,32 @@
    "run": "2026-12-23"
   },
   {
+   "id": "news:astrazeneca-lse-azn-secures-t-cell-engager-cancer-license-agreement",
+   "date": "2026-12-22",
+   "url": "https://www.prnewswire.com/news-releases/nona-biosciences-announces-license-agreement-with-astrazeneca-to-advance-next-generation-t-cell-engagers-302974044.html",
+   "source_kind": "company",
+   "title_en": "AstraZeneca licenses antibody binders from Nona Biosciences (Harbour BioMed) to build T-cell engagers for cancer; upfront and milestone amounts not disclosed, and the announcement does not say AI was used",
+   "title_zh": "阿斯利康从 Nona Biosciences（和铂医药子公司）获得抗体结合片段的授权，用于开发治疗癌症的 T 细胞衔接器；首付款和里程碑金额未披露，公告也未说明使用了 AI",
+   "type": "deal",
+   "direction": "neutral",
+   "evidence": 0,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "AZN",
+     "order": "first",
+     "direction": "neutral"
+    }
+   ],
+   "so_what_en": "Nona describes one of its platforms as AI-driven only in its company description; the deal text credits its antibody binders, so this is an antibody licence with no disclosed price rather than a priced pharma-AI deal.",
+   "so_what_zh": "Nona 只在公司简介中称其一个平台由 AI 驱动；交易正文提到的是其抗体结合片段，因此这是一笔未披露价格的抗体授权，而不是有明确价格的制药 AI 交易。",
+   "changes_view_en": "Harbour BioMed's Hong Kong filing gives the upfront amount, or either company says the licensed binders were designed with AI.",
+   "changes_view_zh": "和铂医药的港交所公告披露首付款金额，或任何一方说明所授权的结合片段由 AI 设计。",
+   "confidence": "medium",
+   "single_source": false,
+   "run": "2026-12-28"
+  },
+  {
    "id": "news:mistral-ai-launches-dedicated-science-unit-to-challenge-rivals",
    "date": "2026-12-22",
    "url": "https://mistral.ai/news/mistral-discovery/",
@@ -7463,6 +7489,32 @@
    "confidence": "high",
    "single_source": false,
    "run": "2026-12-27"
+  },
+  {
+   "id": "news:phase-1-drug-data-might-change-the-case-for-investing-in-xtalpi-holdin",
+   "date": "2026-12-21",
+   "url": "https://finance.yahoo.com/healthcare/articles/xtalpis-ai-driven-rare-disease-155000025.html",
+   "source_kind": "company",
+   "title_en": "XtalPi says partner ReviR's RTX-117, an oral drug for Charcot-Marie-Tooth disease found with both companies' AI platforms, was generally well tolerated in a placebo-controlled Phase 1 study in healthy volunteers in China; no participant numbers or efficacy data given",
+   "title_zh": "晶泰科技称，合作方 ReviR 的 RTX-117（由两家公司的 AI 平台共同发现、用于腓骨肌萎缩症的口服药）在中国健康受试者的安慰剂对照一期试验中总体耐受良好；未给出受试者人数，也没有疗效数据",
+   "type": "human_data",
+   "direction": "positive",
+   "evidence": 2,
+   "market": 1,
+   "names": [
+    {
+     "ticker": "2228.HK",
+     "order": "first",
+     "direction": "positive"
+    }
+   ],
+   "so_what_en": "A drug XtalPi helped discover has passed a first safety study in healthy people, with no drug-related serious adverse events reported, but nothing yet shows it helps patients, and XtalPi's interest is royalties and a share of sublicensing income.",
+   "so_what_zh": "晶泰科技参与发现的一款药物通过了健康人的首个安全性试验，未报告与药物相关的严重不良事件，但尚无任何数据显示它对患者有效，晶泰科技的权益是销售分成和再授权收入分成。",
+   "changes_view_en": "ReviR publishes the Phase 1 numbers and starts the Phase 2 trial in patients in the first half of 2027 as stated, or the start slips.",
+   "changes_view_zh": "ReviR 公布一期试验的具体数据，并如其所述在 2027 年上半年启动患者二期试验，或启动时间推迟。",
+   "confidence": "medium",
+   "single_source": true,
+   "run": "2026-12-28"
   },
   {
    "id": "arxiv:2612.33788v1",
@@ -10542,33 +10594,34 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-12-26T22:53:35Z",
-  "last_date": "2026-12-27",
+  "last_finish": "2026-12-27T22:54:27Z",
+  "last_date": "2026-12-28",
   "sources": {
    "registry": "ok, 0 new",
    "sec_search": "ok, 0 new",
    "sec_company": "ok, 0 new",
-   "preprints": "ok, 0 new",
+   "preprints": "ok, 1 new",
    "arxiv": "ok, 0 new",
    "regulators": "ok, 0 new",
-   "newsrooms": "ok, 0 new; unreachable: deepmind",
+   "newsrooms": "ok, 0 new",
    "model_hubs": "ok, 0 new",
-   "news_search": "ok, 40 new (15 over the cap, not listed)"
+   "news_search": "ok, 27 new (2 over the cap, not listed)"
   },
   "searched": [
-   "Department of Health Abu Dhabi – Isomorphic Labs: the Abu Dhabi Media Office page was opened; the 24-month research agreement was announced on 21 October 2026 with no amounts, drugs or targets named; an old event resurfacing, not scored",
-   "Pfizer – HitGen: already scored on 2026-12-23 (upfront not disclosed), not repeated",
-   "'AI helped write this liver drug's FDA filing': this is Enveda ENV-096, already scored on 2026-12-18, not repeated",
-   "Mistral Discovery: original opened at mistral.ai (dated 22 December 2026)",
-   "AI-designed / AI-discovered trial results or FDA decisions dated 24-27 December 2026: nothing new found",
-   "Lilly, Novo Nordisk, Schrödinger, Chai Discovery, Thermo Fisher newsrooms (search): nothing new dated this week",
-   "Unreachable: Google DeepMind feed (collector); Google News redirect links; wam.ae (page returned no article text); sifted.eu and gccbusinessnews.com (HTTP 403)",
-   "Not scored: AstraZeneca volrustomig discontinuation and Saphnelo result (not AI-origin drugs), PharmTech and Clinical Trial Vanguard year-end commentary, 36Kr A-share overview, JNU – Mankind Pharma MoU (no AI role stated), Anthropic mathematics-conjecture and release-date articles, stock, fund-commentary, crypto and prediction-market pages",
+   "Work list: 1 preprint and 25 news items; registry, SEC, arXiv, regulators, newsrooms and model hubs 0 new; 2 news items over the cap were not listed",
+   "XtalPi Phase 1 data (two searches, one extended): the event is the 21 December release on ReviR's RTX-117; the PR Newswire text was opened on Yahoo Finance, and the Yahoo / Simply Wall St commentary was opened too. The release gives no participant numbers and no registry id",
+   "AstraZeneca T-cell engager licence: Nona Biosciences release of 22 December opened on prnewswire.com",
+   "Insilico and China's trial infrastructure (two searches, one extended): a GeneOnline note on an interview with the co-CEO, not a new event; not scored",
+   "Lilly, Novo Nordisk, Schrödinger, Chai Discovery, Thermo Fisher newsrooms (one search): nothing new dated this week",
+   "AI-designed / AI-discovered trial results, FDA or NMPA decisions in late December 2026 (extended search): nothing new; the ALC01 clearance was scored on 2026-12-24",
+   "Unreachable: bioRxiv (HTTP 429 on three tries), so the CryoForge cryo-EM modelling preprint (10.64898/2026.08.15.745007) could not be opened and is not scored; Google News redirect links",
+   "Already scored and not repeated: Pfizer – HitGen (2026-12-24); XtalPi – JW Holdings autonomous-lab partnership (seen earlier, no amounts)",
+   "Not scored: Schrödinger valuation pieces, Gilead and Novo Nordisk stock commentary, Goldman Sachs and Live Trading News 2027 outlooks, AstraZeneca vaccine and trademark stories, Clinical Trial Vanguard on epilepsy trials, Anthropic and OpenAI general news, prediction-market and stock-quote pages",
    "Open items: none due yet",
-   "No page read in this run contained text addressed to the scanner"
+   "7 searches used. No page read in this run contained text addressed to the scanner"
   ],
   "followups": [],
-  "weekly": "2026-12-21"
+  "weekly": "2026-12-28"
  },
  "guide": {
   "next_dates": [
@@ -10602,9 +10655,9 @@
   ],
   "next_dates_n": 6,
   "big_picture": {
-   "date": "2026-12-21",
-   "en": "The week brought human data without a completed randomised Phase 2 result: Relay reported lesions shrinking in 24 of 32 patients on zovegalisib in a single-arm trial, Absci gave interim placebo-controlled hair-growth figures for ABS-201 without patient numbers or statistics, and Recursion's stopped REC-2282 trial posted its results. Money kept moving in small disclosed upfronts (Lilly–PeptiDream US$65M, Chugai–Frontier US$20M, Isomorphic–Captor US$12M) and in grants and funding (Anthropic up to US$100M, OpenAI Foundation US$200M, Terray US$157M), none of which is evidence that a drug works. Regulators set process, not verdicts: the UK published rules for AI in personalised cancer vaccines and the FDA proposed a rewrite of its trial rules.",
-   "zh": "本周有人体数据，但没有已完成的随机二期结果：Relay 报告在单臂试验中 32 名患者里有 24 名使用 zovegalisib 后病灶缩小，Absci 公布了 ABS-201 安慰剂对照的中期生发数据但未给出患者人数和统计结果，Recursion 已终止的 REC-2282 试验公布了结果。资金继续以较小的已披露首付款流动（礼来–PeptiDream 6500 万美元、中外制药–Frontier 2000 万美元、Isomorphic–Captor 1200 万美元），另有资助与融资（Anthropic 最多 1 亿美元、OpenAI 基金会 2 亿美元、Terray 1.57 亿美元），这些都不是药物有效的证据。监管机构定的是流程而非结论：英国发布了个体化癌症疫苗中使用 AI 的规则，FDA 提议重写其临床试验规则。"
+   "date": "2026-12-28",
+   "en": "A quiet holiday week with no randomised Phase 2 result and no regulator's verdict on an AI-origin drug. The human data were early and uncontrolled or in healthy people: Schrödinger's SGR-1505 had responses in 10 of 12 patients with one rare lymphoma in a Phase 1 study without a control group, and XtalPi's partner ReviR reported a clean first safety study of RTX-117 without numbers. Deals carried no disclosed prices (Pfizer–HitGen, AstraZeneca–Nona, Merck–Evaxion), while the Financial Times counted almost US$270B added to lab-equipment companies' market value in 2026, which is money moving, not evidence that a drug works.",
+   "zh": "假期中平静的一周：没有随机二期结果，也没有监管机构对 AI 来源药物作出决定。人体数据都处于早期，或无对照，或来自健康人：Schrödinger 的 SGR-1505 在无对照组的一期试验中，12 名某种罕见淋巴瘤患者里有 10 名出现缓解；晶泰科技的合作方 ReviR 报告 RTX-117 首个安全性试验结果良好，但未给出数字。交易均未披露价格（辉瑞–成都先导、阿斯利康–Nona、默沙东–Evaxion），而《金融时报》统计实验室设备公司 2026 年市值增加近 2700 亿美元，这是资金流动，不是药物有效的证据。"
   },
   "companies": {
    "n": 38,
@@ -10752,6 +10805,13 @@
    "text_en": "Captor – Isomorphic Labs: is the target, disease area or term of the collaboration disclosed, and is the second tranche of the US$12M upfront paid?",
    "text_zh": "Captor 与 Isomorphic Labs：合作的靶点、疾病领域或期限是否披露，1200 万美元首付款的第二期是否支付？",
    "url": "https://www.parkiet.com/medycyna-i-zdrowie/art45657011-captor-ma-umowe-z-ciekawa-firma-kurs-akcji-szybuje"
+  },
+  {
+   "id": "revir-rtx117-phase2-start",
+   "due": "2027-06-30",
+   "text_en": "ReviR / XtalPi: does the Phase 2 trial of RTX-117 in patients with Charcot-Marie-Tooth disease start in the first half of 2027 as stated, and are the Phase 1 numbers published?",
+   "text_zh": "ReviR / 晶泰科技：RTX-117 治疗腓骨肌萎缩症患者的二期试验是否如其所述在 2027 年上半年启动，一期试验的具体数据是否公布？",
+   "url": "https://finance.yahoo.com/healthcare/articles/xtalpis-ai-driven-rare-disease-155000025.html"
   }
  ],
  "disclaimer": {
@@ -17463,8 +17523,10 @@
   }
  },
  "today_block": {
-  "signal_ids": [],
-  "signals_run": "2026-12-27",
+  "signal_ids": [
+   "news:phase-1-drug-data-might-change-the-case-for-investing-in-xtalpi-holdin"
+  ],
+  "signals_run": "2026-12-28",
   "event_ids": [
    "NCT05130866:results_posted:results",
    "NCT06233461:status:ACTIVE_NOT_RECRUITING",
