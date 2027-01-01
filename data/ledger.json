@@ -10826,31 +10826,33 @@
   }
  ],
  "signals_state": {
-  "last_finish": "2026-12-31T22:54:12Z",
-  "last_date": "2027-01-01",
+  "last_finish": "2027-01-01T22:53:54Z",
+  "last_date": "2027-01-02",
   "sources": {
    "registry": "ok, 0 new",
    "sec_search": "ok, 0 new",
    "sec_company": "ok, 0 new",
    "preprints": "ok, 0 new",
-   "arxiv": "ok, 3 new",
+   "arxiv": "ok, 0 new",
    "regulators": "ok, 0 new",
-   "newsrooms": "ok, 0 new; unreachable: deepmind",
+   "newsrooms": "ok, 0 new",
    "model_hubs": "ok, 0 new",
-   "news_search": "ok, 57 new (32 over the cap, not listed)"
+   "news_search": "ok, 35 new (10 over the cap, not listed)"
   },
   "searched": [
-   "BioAge BGE-102 Phase 2 results: found the company's release of 22 December 2026 (opened on BioSpace), the RTTNews report of the same day (opened) and the registry record NCT07656727 (opened: primary outcome is percent change in hsCRP at week 12; no results posted yet). The release gives no NCT number; the trial was matched by name, design and primary outcome",
-   "The result is nine days old: BioAge (BIOA) is a tracked company but is not on the scanner's watch list, so its release did not reach the work list",
-   "AI drug discovery collaborations, Phase 2 results or FDA announcements on 31 December 2026: nothing new",
-   "Lilly, Novo Nordisk, Schrödinger, Chai Discovery, Thermo Fisher, late December 2026: nothing new",
-   "Recursion, Insilico, Absci, Relay, Iambic, XtalPi, 30-31 December 2026: nothing new",
-   "Ark Invest new biotech ETF (TradingView item): the original was not found by search; unreachable, not scored",
-   "Unreachable: the DeepMind newsroom feed (work list); NMPA not searched or opened in this run",
-   "Open items: none is due yet",
-   "Not scored again: Terray's US$157M Series C and the Pfizer-HitGen deal (both scored earlier) reappeared in the news search; arXiv 2612.44950v2 is a revision of a preprint scored on 2026-12-28",
-   "Skipped: arXiv 2612.25794 (physics in world models, not drug discovery); year-end recaps and 2027 previews, Hong Kong market snapshots, stock-price and fund-holding pages, and unrelated items",
-   "No text addressed to the scanner was found in any source"
+   "Work list: 25 news-search results over the New Year holiday, none a new event about the topics: stock-quote and chart pages, year-ahead opinion and prediction pieces, a law review, and roundups. No new registry, SEC, preprint, regulator, newsroom or model-hub items.",
+   "Streetwise Reports 'Drug Developer Explores Strategic Alternatives' (31 Dec 2026): search result says it is about Seres Therapeutics, a microbiome drug developer, not an AI drug company; not scored.",
+   "GeneOnline 'UnitedHealth restructures Optum Rx as AstraZeneca acquires Rhythm Pharmaceuticals': an acquisition unrelated to AI in discovery; not scored.",
+   "Traders Union 'AI investment targets drug discovery as safety debate intensifies' and GeneOnline 'Three 2026 Initiatives to Expand AI Integration in Biopharmaceuticals': originals not found by search; the Google News links open to a blank page: unreachable.",
+   "Lantern Pharma LP-300 HARMONIC trial (NCT05456256): no result found; ClinicalTrials.gov record opened, still 'Recruiting', no results posted, last updated May 2026.",
+   "Enveda ENV-294 Phase 2a trials in atopic dermatitis (NCT07298395) and asthma (NCT07301255): no result found; both registry records opened, still 'Recruiting', no results posted, last updated September 2026.",
+   "Lantern Pharma strategic alternatives, December 2026: nothing found.",
+   "Lilly and Novo Nordisk AI collaborations, late December 2026: only items already scored (Lilly - Edison Scientific, 17 Dec; Lilly - Biolojic Design, 1 Dec).",
+   "Schrödinger, Chai Discovery and Thermo Fisher announcements around 30 December 2026: nothing new; Thermo Fisher's latest release (28 Dec) is a conference-presentation notice.",
+   "Terminations, clinical holds or missed endpoints at Recursion, Insilico, Absci, Iambic, Generate Biomedicines in the past week: nothing found.",
+   "General search for AI drug discovery news dated 31 Dec 2026 - 1 Jan 2027: nothing new.",
+   "ctol.digital article on Google CellGemma and Lilly: unreachable (HTTP 403); the underlying items were already scored.",
+   "Open items: none due yet; no outcome found for any."
   ],
   "followups": [],
   "weekly": "2026-12-28"
