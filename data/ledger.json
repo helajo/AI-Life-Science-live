@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "generated_at": "2027-01-01T13:49:48Z",
- "today": "2027-01-01",
+ "generated_at": "2027-01-02T12:27:11Z",
+ "today": "2027-01-02",
  "baseline": "2026-11-19",
  "sources": {
   "registry": "ok",
@@ -9,8 +9,8 @@
   "feed:stat": "ok",
   "feed:biopharmadive": "ok",
   "feed:gen": "ok",
-  "feed:decodingbio": "ok",
-  "feed:topol": "ok",
+  "feed:decodingbio": "error: RuntimeError",
+  "feed:topol": "error: RuntimeError",
   "feed:lifespan": "ok",
   "feed:fightaging": "ok"
  },
@@ -24318,8 +24318,8 @@
   }
  ],
  "month": {
-  "from": "2026-12-02",
-  "to": "2027-01-01",
+  "from": "2026-12-03",
+  "to": "2027-01-02",
   "new_trials": 1,
   "new_trials_counted": 1,
   "results": [
@@ -24475,7 +24475,7 @@
    }
   }
  ],
- "quotes_as_of": "2027-01-01",
+ "quotes_as_of": "2027-01-02",
  "prices_shown": true,
  "watchlist": [
   {
@@ -25093,6 +25093,60 @@
   ],
   "biopharmadive": [],
   "gen": [],
+  "lifespan": [
+   {
+    "title": "2026: Rejuvenation Biotechnology Began to Look Like Medicine",
+    "url": "https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "Investigating How Jellyfish Rejuvenate Themselves",
+    "url": "https://lifespan.io/investigating-how-jellyfish-rejuvenate-themselves/",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "Derya Unutmaz on How AI Will Defeat Aging",
+    "url": "https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "Nucleolar Aging May Overwhelm Cells’ Protein Handling",
+    "url": "https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Richard Miller Has Seven Problems With Geroscience",
+    "url": "https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/",
+    "date": "2026-12-18"
+   }
+  ],
+  "fightaging": [
+   {
+    "title": "The Hypoxia Response Slows Aging in Nematodes via Neural Mechanisms",
+    "url": "https://www.fightaging.org/archives/2027/01/the-hypoxia-response-slows-aging-in-nematodes-via-neural-mechanisms/",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "Klotho Increase After Exercise Correlates with Some Measures of Physical Fitness",
+    "url": "https://www.fightaging.org/archives/2027/01/klotho-increase-after-exercise-correlates-with-some-measures-of-physical-fitness/",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "Diverse Roles for Megakaryocytes in Aging",
+    "url": "https://www.fightaging.org/archives/2027/01/diverse-roles-for-megakaryocytes-in-aging/",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "A Look Back at 2026: Progress Towards the Treatment of Aging as a Medical Condition",
+    "url": "https://www.fightaging.org/archives/2026/12/a-look-back-at-2026-progress-towards-the-treatment-of-aging-as-a-medical-condition/",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "Reviewing the State of Evidence for Microplastic Exposure to be Harmful",
+    "url": "https://www.fightaging.org/archives/2026/12/reviewing-the-state-of-evidence-for-microplastic-exposure-to-be-harmful/",
+    "date": "2026-12-31"
+   }
+  ],
   "decodingbio": [
    {
     "title": "Help shape the next iteration of Decoding Bio",
@@ -25145,60 +25199,6 @@
     "title": "Jo Chikwe: A Renowned Cardiac Surgeon, on Leadership, Diversity, And Much More",
     "url": "https://erictopol.substack.com/p/jo-chikwe-a-renowned-cardiac-surgeon",
     "date": "2026-11-15"
-   }
-  ],
-  "lifespan": [
-   {
-    "title": "2026: Rejuvenation Biotechnology Began to Look Like Medicine",
-    "url": "https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/",
-    "date": "2026-12-30"
-   },
-   {
-    "title": "Investigating How Jellyfish Rejuvenate Themselves",
-    "url": "https://lifespan.io/investigating-how-jellyfish-rejuvenate-themselves/",
-    "date": "2026-12-23"
-   },
-   {
-    "title": "Derya Unutmaz on How AI Will Defeat Aging",
-    "url": "https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "Nucleolar Aging May Overwhelm Cells’ Protein Handling",
-    "url": "https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "Richard Miller Has Seven Problems With Geroscience",
-    "url": "https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/",
-    "date": "2026-12-18"
-   }
-  ],
-  "fightaging": [
-   {
-    "title": "Klotho Increase After Exercise Correlates with Some Measures of Physical Fitness",
-    "url": "https://www.fightaging.org/archives/2027/01/klotho-increase-after-exercise-correlates-with-some-measures-of-physical-fitness/",
-    "date": "2027-01-01"
-   },
-   {
-    "title": "Diverse Roles for Megakaryocytes in Aging",
-    "url": "https://www.fightaging.org/archives/2027/01/diverse-roles-for-megakaryocytes-in-aging/",
-    "date": "2027-01-01"
-   },
-   {
-    "title": "A Look Back at 2026: Progress Towards the Treatment of Aging as a Medical Condition",
-    "url": "https://www.fightaging.org/archives/2026/12/a-look-back-at-2026-progress-towards-the-treatment-of-aging-as-a-medical-condition/",
-    "date": "2026-12-31"
-   },
-   {
-    "title": "Reviewing the State of Evidence for Microplastic Exposure to be Harmful",
-    "url": "https://www.fightaging.org/archives/2026/12/reviewing-the-state-of-evidence-for-microplastic-exposure-to-be-harmful/",
-    "date": "2026-12-31"
-   },
-   {
-    "title": "TDP-43 Pathology Produces Harmful RNA Splicing Changes in Alzheimer's Disease",
-    "url": "https://www.fightaging.org/archives/2026/12/tdp-43-pathology-produces-harmful-rna-splicing-changes-in-alzheimers-disease/",
-    "date": "2026-12-31"
    }
   ]
  }
